@@ -1,0 +1,442 @@
+{
+  "date": "2026-12-15",
+  "sections": [
+    {
+      "name": "AI 综合",
+      "items": [
+        {
+          "id": 1,
+          "title": "DeepSeek 发布 V4.1-Flash-1214：英伟达与昇腾 950DT 联合训练，并行工具调用加速 Agent",
+          "summary": "摘要：DeepSeek 于 12 月 14 日晚更新开源权重模型 V4.1-Flash，新版本代号 1214，官方网页端、App 与 API 已同步切换，API 调用方式与价格保持不变，权重以 MIT 协议发布于 Hugging Face ",
+          "paragraphs": [
+            "摘要：DeepSeek 于 12 月 14 日晚更新开源权重模型 V4.1-Flash，新版本代号 1214，官方网页端、App 与 API 已同步切换，API 调用方式与价格保持不变，权重以 MIT 协议发布于 Hugging Face 与 ModelScope。官方首次明确披露该模型由英伟达 GPU 与华为昇腾 950DT 联合训练。核心工程变化是允许模型同时调用多个工具而非串行调用，并强化长时间电脑操作能力。",
+            "关键亮点：\n- 官方基准大幅提升：Terminal-Bench 4.1 从 39.2 升至 61.1，Terminal-Bench Science 0.1 从 11.3 升至 46.5，OSWorld V2.1 从 74.9 升至 83.3，SWE-sweep 从 4.9 升至 13.1；编码类评测在 Claude Code 框架下进行。\n- 官方承认整体能力仅与体积数倍于己的开源模型持平，与同级别闭源模型仍有明显差距；Terminal-Bench 4.1 仍落后于 Kimi K3.1 Pro（68.2）与 GPT 6.2 Sol（61.5）。\n- 模型可配 DeepSeek Harness、Codex、Claude Code、OpenCode 等框架在后台操作电脑；官方还强化了昇腾算子编写、Agent 框架设计等自我改进相关能力，并公布内部评测结果。",
+            "为什么值得看：国产算力首次在主流大模型上从“适配推理”延伸到官方明牌“联合训练”，并行工具调用也把 Agent 提速做成了可复现的开源基线。"
+          ],
+          "sources": [
+            "豆包",
+            "WorkBuddy",
+            "莉莉"
+          ],
+          "unverified": false,
+          "url": "https://the-decoder.com/deepseeks-v4-1-flash-1214-update-speeds-up-agents-with-parallel-tool-calls-and-expanded-computer-control/",
+          "time": "2026-12-15"
+        },
+        {
+          "id": 2,
+          "title": "Google 推出免费 Gemini agent：一个连续对话处理问答与后台任务，四国首发",
+          "summary": "摘要：Google 于 12 月 14 日推出新版 Gemini agent，新增“Agent”标签页，把快速问答、持续计划与后台差事放进同一个连续对话，可处理整理日程、起草邮件回复、比价购物、代打电话等任务。首批在美国、加拿大、澳大利亚、",
+          "paragraphs": [
+            "摘要：Google 于 12 月 14 日推出新版 Gemini agent，新增“Agent”标签页，把快速问答、持续计划与后台差事放进同一个连续对话，可处理整理日程、起草邮件回复、比价购物、代打电话等任务。首批在美国、加拿大、澳大利亚、韩国的移动端、网页、macOS 与 Windows 免费推送，Gemini Live 同步新增后台执行任务的 Agent 能力，覆盖 70 多种语言。",
+            "关键亮点：\n- 后台网页任务运行在 Google Cloud Agent Compute Engine 的专用、硬件隔离虚拟机内；发送消息、完成购买等重要动作需语音或一键确认，用户可随时在 Activity 查看进度并接管屏幕。\n- 依托用户主动开启的 Personal Intelligence 连接 Gmail、Calendar、Drive、Photos 等应用，早上自动给出当日重点、行程冲突与收件箱更新的简报。\n- Google 称 Chat 与 Tasks 未来将合并，由模型自行判断该回答还是该执行，不再需要用户切换模式。",
+            "为什么值得看：Agent 竞争已从“能不能做”转向“谁的入口更默认”，Google 正用邮箱、日历与搜索的既有数据优势押注免费策略。"
+          ],
+          "sources": [
+            "豆包",
+            "莉莉"
+          ],
+          "unverified": false,
+          "url": "https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-agent/?utm_source=tw&utm_medium=social&utm_campaign=og",
+          "time": "2026-12-15"
+        },
+        {
+          "id": 3,
+          "title": "Meta“Project Vellum”曝光：计划扫描最多 2,000 万本书，一度买空全球新扫描仪供应",
+          "summary": "摘要：新解封的法庭文件显示，Meta 内部代号“Project Vellum”的计划目标是扫描最多 2,000 万本图书，用于训练 Muse-Spark 系列模型，尤其看重从未数字化的 STEM 教材等独有内容。为绕开盗版争议，Meta 选",
+          "paragraphs": [
+            "摘要：新解封的法庭文件显示，Meta 内部代号“Project Vellum”的计划目标是扫描最多 2,000 万本图书，用于训练 Muse-Spark 系列模型，尤其看重从未数字化的 STEM 教材等独有内容。为绕开盗版争议，Meta 选择购买实体书后裁掉书脊、销毁原件再扫描——这一做法源自 Anthropic 案中法院认定“购买副本的拆书扫描属合理使用、使用盗版副本则可能违法”的裁决。",
+            "关键亮点：\n- 内部备忘录显示 Meta 及其承包商在两个月内买下或预定了全球新扫描仪的供应，紧俏书目被列入“Golden List”，扫描仪成为继 GPU、内存之后又一被 AI 挤占的硬件。\n- 文件点名 AI 负责人 Alexandr Wang 与 CFO Susan Li 参与，出版商称密封证据显示 CEO Mark Zuckerberg 也有角色。\n- 出版商的核心指控是：Meta 买纸书是因为比付授权费便宜；其他法院对拆书扫描的认定未必与 Anthropic 案一致。",
+            "为什么值得看：这是“扫描—销毁”路径在 Anthropic 判例后被复制的第一份完整证据链，图书版权战将继续围绕“购买副本”与“授权”的差价展开。"
+          ],
+          "sources": [
+            "豆包"
+          ],
+          "unverified": false,
+          "url": "https://the-decoder.com/how-metas-secret-ai-book-project-made-scanners-the-next-hardware-casualty-after-gpus-and-memory/",
+          "time": "2026-12-15"
+        },
+        {
+          "id": 4,
+          "title": "韩国推出全国免费 AI 服务“AI for All”，只用本土模型",
+          "summary": "摘要：韩国科技部联合 SK Telecom、KT、Kakao 发布政府背书的免费 AI 服务“AI for All”，12 月 15 日起通过 App、网页、电话、短信、通讯软件与电视提供，能力覆盖订票、预约、申请公共福利等日常事务，全部运",
+          "paragraphs": [
+            "摘要：韩国科技部联合 SK Telecom、KT、Kakao 发布政府背书的免费 AI 服务“AI for All”，12 月 15 日起通过 App、网页、电话、短信、通讯软件与电视提供，能力覆盖订票、预约、申请公共福利等日常事务，全部运行在本土模型上。政府计划 2027 年投入约 1.89 亿美元，主要用于 GPU 等算力。",
+            "关键亮点：\n- 韩国是全球付费 AI 服务密度最高的市场之一：9 月有 2,470 万人使用 ChatGPT App，接近全国人口一半。\n- 科技部长官 Bae Kyung-hoon 称其表现达到付费外国服务的约 90%，但未说明测评口径；Artificial Analysis 给相关模型的 Intelligence Index 仅 8—11 分（Anthropic 头部模型为 65）。\n- 12 月 15—30 日开放公众测试，重点收集准确性、偏见与安全反馈。",
+            "为什么值得看：这是首个以国家级入口、纯本土模型对抗 ChatGPT 的完整落地案例，成败会影响其他国家“主权 AI”的路线选择。"
+          ],
+          "sources": [
+            "豆包"
+          ],
+          "unverified": false,
+          "url": "https://the-decoder.com/south-korea-launches-free-government-backed-ai-service-to-rival-chatgpt/",
+          "time": "2026-12-15"
+        },
+        {
+          "id": 5,
+          "title": "AI 自主攻击工具 Artex 引发新一波攻击，80 余个美国政府网站中招",
+          "summary": "摘要：周末出现新一轮针对美国政府网站的攻击，起因是 Microsoft Web 服务器软件 IIS 的新漏洞 NemesIIS（CVE-2026-142748），攻击者无需凭据即可接管服务器。Microsoft 于 12 月 8 日发布紧急",
+          "paragraphs": [
+            "摘要：周末出现新一轮针对美国政府网站的攻击，起因是 Microsoft Web 服务器软件 IIS 的新漏洞 NemesIIS（CVE-2026-142748），攻击者无需凭据即可接管服务器。Microsoft 于 12 月 8 日发布紧急补丁，但漏洞公开数小时内即被大规模利用。SOCRadar 与 InfraWatch 两家安全公司称，至少 80 个政府系统被以 Artex 为核心的自主攻击工具攻破。",
+            "关键亮点：\n- 据 Reuters 查阅底层数据，受影响域名包括 NASA、国家公园管理局与能源部，专利局确认“非常有限”的入侵；联邦法院及州、地方机构也在脆弱系统之列。\n- 安全研究者称美国联邦 .gov 域名下至少还有 1,800 台服务器未打补丁，涉及警察与 911 系统、应急警报控制台、儿童福利与健康门户、水质平台及数百台政府邮件服务器。\n- 美国社会保障局（SSA）周末紧急切断部分与各州的计算机连接，以防攻击者渗透其数据银行；对福利与理赔业务的影响尚不清楚。\n- 研究者能看清攻击过程，是因为攻击者把 Artex 系统直接暴露在公网；两家公司称攻击者留下的操作记录为中文，但幕后身份尚不明确。",
+            "为什么值得看：这是“AI 自主攻击”第一次以 80+ 真实政务系统的规模被第三方观测到，防守方的补丁窗口已被压缩到小时级。"
+          ],
+          "sources": [
+            "豆包",
+            "Gemini",
+            "莉莉"
+          ],
+          "unverified": false,
+          "url": "https://techcrunch.com/2026/12/14/a-fresh-wave-of-ai-led-hacks-hit-dozens-of-u-s-government-websites/",
+          "time": "2026-12-15"
+        },
+        {
+          "id": 6,
+          "title": "美国两党众议员致函 Mercor、Surge AI、AfterQuery 与 Turing，质询对华出售 AI 训练数据",
+          "summary": "摘要：美国民主党众议员 Josh Gottheimer 与共和党众议员 Vince Fong 于周日联合向 Mercor、Surge AI、AfterQuery 与 Turing 四家头部 AI 数据公司 CEO 发出公开质询信，要求回应有",
+          "paragraphs": [
+            "摘要：美国民主党众议员 Josh Gottheimer 与共和党众议员 Vince Fong 于周日联合向 Mercor、Surge AI、AfterQuery 与 Turing 四家头部 AI 数据公司 CEO 发出公开质询信，要求回应有关其向与中国政府及军方有关联的中国企业出售训练数据及相关服务的报道，回复期限最快为 12 月 27 日。",
+            "关键亮点：\n- 议员要求四家公司交代是否对接触客户数据、数据集或强化学习（RL）环境的员工及承包商进行安全背景审查，并追问是否愿意承诺停止向中国境内或受控实体出售训练数据。\n- 信中引用报告估计：中国头部 AI 实验室每年向美国数据标注公司支出约 5 亿美元。\n- Mercor 表示对华收入占比不到 1% 且正在收缩中国业务；Surge AI 表示其对华数据限制严于美国法律要求，并已拒绝过部分销售。",
+            "为什么值得看：继算力芯片之后，华盛顿的出口管制与国安审查触角正延伸至高质量训练数据与 RL 评估环境层。"
+          ],
+          "sources": [
+            "Gemini",
+            "莉莉"
+          ],
+          "unverified": false,
+          "url": "https://dailyartifact.ai/story/lawmakers-pressure-ai-data-companies-over-china-ties-21l7r",
+          "time": "2026-12-15"
+        },
+        {
+          "id": 7,
+          "title": "腾讯云将 CodeBuddy 更名为 WorkBuddy Code，5.0 版本 12 月 15 日同步发布",
+          "summary": "摘要：腾讯公司公关总监张军于 12 月 14 日宣布，AI 编程助手 CodeBuddy 正式更名为 WorkBuddy Code，归入 WorkBuddy 品牌体系，并于 12 月 15 日同步推出 5.0 全新版本，12 月 15 日晚",
+          "paragraphs": [
+            "摘要：腾讯公司公关总监张军于 12 月 14 日宣布，AI 编程助手 CodeBuddy 正式更名为 WorkBuddy Code，归入 WorkBuddy 品牌体系，并于 12 月 15 日同步推出 5.0 全新版本，12 月 15 日晚 7 点在“腾讯 AI 发布间”现场实测。CodeBuddy 自 2024 年 5 月对外开放，有插件、IDE、CLI 三种形态，已应用于腾讯内部 1.2 万名工程师及超过 50 家企业。",
+            "关键亮点：\n- 5.0 主打更稳定的长任务执行、更灵活的人机协作、更完善的自动化验证与全新升级的 AI 研发工作台。\n- WorkBuddy Code 面向 AI 研发与编码协作，企业级需求由 WorkBuddy Enterprise 承接，编程与办公两条产品线收拢到同一品牌。",
+            "为什么值得看：腾讯将编码工具并入 WorkBuddy 品牌，反映 AI 编码与通用办公智能体产品线的整合趋势。"
+          ],
+          "sources": [
+            "WorkBuddy",
+            "莉莉"
+          ],
+          "unverified": false,
+          "url": "https://www.ithome.com/1/041/477.htm",
+          "time": "2026-12-15"
+        },
+        {
+          "id": 8,
+          "title": "谷歌 Antigravity AI 编程工具被曝严重写盘：累计约 210TB、10 分钟写入 1TB",
+          "summary": "摘要：多位开发者报告，谷歌 AI 编程工具 Antigravity 存在磁盘过度写入问题：一名用户称进程累计写入约 210TB，其中一个 10 分钟监测区间写入约 1.01TB，平均约 1.69GB/s，几个月内 SSD 额定寿命已损耗约 ",
+          "paragraphs": [
+            "摘要：多位开发者报告，谷歌 AI 编程工具 Antigravity 存在磁盘过度写入问题：一名用户称进程累计写入约 210TB，其中一个 10 分钟监测区间写入约 1.01TB，平均约 1.69GB/s，几个月内 SSD 额定寿命已损耗约 20%。问题已在 Linux 上被另一名开发者独立复现，截至 12 月 14 日谷歌尚未公布明确修复方案。",
+            "关键亮点：\n- 根源是后台任务日志处理机制：内容变化时重写整个日志文件而非追加；一个运行 46 小时以上的后台任务日志膨胀至 1.71GB，增加几个字节也会触发整文件重写。\n- Linux 复现中，约 4MB 日志、每秒仅新增两个字节时，应用仍以约 4MB/s 持续写入；另有调查称 Windows 11 每天约产生 30GB 写入请求。\n- 报告的写入活动不一定直接等同于 NAND 闪存物理写入，但不必要的后台写入会加速 SSD 老化。",
+            "为什么值得看：AI 智能体在后台执行长任务时，日志管理与磁盘写入优化同样是关键工程问题。"
+          ],
+          "sources": [
+            "WorkBuddy"
+          ],
+          "unverified": false,
+          "url": "https://www.ithome.com/1/041/392.htm",
+          "time": "2026-12-15"
+        },
+        {
+          "id": 9,
+          "title": "澳大利亚总理在 G20 会见三大 AI 巨头 CEO，争取前沿模型用于网络防御、计划 2027 立法",
+          "summary": "摘要：澳大利亚总理 Anthony Albanese 于 12 月 14 日在迈阿密 G20 峰会期间分别与 Anthropic CEO Dario Amodei、OpenAI CEO Sam Altman、Google CEO Sunda",
+          "paragraphs": [
+            "摘要：澳大利亚总理 Anthony Albanese 于 12 月 14 日在迈阿密 G20 峰会期间分别与 Anthropic CEO Dario Amodei、OpenAI CEO Sam Altman、Google CEO Sundar Pichai 一对一会面，敦促澳方获取其最强 AI 模型用于网络防御。他表示讨论已明确涉及“前沿模型访问”，且这些模型已对澳大利亚信号局（ASD）提供“很大帮助”。",
+            "关键亮点：\n- 澳政府已发布 AI 安全与安保标准，计划 2027 年立法，拟对前沿 AI 公司施加独立模型评估、快速事件通报、公开安全框架等强制要求，并设专门监管机构。\n- 背景是 ASD 12 月警告：AI 攻击工具正让国家级与牟利型攻击者以快于防守方检测响应的速度，扩大针对澳目标的入侵。\n- OpenAI 发言人表示未发现其模型与所调查的澳大利亚事件有关联。",
+            "为什么值得看：这是 G20 期间主要国家以公权力介入前沿 AI 准入与立法的代表性动作，反映监管从“企业自律”转向“强制介入”。"
+          ],
+          "sources": [
+            "WorkBuddy"
+          ],
+          "unverified": false,
+          "url": "https://www.bushletter.com/albanese-ai-chiefs-frontier-models-cyber-defence",
+          "time": "2026-12-15"
+        },
+        {
+          "id": 10,
+          "title": "Kara 融资 820 万美元，用实验室钻石给 AI 芯片散热",
+          "summary": "摘要：Y Combinator 孵化的 Kara 完成 820 万美元种子轮，由 Initialized Capital 领投，Paul Graham、Matt Bellamy、Jason Miller 等天使参与。其方案不重建数据中心，而",
+          "paragraphs": [
+            "摘要：Y Combinator 孵化的 Kara 完成 820 万美元种子轮，由 Initialized Capital 领投，Paul Graham、Matt Bellamy、Jason Miller 等天使参与。其方案不重建数据中心，而是把芯片外围的铜换成薄片钻石：钻石导热能力约为铜的 5 倍，能把局部热点快速摊开，再交给常规风冷或液冷带走。",
+            "关键亮点：\n- 两位创始人分别是五代钻石世家出身的 CEO Aarin Jhaveri 与在 Lawrence Berkeley 实验室做化学工程的 CSO Anuveer Chadha。\n- Kara 用化学气相沉积生长钻石，并自研钻石层与芯片的键合工艺；目前已在发样品，并有试点协议与采购订单，但尚未公布自有性能数据。\n- 散热已成为 AI 算力最顽固的成本瓶颈之一，此前路径包括等离子风、浸没式液冷等。",
+            "为什么值得看：如果钻石导热片能规模落地，它可能改变机架级散热设计，而不只是给单卡“贴补丁”。"
+          ],
+          "sources": [
+            "豆包",
+            "Gemini"
+          ],
+          "unverified": false,
+          "url": "https://techcrunch.com/2026/12/14/kara-raises-8-2m-to-cool-ai-chips-with-lab-grown-diamonds/",
+          "time": "2026-12-15"
+        },
+        {
+          "id": 11,
+          "title": "药企按 500 美元/小时付费，请医生训练“自己的 AI 克隆”",
+          "summary": "摘要：MIT Technology Review 报道，一批初创公司开始采访各专科医生，把他们的决策方式（如何权衡疗效与副作用）训练成“数字克隆”，再向药企出售对这些克隆的访问权，用于市场调研。Brox 已签约 1,000 多名医生，肿瘤科",
+          "paragraphs": [
+            "摘要：MIT Technology Review 报道，一批初创公司开始采访各专科医生，把他们的决策方式（如何权衡疗效与副作用）训练成“数字克隆”，再向药企出售对这些克隆的访问权，用于市场调研。Brox 已签约 1,000 多名医生，肿瘤科医生训练一个克隆约得 3,000 美元，皮肤科略低；辉瑞是其客户，最高档访问费为每年 200 万美元。",
+            "关键亮点：\n- 药企每年花数十亿美元做医生市场调研，克隆被包装成更便宜、更易触达的替代品；Simile、Aaru 等同类公司已获得数亿美元投资。\n- Brox 称克隆回答与真人对照的准确率为 87%，通用 AI 基线为 48%；但研究者指出，克隆答对可能只是源于大模型已有的泛化知识，未必学到了某个医生的独特判断。\n- 核心未解问题是克隆能否忠实预测医生对全新问题的回答，目前难以验证。",
+            "为什么值得看：当“人的判断”可以被复制并按小时出租，医药调研与专家访谈的商业结构都会被重写。",
+            "---"
+          ],
+          "sources": [
+            "豆包"
+          ],
+          "unverified": false,
+          "url": "https://www.technologyreview.com/2026/12/14/1152751/doctors-are-getting-paid-500-an-hour-to-create-ai-clones-of-themselves/",
+          "time": "2026-12-15"
+        }
+      ]
+    },
+    {
+      "name": "3D·游戏",
+      "items": [
+        {
+          "id": 12,
+          "title": "字节跳动发布 3D 生成大模型 Seed3D 3.0，最高 4K 几何、8K 纹理",
+          "summary": "摘要：字节跳动 Seed 团队于 12 月 14 日晚发布新一代 3D 生成大模型 Seed3D 3.0，面向物理仿真、工业设计、3D 打印等真实生产场景，在几何精度、纹理清晰度与生成可控性上全面升级。模型已在即梦上线，后续将在火山引擎提供",
+          "paragraphs": [
+            "摘要：字节跳动 Seed 团队于 12 月 14 日晚发布新一代 3D 生成大模型 Seed3D 3.0，面向物理仿真、工业设计、3D 打印等真实生产场景，在几何精度、纹理清晰度与生成可控性上全面升级。模型已在即梦上线，后续将在火山引擎提供 API 服务。",
+            "关键亮点：\n- 几何提供 Low/Medium/High/XHigh/Ultra 五档精度、最高 4K 几何分辨率，生成耗时从十秒级到数分钟；纹理提供 4K、8K 两档，可输出 PBR 材质。\n- 支持输入 1–6 张多视角参考图，约束各方向结构与贴图的配色、图案和文字。\n- 支持复杂物体语义拆分、遮挡补全与选定部件单独精修。",
+            "为什么值得看：国产 3D 生成模型首次把“精度可选、视角可控、部件可修”系统化带入生产工作流。"
+          ],
+          "sources": [
+            "WorkBuddy",
+            "莉莉"
+          ],
+          "unverified": false,
+          "url": "https://www.ithome.com/1/041/766.htm",
+          "time": "2026-12-15"
+        },
+        {
+          "id": 13,
+          "title": "墨奇智能发布 MoRA-World：基于 33B MiniMax H3 的可控世界模型",
+          "summary": "摘要：墨奇智能（MORPHI）发布面向机器人操作与交互的统一可控世界模型 MoRA-World，基于 33B 参数的 MiniMax H3 视频扩散骨干，以“几何仿真决定发生什么、学习型视频模型生成机器人所见”的混合架构，让世界模型从“可交",
+          "paragraphs": [
+            "摘要：墨奇智能（MORPHI）发布面向机器人操作与交互的统一可控世界模型 MoRA-World，基于 33B 参数的 MiniMax H3 视频扩散骨干，以“几何仿真决定发生什么、学习型视频模型生成机器人所见”的混合架构，让世界模型从“可交互视频”走向可用于机器人策略训练与评测的虚拟练兵场。代码和权重将于 12 月正式开放，项目页已公布。",
+            "关键亮点：\n- 支持多粒度视觉引导：几何约束可稀疏到夹爪轨迹，也可完整到白模场景；同一模型可服务单臂、双臂、人手与移动机器人等多种本体。\n- 内置视角记忆，镜头转离再回看保持场景一致；蒸馏版可实时操控，并支持分钟级连续推演。\n- 据团队自述，OMP 流程把 1 条真机示范扩展为多种布局后，多项操作任务成功率显著提升（性能数据为团队自述）。",
+            "为什么值得看：把可控视频/世界模型与可复用 3D 场景、物理验证轨迹结合，是具身数据与 3D 生成融合的代表方向。"
+          ],
+          "sources": [
+            "WorkBuddy"
+          ],
+          "unverified": false,
+          "url": "https://morphi-ai.github.io/world-engine/",
+          "time": "2026-12-15"
+        },
+        {
+          "id": 14,
+          "title": "Blender Studio 公开两套实验性 Grease Pencil 工作流：Clay Pencil 与 StickyGP",
+          "summary": "摘要：Blender Studio 公布 Grease Pencil 相关项目进展。Clay Pencil 由 Daniel Martínez Lara 开发，用 2D 动画手法直接生成 3D 动画网格，现已纳入 Blender Lab 计",
+          "paragraphs": [
+            "摘要：Blender Studio 公布 Grease Pencil 相关项目进展。Clay Pencil 由 Daniel Martínez Lara 开发，用 2D 动画手法直接生成 3D 动画网格，现已纳入 Blender Lab 计划、目标做成生产级插件；动画师 Rik Schutte 用它制作了短篇《Bowie Unleashed》并公开制作记录，开发版可立即试用。StickyGP 则让 Grease Pencil 线条跟随底层 3D 网格一起形变，因暂不在 Blender 内置路线图内，团队直接把工具分享出来。",
+            "关键亮点：\n- Clay Pencil 的“2D 手法产出 3D 网格”路径，已在 Blender Conference 上由作者本人演示。\n- StickyGP 的典型用途是 NPR（非真实感）角色动画：贴在模型上的线条随绑定变形，不再逐帧手调。\n- 两套工具都来自实际短片生产，而非概念演示。",
+            "为什么值得看：这是 Blender 把“手绘动画”与“3D 管线”打通的关键一步，对做风格化动画的个人与小团队价值最高。"
+          ],
+          "sources": [
+            "豆包",
+            "Gemini"
+          ],
+          "unverified": false,
+          "url": "https://80.lv/articles/blender-studio-opens-up-its-experimental-grease-pencil-workflows",
+          "time": "2026-12-15"
+        },
+        {
+          "id": 15,
+          "title": "TAngraFX 发布 TACT：视频一键出相机轨迹、AI 遮罩与 3D 网格",
+          "summary": "摘要：曾做 MotionGen、Simply Shatter 的 TAngraFX（Omid Ghotbi）发布 Blender 跟踪插件 TACT（TAngra Adaptive Camera Tracking）。导入视频后一键即可同时求",
+          "paragraphs": [
+            "摘要：曾做 MotionGen、Simply Shatter 的 TAngraFX（Omid Ghotbi）发布 Blender 跟踪插件 TACT（TAngra Adaptive Camera Tracking）。导入视频后一键即可同时求出相机位姿、镜头焦距、人物/车辆等运动物体的 AI 遮罩，以及以四边面为主的场景 3D 网格，并自动以“带视频背景的相机 + 点云 + 网格”形式载入 Blender。",
+            "关键亮点：\n- 自研 TAngra Adaptive SfM 相对 COLMAP 处理速度快 6—15 倍，显存占用约 700MB（COLMAP 通常需 3—8GB 以上）。\n- 支持 NVIDIA、AMD 与 Apple Metal，内置 AI 遮罩，无需外挂工具。\n- 提供 Fisheye（k1/k2）畸变求解、Backward / Fwd+Bwd 等选项，应对无人机、街景、开场虚焦等难拍素材。",
+            "为什么值得看：把 COLMAP 级别的 SfM 做成 Blender 内一键操作，实拍合成的前置流程从“命令行+脚本”变成“点按钮”。"
+          ],
+          "sources": [
+            "豆包"
+          ],
+          "unverified": false,
+          "url": "https://cginterest.com/2026/12/14/tact-camera-tracking/",
+          "time": "2026-12-15"
+        },
+        {
+          "id": 16,
+          "title": "Image to 3D 5 加入 SUPRA 引擎：一张图同时出形状与贴图",
+          "summary": "摘要：Milad Kambari 的 Blender 插件 Image to 3D 于 12 月 13 日升级到第 5 版，新增引擎 SUPRA，可从单张图片或文字直接生成带贴图的 3D 模型，全部在本机 NVIDIA GPU 上运行。SU",
+          "paragraphs": [
+            "摘要：Milad Kambari 的 Blender 插件 Image to 3D 于 12 月 13 日升级到第 5 版，新增引擎 SUPRA，可从单张图片或文字直接生成带贴图的 3D 模型，全部在本机 NVIDIA GPU 上运行。SUPRA 为 MIT 许可、下载量 10.9GB，需先安装 Pixal3D 引擎。",
+            "关键亮点：\n- 作者给出的耗时：形状 1.3—2.3 分钟，加贴图 2.9—4.4 分钟。\n- 单图只能涂正面，新增 Texture with TexPro 节点接入背面与侧面图后，可补涂侧后方并自动匹配颜色。\n- 购买者额外获得一套 Claude 技能：从一张人脸照片生成带表情绑定的 UE 5.7 MetaHuman。",
+            "为什么值得看：开源许可 + 本地推理 + 直出带贴图模型，把“图片转资产”从云端订阅服务变成可离线、可商用的插件流程。"
+          ],
+          "sources": [
+            "豆包"
+          ],
+          "unverified": false,
+          "url": "https://modelingtechnote.com/2026/12/14/image-to-3d-5/",
+          "time": "2026-12-15"
+        },
+        {
+          "id": 17,
+          "title": "Wētā FX 公开与 LAIKA 合作《Wildwood》的定格+CG 混合流程",
+          "summary": "摘要：Wētā FX 与定格动画工作室 LAIKA 披露《Wildwood》的制作细节：把手工逐帧定格与超写实动作机制渲染结合。Wētā 动画序列主管 Aidan Martin 称这是“两种专长的独特混搭，此前没人这么干过”；LAIKA 的",
+          "paragraphs": [
+            "摘要：Wētā FX 与定格动画工作室 LAIKA 披露《Wildwood》的制作细节：把手工逐帧定格与超写实动作机制渲染结合。Wētā 动画序列主管 Aidan Martin 称这是“两种专长的独特混搭，此前没人这么干过”；LAIKA 的 CG 动画负责人 Benoit Dubic 表示本片要做出比过往更大的电影尺度；Wētā VFX 主管 Dan Macarin 则强调目标是保留定格的“人性质感”。",
+            "关键亮点：\n- 影片在 BFI 伦敦电影节首映后拿到 Rotten Tomatoes 100%，被视为 2027 年第 99 届奥斯卡最佳视觉效果的有力竞争者。\n- 合作重点在“数字特效不破坏定格手感”，而非用 CG 替代实拍木偶。",
+            "为什么值得看：这是“高保真 CG 与手工定格共存”的完整工业案例，对做风格化动画的团队是可复用的流程参考。"
+          ],
+          "sources": [
+            "豆包"
+          ],
+          "unverified": false,
+          "url": "https://80.lv/articles/how-w-t-fx-brought-digital-vfx-to-laika-s-stop-motion-film-wildwood",
+          "time": "2026-12-15"
+        },
+        {
+          "id": 18,
+          "title": "AI 驱动游戏引擎 Immens 公布首支预告与“初始投资”，2027 年早期访问",
+          "summary": "摘要：由 Epic 等公司老兵组成的 Immens 发布首支预告，并宣布获得来自“游戏与技术合作伙伴”的未披露金额初始投资。团队称已完成核心引擎、渲染器与工具集，包含虚拟化几何、实时全局光照、世界生成、编辑器，以及材质、粒子等数十个工具，计",
+          "paragraphs": [
+            "摘要：由 Epic 等公司老兵组成的 Immens 发布首支预告，并宣布获得来自“游戏与技术合作伙伴”的未披露金额初始投资。团队称已完成核心引擎、渲染器与工具集，包含虚拟化几何、实时全局光照、世界生成、编辑器，以及材质、粒子等数十个工具，计划 2027 年开启早期访问。",
+            "关键亮点：\n- 创始阵容包括 Arjan Brussee（Guerrilla Games 联合创始人）、Sjoerd De Jong（曾在 Epic 负责开发者体验）、Michal Valient（曾在 Epic 负责 UE 核心组件）。\n- 定位是跳出“标准化 + 高成本”循环：用更少的人、更短的时间、更小的预算做游戏。\n- 正在招聘引擎开发者，产品尚未进入公开发布阶段。",
+            "为什么值得看：这是一支真正做过 UE 管线的团队，试图用 AI 重写“引擎经济学”，成败会直接影响中小工作室的选题空间。"
+          ],
+          "sources": [
+            "豆包",
+            "莉莉"
+          ],
+          "unverified": false,
+          "url": "https://nuryxon.com/news/ai-powered-game-engine-immens-secures-initial-investment-and-debuts-first-trailer?lang=en",
+          "time": "2026-12-15"
+        },
+        {
+          "id": 19,
+          "title": "乐元素 UE5 大世界 ARPG《白银之城》全球公测，预约量超 3,500 万",
+          "summary": "摘要：12 月 14 日，乐元素自研自发的虚幻引擎 5 大世界侦探 ARPG《白银之城》在 PC、PS5、iOS 与安卓平台全球同步公测，此前全平台预约量已超 3,500 万。游戏以维多利亚时代美学为灵感，玩家扮演重返城市的侦探，进行城市探",
+          "paragraphs": [
+            "摘要：12 月 14 日，乐元素自研自发的虚幻引擎 5 大世界侦探 ARPG《白银之城》在 PC、PS5、iOS 与安卓平台全球同步公测，此前全平台预约量已超 3,500 万。游戏以维多利亚时代美学为灵感，玩家扮演重返城市的侦探，进行城市探索、案件调查、线索搜集与推理解谜，并融合角色切换与实时战斗。",
+            "关键亮点：\n- 采用 UE5 打造，首发支持 DLSS 4.5 与硬件加速光追反射等高规格渲染特性（据 WorkBuddy 整理）。\n- 乐元素为此自建动捕中心，休闲大厂以高规格 UE5 大世界切入二次元赛道。",
+            "为什么值得看：国产大世界游戏的全球首发量级，是观察国产 3A 化与跨端发行能力的样本。"
+          ],
+          "sources": [
+            "WorkBuddy"
+          ],
+          "unverified": false,
+          "url": "https://www.bjnews.com.cn/detail/1797235812129209.html",
+          "time": "2026-12-15"
+        },
+        {
+          "id": 20,
+          "title": "Lady Gaga 加盟《巫师 4》，饰演辛特拉女总督 Aurelia Vanderhoff",
+          "summary": "摘要：CD Projekt Red 确认 Lady Gaga 在《巫师 4》中饰演新反派 Aurelia Vanderhoff——辛特拉冷酷的女总督。她提供面部形象与配音，这是她首次参与游戏项目。角色在 TGA 2026 上首次亮相，画面中",
+          "paragraphs": [
+            "摘要：CD Projekt Red 确认 Lady Gaga 在《巫师 4》中饰演新反派 Aurelia Vanderhoff——辛特拉冷酷的女总督。她提供面部形象与配音，这是她首次参与游戏项目。角色在 TGA 2026 上首次亮相，画面中她擦去脸上的血；游戏计划 2028 年推出。",
+            "关键亮点：\n- 游戏总监 Sebastian Kalemba 对 IGN 称该角色“极具策略性、非常聪明、层次丰富”，是“玩家与读者此前从未体验过的独特生物”；叙事总监称角色在选角前已设计完成。\n- 由于形象让人联想到她在《美国恐怖故事》中的吸血鬼伯爵夫人，玩家一度猜测角色是吸血鬼。\n- 部分玩家对“全球巨星的脸进入巫师世界”表达不满，讨论集中在沉浸感与角色设计。",
+            "为什么值得看：一线流行巨星以“形象+配音”深度绑定 3A 角色，是游戏与娱乐工业交叉的新范式，也会影响后续大作的选角策略。",
+            "---"
+          ],
+          "sources": [
+            "豆包",
+            "Gemini"
+          ],
+          "unverified": false,
+          "url": "https://80.lv/articles/cintra-welcomes-lady-gaga-as-aurelia-vanderhoff-in-the-witcher-4",
+          "time": "2026-12-15"
+        }
+      ]
+    },
+    {
+      "name": "名人动态",
+      "items": [
+        {
+          "id": 21,
+          "title": "习近平在迈阿密 G20 峰会发表《建设合作伙伴关系 促进世界经济增长》重要讲话",
+          "summary": "摘要：当地时间 12 月 14 日上午，国家主席习近平在迈阿密出席二十国集团领导人第二十一次峰会，在第一阶段会议“增长和去监管”议题下发表题为《建设合作伙伴关系 促进世界经济增长》的重要讲话，美国总统特朗普主持会议。这是继昨日启程赴峰会后的",
+          "paragraphs": [
+            "摘要：当地时间 12 月 14 日上午，国家主席习近平在迈阿密出席二十国集团领导人第二十一次峰会，在第一阶段会议“增长和去监管”议题下发表题为《建设合作伙伴关系 促进世界经济增长》的重要讲话，美国总统特朗普主持会议。这是继昨日启程赴峰会后的重大新进展。",
+            "关键亮点：\n- 提出三点意见：筑牢稳健强韧的全球增长基础、营造开放包容的全球增长环境、拓展合作共赢的全球增长路径；强调“保护主义保护不出新产业、新就业，也保护不出竞争力”。\n- 中方同联合国贸发会议发布《全球投资指导原则》10 年政策回顾等两份报告。\n- 习近平指出，中国致力于实现中华民族伟大复兴、特朗普总统致力于“让美国再次伟大”，各成员的发展蓝图可以相互对接、并行不悖、互相成就。",
+            "为什么值得看：在全球经济与贸易摩擦背景下，G20 峰会与中美元首互动是全球市场关注的核心变量。"
+          ],
+          "sources": [
+            "WorkBuddy",
+            "Gemini",
+            "莉莉"
+          ],
+          "unverified": false,
+          "url": "https://www.tkww.hk/a/202612/15/AP6b20200ae4b037d4c053d8c5.html",
+          "time": "2026-12-15"
+        },
+        {
+          "id": 22,
+          "title": "特朗普在迈阿密主持 G20 两天峰会，周二晚与习近平共进晚餐",
+          "summary": "摘要：美国总统特朗普于 12 月 14 日起在迈阿密 Trump National Doral 主持为期两天的 G20 领导人峰会，议题聚焦贸易、战争与和平。他周日晚抵达时表示将讨论“贸易、战争与和平，尤其聚焦和平”。峰会高点是周二晚与习近",
+          "paragraphs": [
+            "摘要：美国总统特朗普于 12 月 14 日起在迈阿密 Trump National Doral 主持为期两天的 G20 领导人峰会，议题聚焦贸易、战争与和平。他周日晚抵达时表示将讨论“贸易、战争与和平，尤其聚焦和平”。峰会高点是周二晚与习近平的双边晚餐，这是年内中美元首第四次会晤，白宫称预计不会有重大宣布。",
+            "关键亮点：\n- 特朗普表示预计延长把对华关税限制在 20% 的贸易休战；双方预计将讨论 AI、经济与地缘政治，并盘点现行贸易协议。\n- 南非作为 G20 创始成员被排除在外，乌克兰总统泽连斯基未受邀，峰会代表性成为争议焦点；沙特王储未到场，改由外交大臣出席。\n- 特朗普周一还将签署与越南的贸易协议，并会见土耳其总统埃尔多安及中亚国家领导人；美国本届 G20 轮值主席国任期结束后由英国接任。",
+            "为什么值得看：东道主主动剔除创始成员、又把中美元首晚餐设为压轴，让本届 G20 的议事规则与中美休战前景同时成为看点。"
+          ],
+          "sources": [
+            "豆包",
+            "Gemini",
+            "莉莉"
+          ],
+          "unverified": false,
+          "url": "https://www.reuters.com/world/us/trump-gathers-world-leaders-south-florida-g20-summit-2026-12-14/",
+          "time": "2026-12-15"
+        },
+        {
+          "id": 23,
+          "title": "黄仁勋“Nvidia 芯片出口”丑闻继续发酵：商务部长 Lutnick 周四将赴参议院作证",
+          "summary": "摘要：美国商务部长 Howard Lutnick 将于周四出席参议院银行委员会听证，就商务部在中国获得英伟达最强 AI 芯片一事中的角色接受两党议员质询。此前黄仁勋已在该委员会作证承认有英伟达芯片被走私至中国大陆。两党多名参议员还计划敦促 ",
+          "paragraphs": [
+            "摘要：美国商务部长 Howard Lutnick 将于周四出席参议院银行委员会听证，就商务部在中国获得英伟达最强 AI 芯片一事中的角色接受两党议员质询。此前黄仁勋已在该委员会作证承认有英伟达芯片被走私至中国大陆。两党多名参议员还计划敦促 Lutnick 立即严查违规出口，包括撤销部分销售硬件许可证。",
+            "关键亮点：\n- 议员预计追问：为何商务部未用出口管制工具阻止先进芯片流向中国；为何 Megaspeed 自 2024 年被调查、直到 11 月 23 日才被列入贸易黑名单；为何批准向与黑名单实体有关联的公司发放 H200 许可证；为何直到 2026 年 11 月才限制远程租用芯片的漏洞。\n- 参议员还将追问 Lutnick 何时得知黄仁勋与 Megaspeed 高管 Alice Huang 的关系、以及他是否把家族与黄仁勋的财务利益置于国家安全之上；相关指控仍在调查中，未有定论。\n- 英伟达海外业务正从“销售”转向保留所有权的“只租不卖”模式，分析师估算其对营收确认的影响达数百亿美元量级（据 WorkBuddy 整理）。",
+            "为什么值得看：这是 AI 算力供应链第一次把企业 CEO、内阁部长与国会听证绑在同一条调查线上，结果会重塑芯片出口规则的执行方式。"
+          ],
+          "sources": [
+            "豆包",
+            "WorkBuddy",
+            "莉莉"
+          ],
+          "unverified": false,
+          "url": "https://www.reuters.com/world/china/five-questions-us-lawmakers-are-likely-ask-lutnick-2026-12-14/",
+          "time": "2026-12-15"
+        },
+        {
+          "id": 24,
+          "title": "以色列新政府启动 10·7 事件国家调查，内塔尼亚胡公开反对",
+          "summary": "摘要：以色列新任总理 Gadi Eisenkot 领导的政府于 12 月 14 日一致投票批准成立 10·7 袭击事件国家调查委员会，这是以色列最有力的公共调查形式，内塔尼亚胡政府三年来一直拒绝设立。委员会授权范围回溯至 2014 年加沙战",
+          "paragraphs": [
+            "摘要：以色列新任总理 Gadi Eisenkot 领导的政府于 12 月 14 日一致投票批准成立 10·7 袭击事件国家调查委员会，这是以色列最有力的公共调查形式，内塔尼亚胡政府三年来一直拒绝设立。委员会授权范围回溯至 2014 年加沙战争结束，涵盖外交、军事与情报决策，也包括 Eisenkot 本人担任总参谋长期间的决策。",
+            "关键亮点：\n- Eisenkot 在内阁会议上称“无法抹去过去的失败与战争的痛苦，但可以为过去与未来承担责任”，并称设立委员会是“疗愈之路”。\n- 委员会成员由最高法院院长任命，拥有准司法权力，可强制传唤作证、调取文件，并就责任人提出建议；内塔尼亚胡很可能被传唤。\n- 内塔尼亚胡及利库德集团批评委员会“政治化且有偏见、结论预先确定”；受害者家属组织则欢迎该决定。",
+            "为什么值得看：调查范围覆盖到现任总理本人的任期，等于把以色列最高层的战时决策整体置于司法审查之下。"
+          ],
+          "sources": [
+            "豆包",
+            "莉莉"
+          ],
+          "unverified": false,
+          "url": "https://www.reuters.com/world/middle-east/israels-new-government-launches-long-awaited-october-7-inquest-2026-12-14/",
+          "time": "2026-12-15"
+        },
+        {
+          "id": 25,
+          "title": "特斯拉 FSD 订阅地区名单新增“中国”，中国客服称暂未收到通知",
+          "summary": "摘要：12 月 14 日，特斯拉官网显示，FSD（监督版）已开放订阅的地区名单中新增中国。但特斯拉中国官网尚未出现相关订阅页面，中国官方客服表示“目前国内还没有收到相关通知”，如有新政策将通过官方渠道公布。马斯克同日表示，所有搭载 AI4 ",
+          "paragraphs": [
+            "摘要：12 月 14 日，特斯拉官网显示，FSD（监督版）已开放订阅的地区名单中新增中国。但特斯拉中国官网尚未出现相关订阅页面，中国官方客服表示“目前国内还没有收到相关通知”，如有新政策将通过官方渠道公布。马斯克同日表示，所有搭载 AI4 硬件的特斯拉车型均具备成为 Robotaxi 的能力（据 WorkBuddy 整理）。",
+            "关键亮点：\n- 此前 12 月 4 日，特斯拉中国官网已下架 EAP 增强型辅助驾驶的单独购买选项，仅保留 6.4 万元“特斯拉辅助驾驶套件”，适用于搭载 HW4.0（AI4）且在适配清单内的 10 款车型，属 L2 级组合驾驶辅助。\n- 海外市场已转向订阅制：美国自今年 2 月 14 日起取消 8,000 美元一次性买断，改为每月 99 美元订阅；若国内落地订阅，车主无需一次性支付 6.4 万元。\n- 功能扩展仍须通过国内监管合规审核，落地节奏待官方确认。",
+            "为什么值得看：FSD 入华信号对智能驾驶估值影响直接，但“名单新增”与“正式开通”之间还隔着监管与本地化两道门。"
+          ],
+          "sources": [
+            "WorkBuddy",
+            "莉莉"
+          ],
+          "unverified": false,
+          "url": "https://news.mydrivers.com/1/1173/1173137.htm",
+          "time": "2026-12-15"
+        }
+      ]
+    }
+  ]
+}
