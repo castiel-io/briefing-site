@@ -1,0 +1,444 @@
+{
+  "date": "2026-12-16",
+  "sections": [
+    {
+      "name": "AI 综合",
+      "items": [
+        {
+          "id": 1,
+          "title": "OpenAI 发布 Skydive：ChatGPT 用实时视频加语音操控 Mac，响应快 17 倍",
+          "summary": "摘要：OpenAI 上线 Skydive，作为 ChatGPT macOS 桌面端的新交互层：用户用语音或文字下达指令，模型识别屏幕内容、移动指针、点击、输入、切换应用，并在屏幕上叠加图形标注自己的操作。底层依赖 GPT-6.1 Terra",
+          "paragraphs": [
+            "摘要：OpenAI 上线 Skydive，作为 ChatGPT macOS 桌面端的新交互层：用户用语音或文字下达指令，模型识别屏幕内容、移动指针、点击、输入、切换应用，并在屏幕上叠加图形标注自己的操作。底层依赖 GPT-6.1 Terra 与重建后的电脑操作栈，从“截图—推理—执行—再截图”改为直接流式读取整块桌面视频，语音指令以音频 token 同步送入。",
+            "关键亮点：\n- 官方称响应速度为旧版 computer use 的 17 倍（Fastest 档 26 倍），OSWorld 2.1 任务平均约 2 分钟完成，旧版约 11 分钟，准确率相近。\n- 今日起向 EEA、英国、瑞士之外的 Pro 用户及全球 Business Premium 用户开放，Windows 与欧洲区 Pro 随后跟进。\n- 可随时接管、打断或改向，屏幕与音频不留存，属于“人做主、AI 执行”的半自主形态。",
+            "为什么值得看：视频流式输入替代截图轮询，可能成为下一代 computer-use 的通用架构，把电脑操作从演示推向日常可用。"
+          ],
+          "sources": [
+            "豆包",
+            "莉莉"
+          ],
+          "unverified": false,
+          "url": "https://openai.com/index/meet-skydive",
+          "time": "2026-12-16"
+        },
+        {
+          "id": 2,
+          "title": "Anthropic 公布内部 Agent 规模：10 月约 4.3 万个同时运行，是员工数的 8 倍",
+          "summary": "摘要：Anthropic Institute 发布报告《Evidence from scaling agents at Anthropic》，披露 3 月至 10 月八个月内部数据：10 月其最常用内部平台约有 43,000 个 Claud",
+          "paragraphs": [
+            "摘要：Anthropic Institute 发布报告《Evidence from scaling agents at Anthropic》，披露 3 月至 10 月八个月内部数据：10 月其最常用内部平台约有 43,000 个 Claude Agent 同时运行，同期员工约 5,300 人；8 月时并发数约 30,000 个。",
+            "关键亮点：\n- 以 10 个以上 Agent 组队工作的占比从 3 月的 1% 升至 10 月的 72%；研究人员每日并发 Agent 中位数从约 3 个升至 10 个，头部十分之一至少 50 个。\n- 14 项受控测试中，100 个 Agent 的团队达到最终成绩 95% 的速度约为 10 个 Agent 团队的 10 倍，输出 token 只多用 14%——加 Agent 主要买的是速度，不是原本够不到的结果。\n- 约三分之一的输出 token 用于 Agent 自检或互检；全部数字为 Anthropic 内部测量，未经独立审计。",
+            "为什么值得看：这是前沿实验室首次系统公开“Agent 劳动力”的规模与边际收益，研究产能开始按并发 Agent 团队计量，而不只是人数与算力。"
+          ],
+          "sources": [
+            "莉莉"
+          ],
+          "unverified": false,
+          "url": "https://www.tao.media/anthropic-measures-how-43-000-claude-agents-work-and-scale-in-teams/",
+          "time": "2026-12-16"
+        },
+        {
+          "id": 3,
+          "title": "Sakana AI 开源编程 Agent Sakana Code，并发布编排模型 Fugu Max v2",
+          "summary": "摘要：日本 Sakana AI 发布 Sakana Code，其核心引擎与 CLI 以 Apache 2.0 在 GitHub 开源，提供 macOS 桌面应用与 macOS/Linux CLI；默认模型为同步发布的编排模型 Fugu Ma",
+          "paragraphs": [
+            "摘要：日本 Sakana AI 发布 Sakana Code，其核心引擎与 CLI 以 Apache 2.0 在 GitHub 开源，提供 macOS 桌面应用与 macOS/Linux CLI；默认模型为同步发布的编排模型 Fugu Max v2，也可通过 API 直接调用，定价为输入 1 美元、输出 4.5 美元、缓存输入 0.1 美元（每百万 token）。",
+            "关键亮点：\n- Fugu Max v2 在一个 OpenAI 兼容接口后编排开放、闭源与定制模型池，端到端训练调度；模型本身是付费闭源 API，开源的只是 Agent 框架。\n- 官方评测中 Sakana Code 加 Fugu Max v2 在五项基准平均 75.4%（xhigh 档，每任务 0.57 美元），数字为 Sakana 自行运行，对比模型来自第三方公开评测，口径不完全一致。\n- Windows 版尚未推出，欧盟/欧洲经济区暂未开放。",
+            "为什么值得看：“开源框架加低价编排模型”正成为控制编程 Agent 账单的新路线，框架与模型可以分开选、分开换。"
+          ],
+          "sources": [
+            "Gemini",
+            "莉莉"
+          ],
+          "unverified": false,
+          "url": "https://sakana.ai/sakana-code-release/",
+          "time": "2026-12-16"
+        },
+        {
+          "id": 4,
+          "title": "Claude Enterprise 上线 Auto 自动模型路由（beta）",
+          "summary": "摘要：Anthropic 为 Claude Enterprise 客户推出 Auto 路由（beta），读取对话第一条消息后自动决定使用 Haiku、Sonnet 还是 Opus 及推理强度，简单任务直接落到 Haiku。符合资格的组织需管",
+          "paragraphs": [
+            "摘要：Anthropic 为 Claude Enterprise 客户推出 Auto 路由（beta），读取对话第一条消息后自动决定使用 Haiku、Sonnet 还是 Opus 及推理强度，简单任务直接落到 Haiku。符合资格的组织需管理员手动开启，开启后成为默认，用户仍可自行切换模型；中途改模型会因整段对话需重新处理而更贵。",
+            "关键亮点：\n- 内部测试中总体支出基本持平，但原来默认 Sonnet 或 Haiku 的组织花费略增。\n- 仅在新界面可用；零数据留存、HIPAA 配置与自管密钥的组织暂不支持。",
+            "为什么值得看：成本控制正从“人工选模型”变成“平台自动定价”，路由策略将直接决定企业账单结构。"
+          ],
+          "sources": [
+            "豆包"
+          ],
+          "unverified": false,
+          "url": "https://the-decoder.com/claude-enterprise-gets-an-automatic-model-router-that-picks-between-haiku-sonnet-and-opus/",
+          "time": "2026-12-16"
+        },
+        {
+          "id": 5,
+          "title": "Claude 支持在 iOS / Android 上一句话生成桌面小组件",
+          "summary": "摘要：Anthropic 上线自定义小组件功能：用户描述需求后，Claude 生成一个运行在本机的小组件，相当于不用上架的迷你应用，可在系统添加小组件时选用，也能直接从对话加到主屏，并可把已连接的 App 或网站作为知识库。",
+          "paragraphs": [
+            "摘要：Anthropic 上线自定义小组件功能：用户描述需求后，Claude 生成一个运行在本机的小组件，相当于不用上架的迷你应用，可在系统添加小组件时选用，也能直接从对话加到主屏，并可把已连接的 App 或网站作为知识库。",
+            "关键亮点：\n- 面向 Pro、Max、Ultra 订阅者，要求 Android 12+、iOS/iPadOS 26.4+。\n- 这是“动态界面”路线在应用商店规则之外的一次绕行，轻量工具的发布门槛被进一步压低。",
+            "为什么值得看：模型开始自己造 UI，应用商店的分发垄断第一次出现可绕开的缝隙。"
+          ],
+          "sources": [
+            "豆包"
+          ],
+          "unverified": false,
+          "url": "https://techcrunch.com/2026/12/15/claude-now-lets-you-create-widgets-on-ios-and-android/",
+          "time": "2026-12-16"
+        },
+        {
+          "id": 6,
+          "title": "英国 CMA 要求 WhatsApp 向第三方 AI Agent 开放",
+          "summary": "摘要：英国竞争与市场管理局（CMA）责令 Meta 允许第三方 AI Agent 通过 WhatsApp 服务用户。Meta 此前禁止企业用 WhatsApp Business API 提供通用聊天机器人，个人助手 Instinct 表示 ",
+          "paragraphs": [
+            "摘要：英国竞争与市场管理局（CMA）责令 Meta 允许第三方 AI Agent 通过 WhatsApp 服务用户。Meta 此前禁止企业用 WhatsApp Business API 提供通用聊天机器人，个人助手 Instinct 表示 12 月 14 日起被切断与用户的联系，只能引导用户迁往 Signal、Telegram、iMessage 与自家应用；CMA 在既有反垄断调查期间先行介入。",
+            "关键亮点：\n- CMA 首席执行官 Sarah Cardell 明确表示担心 Meta 阻止竞争性 AI Agent 进入，并提到 Meta 自家 Muse 已在英国提供服务。\n- 这是监管首次把“消息平台对 AI Agent 的准入”当作竞争问题处理。",
+            "为什么值得看：Agent 入口之争进入执法阶段，超级 App 用 API 政策封锁竞品的空间正在被压缩。"
+          ],
+          "sources": [
+            "豆包"
+          ],
+          "unverified": false,
+          "url": "https://techcrunch.com/2026/12/15/uks-cma-orders-whatsapp-to-allow-other-ai-agents-after-it-blocked-instinct/",
+          "time": "2026-12-16"
+        },
+        {
+          "id": 7,
+          "title": "Nvidia 据报暂停四款合规 AI 芯片对华出货",
+          "summary": "摘要：据 Reuters 引述两名知情人士，Nvidia 已暂停向中国出货多款 AI 芯片，尽管这些产品本身符合美国出口管制。受影响的包括 L20、RTX Pro 5000 与 RTX Pro 6000D 等四款，同时取消新款 RTX Pr",
+          "paragraphs": [
+            "摘要：据 Reuters 引述两名知情人士，Nvidia 已暂停向中国出货多款 AI 芯片，尽管这些产品本身符合美国出口管制。受影响的包括 L20、RTX Pro 5000 与 RTX Pro 6000D 等四款，同时取消新款 RTX Pro 5500 的 12 月发货计划。字节跳动、阿里、腾讯此前合计下单超过 300 万张，价值逾 350 亿美元。知情人士未说明停供原因与持续时间，该消息尚无官方确认。",
+            "关键亮点：\n- 时间点紧接美国两党对 Nvidia 及黄仁勋的调查。\n- 这批降规版主要供中国企业跑推理、部分用于训练小模型，停供会直接抬高国内算力缺口。",
+            "为什么值得看：连“合规降规卡”都被按下暂停键，说明管制焦点已从参数红线转向渠道与去向核查。"
+          ],
+          "sources": [
+            "豆包"
+          ],
+          "unverified": false,
+          "url": "https://techcrunch.com/2026/12/15/nvidia-reportedly-pauses-ai-chip-shipments-to-china/",
+          "time": "2026-12-16"
+        },
+        {
+          "id": 8,
+          "title": "Perplexity 以 350 亿美元估值完成新一轮融资，Nvidia 参投",
+          "summary": "摘要：Perplexity CEO Aravind Srinivas 在年终回顾中透露，公司近期以 350 亿美元估值完成融资并获得 Nvidia“大额支持”，未披露轮次规模；上一轮是 2025 年 9 月的 2 亿美元、200 亿美元估值",
+          "paragraphs": [
+            "摘要：Perplexity CEO Aravind Srinivas 在年终回顾中透露，公司近期以 350 亿美元估值完成融资并获得 Nvidia“大额支持”，未披露轮次规模；上一轮是 2025 年 9 月的 2 亿美元、200 亿美元估值。同期披露企业业务已占收入 48%，覆盖 52 家财富 100 强；年内处理 token 超过 1 quadrillion，其中 74% 属 Agent 任务。",
+            "关键亮点：\n- 估值一年半内接近翻倍，收入结构明显向企业 Agent 倾斜，而非消费者订阅。\n- Nvidia 直接入股应用层公司，延续“芯片商押注推理需求”的策略。",
+            "为什么值得看：资本仍在向“企业 Agent”集中，消费级 AI 浏览器则被判定为增长乏力。"
+          ],
+          "sources": [
+            "豆包"
+          ],
+          "unverified": false,
+          "url": "https://techcrunch.com/2026/12/14/perplexity-raises-at-35-billion-valuation-with-participation-from-nvidia/",
+          "time": "2026-12-16"
+        },
+        {
+          "id": 9,
+          "title": "Oracle 称微软退租的 GPU 数小时内以更高价转售，AI 投资至 2030 年资金到位",
+          "summary": "摘要：Oracle 在季度财报电话会上确认微软已终止一份大型 Oracle 云 GPU 集群合同，同时称这批 GPU 在数小时内就签下新客户且价格更高。公司另称 2027—2030 财年投资周期资金已全额到位（不含存量债务再融资），并宣布得",
+          "paragraphs": [
+            "摘要：Oracle 在季度财报电话会上确认微软已终止一份大型 Oracle 云 GPU 集群合同，同时称这批 GPU 在数小时内就签下新客户且价格更高。公司另称 2027—2030 财年投资周期资金已全额到位（不含存量债务再融资），并宣布得州 Abilene 的吉瓦级 AI 数据中心园区提前完工。",
+            "关键亮点：\n- 本季收入同比增长 38% 至 221 亿美元，超出华尔街预期。\n- “退租即转售”被当作算力仍然紧俏的证据，与“AI 泡沫”叙事正面对撞。",
+            "为什么值得看：一方退租、一方秒接单，是判断 2026 年算力供需是否过剩最直接的一手信号。"
+          ],
+          "sources": [
+            "豆包"
+          ],
+          "unverified": false,
+          "url": "https://techcrunch.com/2026/12/14/oracle-said-it-immediately-sold-microsofts-abandoned-gpus/",
+          "time": "2026-12-16"
+        },
+        {
+          "id": 10,
+          "title": "Anthropic 上市后首个大额解禁日：最多 3.03 亿股可流通",
+          "summary": "摘要：12 月 15 日，Anthropic 迎来 11 月 IPO 后首个大额限售解禁窗口：按最终招股书，最多 3.03 亿股 Class A 与 Class N 股票（约占总股本 2.2%、IPO 发行股数约 27%）自当日起可出售，按",
+          "paragraphs": [
+            "摘要：12 月 15 日，Anthropic 迎来 11 月 IPO 后首个大额限售解禁窗口：按最终招股书，最多 3.03 亿股 Class A 与 Class N 股票（约占总股本 2.2%、IPO 发行股数约 27%）自当日起可出售，按周一收盘价计价值约 370 亿美元。解禁只是“可以卖”，不代表实际抛售。",
+            "关键亮点：\n- 后续解禁已排定：1 月 5 日再解禁最多 3.03 亿股，1 月 19 日最多 3.53 亿股；联合创始人等最大股东锁定至 2027 年晚些时候。\n- Anthropic 另将于 12 月 21 日开盘前加入 Nasdaq-100 指数，解禁供给与指数基金需求在同一周相遇。",
+            "为什么值得看：这是检验二级市场对万亿级 AI 公司估值承接力的首个真实试金石。"
+          ],
+          "sources": [
+            "Gemini",
+            "莉莉"
+          ],
+          "unverified": false,
+          "url": "https://www.barrons.com/articles/anthropic-stock-ai-trade-85387840",
+          "time": "2026-12-16"
+        },
+        {
+          "id": 11,
+          "title": "GitHub 研究：Copilot Fusion 编程任务估算能耗比次优方案低 41%",
+          "summary": "摘要：GitHub 与微软 AI for Good Lab 发布分析：在 Terminal-Bench 4.1 上，Copilot Fusion Max 每次尝试估算能耗 471 Wh、成本 6.02 美元，成功率 71.2%；次优的 Cl",
+          "paragraphs": [
+            "摘要：GitHub 与微软 AI for Good Lab 发布分析：在 Terminal-Bench 4.1 上，Copilot Fusion Max 每次尝试估算能耗 471 Wh、成本 6.02 美元，成功率 71.2%；次优的 Claude Code 加 Opus 5.5 Max 为 800 Wh、14.30 美元，成功率 65.8%。即成本低 58%、估算能耗低 41%。",
+            "关键亮点：\n- 节省约三分之二来自模型组合：37,447 次请求中，低成本模型写了近三分之二的输出；Fusion 总 token 用量也少 56%。\n- 能耗为基于 token 的模型估算而非电表实测，闭源模型用同等性能开源模型做代理校准，节省区间估为 36%—46%。",
+            "为什么值得看：在数据中心电力瓶颈下，“每任务能效”正成为编程 Agent 的核心工程指标，编排路由同时省钱省电。"
+          ],
+          "sources": [
+            "Gemini",
+            "莉莉"
+          ],
+          "unverified": false,
+          "url": "https://blog.github.com/ai-and-ml/github-copilot/how-github-copilot-fusion-can-save-energy-on-coding-agent-tasks/",
+          "time": "2026-12-16"
+        },
+        {
+          "id": 12,
+          "title": "Phonon 开源三款 12–22MB 端侧 TTS 模型",
+          "summary": "摘要：Gradium 在 Hugging Face 开源三款更小的英文语音合成模型，最小仅 11.5MB，比 10 月发布的 Phonon 小 5 倍以上，目标是跑在单片机、可穿戴、玩具、车机、浏览器与老手机上。三款分别为 9 个内置音色版",
+          "paragraphs": [
+            "摘要：Gradium 在 Hugging Face 开源三款更小的英文语音合成模型，最小仅 11.5MB，比 10 月发布的 Phonon 小 5 倍以上，目标是跑在单片机、可穿戴、玩具、车机、浏览器与老手机上。三款分别为 9 个内置音色版、支持自定义克隆音版与可自由设计音色版，编解码器同步从 10.3M 参数压到 2.7M。",
+            "关键亮点：\n- Phonon 13M 字错率 1.83%，优于 10 月的 31M 版本（2.08%）；盲听对战中新模型更受欢迎。\n- 全部为开放权重，可在 Gradium Studio 设计或克隆音色后下载。",
+            "为什么值得看：把可定制音色的 TTS 压进 20MB 以内，端侧语音交互的成本门槛被彻底改写。"
+          ],
+          "sources": [
+            "豆包"
+          ],
+          "unverified": false,
+          "url": "https://huggingface.co/blog/phonon-small",
+          "time": "2026-12-16"
+        },
+        {
+          "id": 13,
+          "title": "Wikimedia 硬件成本一年翻三倍，AI 爬虫流量加剧压力",
+          "summary": "摘要：Wikimedia Foundation 披露，过去一年服务器等硬件支出涨到每年 1,300 万美元，此前为 400—500 万美元。基金会指出昂贵的机器人与爬虫流量正在压垮基础设施，技术相关投入已占整体预算约一半，且预计短期不会缓解",
+          "paragraphs": [
+            "摘要：Wikimedia Foundation 披露，过去一年服务器等硬件支出涨到每年 1,300 万美元，此前为 400—500 万美元。基金会指出昂贵的机器人与爬虫流量正在压垮基础设施，技术相关投入已占整体预算约一半，且预计短期不会缓解。",
+            "关键亮点：\n- 成本上涨同时来自硬件价格周期与 AI 抓取带来的负载。\n- 这是开放内容平台首次把“AI 爬虫”量化成具体预算压力。",
+            "为什么值得看：AI 训练与检索的外部成本正在回流到公共知识基础设施，付费授权或限流恐怕只是时间问题。"
+          ],
+          "sources": [
+            "豆包"
+          ],
+          "unverified": false,
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1056516/wikimedia-wikipedia-hardware-costs-ai-bots",
+          "time": "2026-12-16"
+        },
+        {
+          "id": 14,
+          "title": "Kodiak AI 在德州高速开启商业无人重卡运输",
+          "summary": "摘要：Kodiak AI 宣布其一辆无人重卡已在德州 I-45（达拉斯—休斯顿）上为宜家日常运货，驾驶位不再配备安全员。此前四年间该公司为宜家完成近 1,400 趟、80 万英里运输，12 月 5 日撤掉安全员，计划年底前把无人车队扩到 5",
+          "paragraphs": [
+            "摘要：Kodiak AI 宣布其一辆无人重卡已在德州 I-45（达拉斯—休斯顿）上为宜家日常运货，驾驶位不再配备安全员。此前四年间该公司为宜家完成近 1,400 趟、80 万英里运输，12 月 5 日撤掉安全员，计划年底前把无人车队扩到 5 辆。",
+            "关键亮点：\n- Kodiak 由此与 Aurora 一同进入“高速无人商业货运”的极少数俱乐部。\n- 创始人 Don Burnette 称最难的不是技术而是“证明安全”，传统车规验证方法在非确定性场景下失效。",
+            "为什么值得看：干线物流是自动驾驶最早跑通商业闭环的场景之一，“去安全员”是真正的分水岭。"
+          ],
+          "sources": [
+            "豆包"
+          ],
+          "unverified": false,
+          "url": "https://techcrunch.com/2026/12/14/kodiak-ai-makes-the-leap-to-commercial-driverless-trucking-on-public-highways/",
+          "time": "2026-12-16"
+        }
+      ]
+    },
+    {
+      "name": "3D·游戏",
+      "items": [
+        {
+          "id": 15,
+          "title": "UE 5.8 插件 Ezio EyeCast：给 MetaHuman 加实时角膜反射",
+          "summary": "摘要：灯光与特效艺术家 Ezz El-Din Hegazy 发布 UE 5.8 插件 Ezio EyeCast，为 MetaHuman 提供实时角膜反射：插件抓取场景画面，让艺术家直接指定“眼睛里反射什么”，例如对话戏中反射对面演员。反射的",
+          "paragraphs": [
+            "摘要：灯光与特效艺术家 Ezz El-Din Hegazy 发布 UE 5.8 插件 Ezio EyeCast，为 MetaHuman 提供实时角膜反射：插件抓取场景画面，让艺术家直接指定“眼睛里反射什么”，例如对话戏中反射对面演员。反射的位置、缩放与曝光可在 Sequencer 中随表演打关键帧，支持 1K/2K/4K 采集，可逐帧、定帧率或按需更新。",
+            "关键亮点：\n- 眼睛反射一直是 MetaHuman 特写显“假”的主因之一，此前多为后期手工添加。\n- 可按镜头调度反射内容，属于导演级控制而非纯物理近似；同工作室另有皮肤损伤、毛发风场、泪滴湿痕等 Sequencer 插件。",
+            "为什么值得看：数字人真实感的最后一公里常在眼球，这类实时可导演的反射工具正从后期挪进引擎内。"
+          ],
+          "sources": [
+            "豆包"
+          ],
+          "unverified": false,
+          "url": "https://80.lv/articles/check-out-this-unreal-engine-plug-in-that-adds-real-time-eye-reflections-to-metahumans",
+          "time": "2026-12-16"
+        },
+        {
+          "id": 16,
+          "title": "PixVerse 发布 V7：一次生成最长 60 秒带原生音频视频，最高 2K",
+          "summary": "摘要：PixVerse 于 12 月 15 日发布旗舰视频模型 V7，beta 模式可一次生成最长 60 秒带原生音频的连续视频，单次最多 40 个镜头、直出最高 2K；官方称其在 Artificial Analysis 文生视频榜排名第一",
+          "paragraphs": [
+            "摘要：PixVerse 于 12 月 15 日发布旗舰视频模型 V7，beta 模式可一次生成最长 60 秒带原生音频的连续视频，单次最多 40 个镜头、直出最高 2K；官方称其在 Artificial Analysis 文生视频榜排名第一、图生视频并列第一。V7 已在 PixVerse 网页与移动应用、API 平台及部分第三方平台上线。",
+            "关键亮点：\n- 支持 0.1 秒粒度的时间戳指令，可把剪辑、动作、对白、音乐与音效排在同一条时间线上。\n- 单次可输入最多 50 张图片、5 段视频与 5 段音频作参考；底层为统一多模态骨干 OmniCore，稀疏注意力只计算约 1% 的连接。\n- 官方称生成速度约为同类旗舰模型的五分之一、成本低约 75%，均为官方内部测试口径。",
+            "为什么值得看：AI 视频从“拼 5 秒片段”走向“一次出完整场景”，60 秒连续生成是动画与广告管线的关键门槛。"
+          ],
+          "sources": [
+            "莉莉"
+          ],
+          "unverified": false,
+          "url": "https://pixverse.ai/en/blog/pixverse-unveils-v7",
+          "time": "2026-12-16"
+        },
+        {
+          "id": 17,
+          "title": "Unity 7 进入 Public Beta：CoreCLR 终于进编辑器",
+          "summary": "摘要：Unity 7 开放 Public Beta/Preview 供开发者试用并反馈问题，正式版定于 2027 年初。相对几个月前的 Alpha，最大变化是 CoreCLR 进入编辑器——Unity 长期停留在旧版 Mono 运行时，限制",
+          "paragraphs": [
+            "摘要：Unity 7 开放 Public Beta/Preview 供开发者试用并反馈问题，正式版定于 2027 年初。相对几个月前的 Alpha，最大变化是 CoreCLR 进入编辑器——Unity 长期停留在旧版 Mono 运行时，限制了新 C# 特性与 .NET 生态跟进。",
+            "关键亮点：\n- URP 在 URP Asset 中支持级联阴影混合边框；UI Toolkit 的 Inspector 右键菜单新增“复制到剪贴板”，可直接拷出 USS 声明。\n- 官方建议现用 Unity 6 的团队先升到刚发布的 Unity 6.7 LTS，再平滑过渡到 Unity 7。",
+            "为什么值得看：运行时换代是引擎层面十年一遇的改动，直接影响 C# 工具链、插件生态与迁移成本。"
+          ],
+          "sources": [
+            "豆包",
+            "莉莉"
+          ],
+          "unverified": false,
+          "url": "https://80.lv/articles/unity-7-beta-is-here",
+          "time": "2026-12-16"
+        },
+        {
+          "id": 18,
+          "title": "nWay 宣布关闭，《Power Rangers》系列在线服务将停运",
+          "summary": "摘要：旧金山工作室 nWay（《Power Rangers: Battle for the Grid》《ChronoBlade》）在成立 15 年后宣布关闭，同时停止《Power Rangers》两款作品的在线服务，含《Legacy War",
+          "paragraphs": [
+            "摘要：旧金山工作室 nWay（《Power Rangers: Battle for the Grid》《ChronoBlade》）在成立 15 年后宣布关闭，同时停止《Power Rangers》两款作品的在线服务，含《Legacy Wars》。工作室 2011 年创办，2020 年被 Animoca Brands 收购后转向 Web3，其 nWayPlay 平台已于 2023 年 6 月停运。",
+            "关键亮点：\n- 停服意味着已购内容进入不可玩状态，是“在线依赖型”产品的典型终局风险。\n- 从移动格斗到链改的转型路径未能救活业务。",
+            "为什么值得看：又一家靠授权 IP 起量的中小工作室退场，“买断加在线依赖”正在批量制造玩家的沉没成本。"
+          ],
+          "sources": [
+            "豆包"
+          ],
+          "unverified": false,
+          "url": "https://www.gamesindustry.biz/power-rangers-battle-for-the-grid-and-chronoblade-studio-nway-announces-closure",
+          "time": "2026-12-16"
+        },
+        {
+          "id": 19,
+          "title": "任天堂 eShop 新规 2027 年 1 月 6 日生效，针对低质与误导性商品页",
+          "summary": "摘要：任天堂在开发者门户新增 eShop 内容准则，适用于 2027 年 1 月 6 日及之后上架的所有内容，目标是让玩家更容易发现优质内容、避免误解与混淆。新准则让任天堂可隐藏或下架违规作品，甚至终止发行商账号。",
+          "paragraphs": [
+            "摘要：任天堂在开发者门户新增 eShop 内容准则，适用于 2027 年 1 月 6 日及之后上架的所有内容，目标是让玩家更容易发现优质内容、避免误解与混淆。新准则让任天堂可隐藏或下架违规作品，甚至终止发行商账号。",
+            "关键亮点：\n- 明确指向低质量、误导性与换皮类商品页，而非玩法本身。\n- 处罚手段从“下架单品”延伸到“封发行商账号”，与近期多平台清理 AI 批量上架内容的动作方向一致。",
+            "为什么值得看：商店治理开始从“审游戏”转向“审页面与发行商”，对靠数量铺货的小团队是结构性打击。"
+          ],
+          "sources": [
+            "豆包"
+          ],
+          "unverified": false,
+          "url": "https://www.gamesindustry.biz/nintendo-to-crack-down-on-misleading-and-low-quality-eshop-games-from-january",
+          "time": "2026-12-16"
+        },
+        {
+          "id": 20,
+          "title": "Roblox 在部分移动端免费游戏投放前置广告",
+          "summary": "摘要：Roblox 开始在小范围移动端用户的免费游戏中插入前置广告，广告在游戏加载时出现，5 秒后可跳过。官方称广告内容需通过审核、社区准则、广告标准与适龄性规则；Roblox Plus 订阅者与付费准入游戏不会出现广告，开发者仍按既有比例",
+          "paragraphs": [
+            "摘要：Roblox 开始在小范围移动端用户的免费游戏中插入前置广告，广告在游戏加载时出现，5 秒后可跳过。官方称广告内容需通过审核、社区准则、广告标准与适龄性规则；Roblox Plus 订阅者与付费准入游戏不会出现广告，开发者仍按既有比例获得 70% 分成。",
+            "关键亮点：\n- 这是 Roblox 首次把品牌广告放进游戏加载环节。\n- 用订阅与付费游戏做“无广告”分层，等于给 Plus 增加了一个卖点。",
+            "为什么值得看：UGC 平台开始引入传统广告位，创作者经济的收入结构可能从“卖道具”扩到“卖注意力”。"
+          ],
+          "sources": [
+            "豆包"
+          ],
+          "unverified": false,
+          "url": "https://www.gamesindustry.biz/roblox-implements-pre-roll-ads-in-free-to-play-games-for-small-number-of-mobile-users",
+          "time": "2026-12-16"
+        },
+        {
+          "id": 21,
+          "title": "Cygames 披露《Lost Order》重构内幕：PlatinumGames 退出，转型跨平台免费 RPG",
+          "summary": "摘要：Cygames 在采访中披露，2016 年公布的《Lost Order》已由与 PlatinumGames 联合开发转为 Cygames 与子公司 CyDesignation 主导的内部项目，PlatinumGames 的开发合同已经",
+          "paragraphs": [
+            "摘要：Cygames 在采访中披露，2016 年公布的《Lost Order》已由与 PlatinumGames 联合开发转为 Cygames 与子公司 CyDesignation 主导的内部项目，PlatinumGames 的开发合同已经结束。项目从最初的实时战术玩法彻底转型为回合制免费 RPG，保留部分原始世界观与角色设定，定档 2027 年全球同步登陆 Steam、iOS 与 Android。",
+            "关键亮点：\n- 转折点是 2017 年封闭测试的反馈，Cygames 判断把开发与发行收归一家才能发挥项目潜力。\n- 原制作人松野泰己留任执行剧本总监，吉田明彦任执行美术总监，导演由内部的冈田有二接手。",
+            "为什么值得看：折射出日本传统动作大厂与跨平台巨头在长周期联合开发中的管线磨合与商业化路线调整。"
+          ],
+          "sources": [
+            "Gemini",
+            "莉莉"
+          ],
+          "unverified": false,
+          "url": "https://automaton-media.com/en/news/cygamess-cinematic-rpg-lost-order-no-longer-being-co-developed-by-platinumgames-devs-talk-about-what-changed-during-nearly-10-year-radio-silence/",
+          "time": "2026-12-16"
+        }
+      ]
+    },
+    {
+      "name": "名人动态",
+      "items": [
+        {
+          "id": 22,
+          "title": "普京在 G20 视频讲话称愿和平解决乌克兰问题，欧洲领导人当场反驳",
+          "summary": "摘要：在佛州 Doral 举行的 G20 峰会上，普京以视频形式在全会发言，称莫斯科对与乌克兰的和平解决持开放态度，同时拒绝接受西方对俄军事行动的批评，坚称俄方行动符合国际法。欧洲领导人随即反驳，指其为近五年冲突的唯一责任方、随时可以结束战",
+          "paragraphs": [
+            "摘要：在佛州 Doral 举行的 G20 峰会上，普京以视频形式在全会发言，称莫斯科对与乌克兰的和平解决持开放态度，同时拒绝接受西方对俄军事行动的批评，坚称俄方行动符合国际法。欧洲领导人随即反驳，指其为近五年冲突的唯一责任方、随时可以结束战争。特朗普在会上宣布俄乌达成 12 月 24 日至 26 日的圣诞停火。",
+            "关键亮点：\n- 普京本人未到场，讲话从瓦尔代官邸发出，俄方代表团由外长拉夫罗夫带队。\n- 双方对“谁在阻碍和平”的定性完全对立，短期内难有实质进展。",
+            "为什么值得看：这是俄方在多边场合最直接的一次表态，也是检验后续停火斡旋是否具备政治基础的风向标。"
+          ],
+          "sources": [
+            "豆包",
+            "Gemini",
+            "莉莉"
+          ],
+          "unverified": false,
+          "url": "https://www.npr.org/2026/12/15/nx-s1-6079629/putin-g20-ukraine",
+          "time": "2026-12-16"
+        },
+        {
+          "id": 23,
+          "title": "Elon Musk 在海湖庄园 G20 招待会上与俄外长拉夫罗夫同框，引发舆论争议",
+          "summary": "摘要：SpaceX 与 Tesla CEO Elon Musk 被拍到在海湖庄园 G20 招待会上，与美国副总统 JD Vance、国务卿 Marco Rubio 一同与俄罗斯外长 Sergey Lavrov 交谈。照片随即被俄罗斯驻外使馆",
+          "paragraphs": [
+            "摘要：SpaceX 与 Tesla CEO Elon Musk 被拍到在海湖庄园 G20 招待会上，与美国副总统 JD Vance、国务卿 Marco Rubio 一同与俄罗斯外长 Sergey Lavrov 交谈。照片随即被俄罗斯驻外使馆官方账号转发，并配文讽刺“孤立俄罗斯正在进行中”。",
+            "关键亮点：\n- 此举在乌克兰前线 Starlink 与 Starshield 服务屡次受限的背景下格外敏感。\n- 同场科技界嘉宾还包括 Sam Altman、Sundar Pichai 等。",
+            "为什么值得看：凸显拥有关键军民两用卫星基础设施的科技巨头与美俄外交圈层的深度交集。"
+          ],
+          "sources": [
+            "Gemini"
+          ],
+          "unverified": false,
+          "url": "https://www.wvlt.tv/2026/12/14/trade-ai-ukraine-whats-stake-trump-hosts-g20-leaders-florida/",
+          "time": "2026-12-16"
+        },
+        {
+          "id": 24,
+          "title": "联邦法官驳回针对前 FBI 局长 Comey 的泄密刑事案",
+          "summary": "摘要：一名联邦法官周一驳回指控前 FBI 局长 James Comey 授权向记者泄露机密信息的刑事案件，裁定司法部方面的程序存在问题。这是特朗普政府第三次尝试起诉 Comey。",
+          "paragraphs": [
+            "摘要：一名联邦法官周一驳回指控前 FBI 局长 James Comey 授权向记者泄露机密信息的刑事案件，裁定司法部方面的程序存在问题。这是特朗普政府第三次尝试起诉 Comey。",
+            "关键亮点：\n- 判决落在“程序”而非事实层面，检方若要重来需重新组织案件。\n- 三度起诉均未成立，已成为政治化执法的典型案例。",
+            "为什么值得看：司法与政治的边界再次被判决划了一道线，也预示相关调查不会就此收场。"
+          ],
+          "sources": [
+            "豆包"
+          ],
+          "unverified": false,
+          "url": "https://www.npr.org/2026/12/15/nx-s1-6079609/judge-dismisses-case-james-comey",
+          "time": "2026-12-16"
+        },
+        {
+          "id": 25,
+          "title": "巴西原住民领袖 Raoni 酋长逝世，享年 94 岁",
+          "summary": "摘要：巴西最具影响力的原住民领袖、Kayapó 酋长 Raoni Metuktire 去世，享年约 94 岁。他数十年为族人、亚马孙雨林与原住民权利奔走，标志性的唇盘与黄色羽冠让他成为全球知名的环保象征。",
+          "paragraphs": [
+            "摘要：巴西最具影响力的原住民领袖、Kayapó 酋长 Raoni Metuktire 去世，享年约 94 岁。他数十年为族人、亚马孙雨林与原住民权利奔走，标志性的唇盘与黄色羽冠让他成为全球知名的环保象征。",
+            "关键亮点：\n- 他是把“雨林保护”与“原住民权利”绑定成国际议题的关键人物。\n- 逝世时点紧邻巴西原住民土地权抗议与气候议程推进期，继任者能否维持跨部落号召力仍是未知数。",
+            "为什么值得看：一位把亚马孙带上世界舞台的象征性人物离场，接下来的土地与雨林博弈将少一个最具号召力的代言人。"
+          ],
+          "sources": [
+            "豆包"
+          ],
+          "unverified": false,
+          "url": "https://www.npr.org/2026/12/14/nx-s1-5884852/brazil-chief-raoni-dies",
+          "time": "2026-12-16"
+        },
+        {
+          "id": 26,
+          "title": "GM 提拔 Sterling Anderson 为总裁，Mary Barra 接班梯队成形",
+          "summary": "摘要：通用汽车把首席产品官、自动驾驶老将 Sterling Anderson 提升为总裁，原总裁 Mark Reuss 转任副主席，两人 1 月 11 日到任并直接向董事长兼 CEO Mary Barra 汇报，外界普遍将此解读为 Ande",
+          "paragraphs": [
+            "摘要：通用汽车把首席产品官、自动驾驶老将 Sterling Anderson 提升为总裁，原总裁 Mark Reuss 转任副主席，两人 1 月 11 日到任并直接向董事长兼 CEO Mary Barra 汇报，外界普遍将此解读为 Anderson 未来接替 Barra 的铺垫。",
+            "关键亮点：\n- Anderson 是 Aurora 联合创始人，2025 年才加入 GM；新职责覆盖整车与软件的产品、工程，外加规划、设计、质量、采购与供应链。\n- Barra 表示调整反映行业重心转向软件、自动驾驶、AI 与电池技术，公司 2020 年以来已在人、产品与技术投入 1,000 亿美元。",
+            "为什么值得看：传统车企把“自动驾驶出身的软件派”放进接班序列，说明组织重心已从制造转向软件与 AI。"
+          ],
+          "sources": [
+            "豆包"
+          ],
+          "unverified": false,
+          "url": "https://techcrunch.com/2026/12/15/gms-ceo-succession-plans-are-being-shaped-by-ai-autonomy-and-robotics",
+          "time": "2026-12-16"
+        }
+      ]
+    }
+  ]
+}
