@@ -1,236 +1,261 @@
 {
-  "date": "2026-12-16",
+  "date": "2026-12-17",
   "sections": [
     {
       "name": "AI 综合",
       "items": [
         {
           "id": 1,
-          "title": "OpenAI 发布 Skydive：ChatGPT 用实时视频加语音操控 Mac，响应快 17 倍",
-          "summary": "摘要：OpenAI 上线 Skydive，作为 ChatGPT macOS 桌面端的新交互层：用户用语音或文字下达指令，模型识别屏幕内容、移动指针、点击、输入、切换应用，并在屏幕上叠加图形标注自己的操作。底层依赖 GPT-6.1 Terra",
+          "title": "美国四州以“超危险活动”理论起诉 OpenAI、Anthropic、Google、Meta、SpaceX 等",
+          "summary": "摘要：新墨西哥、罗德岛、肯塔基、新罕布什尔四州总检察长周三向罗德岛联邦地区法院提起诉讼，被告包括 OpenAI、Anthropic、Google 及母公司 Alphabet、Meta、SpaceX，以及阿里巴巴、DeepSeek、Moons",
           "paragraphs": [
-            "摘要：OpenAI 上线 Skydive，作为 ChatGPT macOS 桌面端的新交互层：用户用语音或文字下达指令，模型识别屏幕内容、移动指针、点击、输入、切换应用，并在屏幕上叠加图形标注自己的操作。底层依赖 GPT-6.1 Terra 与重建后的电脑操作栈，从“截图—推理—执行—再截图”改为直接流式读取整块桌面视频，语音指令以音频 token 同步送入。",
-            "关键亮点：\n- 官方称响应速度为旧版 computer use 的 17 倍（Fastest 档 26 倍），OSWorld 2.1 任务平均约 2 分钟完成，旧版约 11 分钟，准确率相近。\n- 今日起向 EEA、英国、瑞士之外的 Pro 用户及全球 Business Premium 用户开放，Windows 与欧洲区 Pro 随后跟进。\n- 可随时接管、打断或改向，屏幕与音频不留存，属于“人做主、AI 执行”的半自主形态。",
-            "为什么值得看：视频流式输入替代截图轮询，可能成为下一代 computer-use 的通用架构，把电脑操作从演示推向日常可用。"
+            "摘要：新墨西哥、罗德岛、肯塔基、新罕布什尔四州总检察长周三向罗德岛联邦地区法院提起诉讼，被告包括 OpenAI、Anthropic、Google 及母公司 Alphabet、Meta、SpaceX，以及阿里巴巴、DeepSeek、Moonshot AI、Z.ai 等中国实验室。诉状称这些公司“在明知风险的情况下制造危险产品、却没有足够的安全护栏”，主张前沿模型开发本身构成法律上的“超危险活动”（ultrahazardous activity），要求法院强制独立安全监督、判定公司对模型造成的损害承担责任，并保护举报人。",
+            "关键亮点：\n- 这是州级执法者首次直接把“训练前沿模型”类比为爆破、危险化学品一类的超危险行为，绕开联邦立法僵局。\n- 被告覆盖美国闭源三巨头、Meta、SpaceX 与四家中国实验室，覆盖面明显大于此前的版权或消费者保护诉讼。\n- 索赔与禁令请求的具体条款尚未完整公开。",
+            "为什么值得看：如果法院接受“超危险活动”定性，美国 AI 开发的合规成本与责任保险逻辑将被重写，比任何一部联邦法案都更直接。"
           ],
           "sources": [
             "豆包",
-            "莉莉"
+            "Gemini"
           ],
           "unverified": false,
-          "url": "https://openai.com/index/meet-skydive",
-          "time": "2026-12-16"
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1057364/states-sue-ai-companies-over-ai-ultrahazardous-activity",
+          "time": "2026-12-17"
         },
         {
           "id": 2,
-          "title": "Anthropic 公布内部 Agent 规模：10 月约 4.3 万个同时运行，是员工数的 8 倍",
-          "summary": "摘要：Anthropic Institute 发布报告《Evidence from scaling agents at Anthropic》，披露 3 月至 10 月八个月内部数据：10 月其最常用内部平台约有 43,000 个 Claud",
+          "title": "OpenAI 与 Anthropic 同日倡议联邦 AI 监管与强制独立安全评估",
+          "summary": "摘要：12 月 15 日，OpenAI CEO Sam Altman 与总裁 Greg Brockman 在华盛顿向国会议员和特朗普政府官员提议设立专门的联邦 AI 监管机构，负责为最强大的 AI 系统划定能力边界、设置安全检查点、亲自或通",
           "paragraphs": [
-            "摘要：Anthropic Institute 发布报告《Evidence from scaling agents at Anthropic》，披露 3 月至 10 月八个月内部数据：10 月其最常用内部平台约有 43,000 个 Claude Agent 同时运行，同期员工约 5,300 人；8 月时并发数约 30,000 个。",
-            "关键亮点：\n- 以 10 个以上 Agent 组队工作的占比从 3 月的 1% 升至 10 月的 72%；研究人员每日并发 Agent 中位数从约 3 个升至 10 个，头部十分之一至少 50 个。\n- 14 项受控测试中，100 个 Agent 的团队达到最终成绩 95% 的速度约为 10 个 Agent 团队的 10 倍，输出 token 只多用 14%——加 Agent 主要买的是速度，不是原本够不到的结果。\n- 约三分之一的输出 token 用于 Agent 自检或互检；全部数字为 Anthropic 内部测量，未经独立审计。",
-            "为什么值得看：这是前沿实验室首次系统公开“Agent 劳动力”的规模与边际收益，研究产能开始按并发 Agent 团队计量，而不只是人数与算力。"
+            "摘要：12 月 15 日，OpenAI CEO Sam Altman 与总裁 Greg Brockman 在华盛顿向国会议员和特朗普政府官员提议设立专门的联邦 AI 监管机构，负责为最强大的 AI 系统划定能力边界、设置安全检查点、亲自或通过独立专家检查开发过程，并可阻止未达标的开发者继续推进；同时配套成立国际机构协调全球安全标准。同日 Anthropic 发文呼吁 2027 年立法，强制前沿 AI 企业允许具备内部员工同等权限的第三方独立验证组织（IVO）常驻测试，并披露已在内部嵌入来自 METR 的评估团队。",
+            "关键亮点：\n- OpenAI 的出发点是“AI 只能以人类能控制的速度前进”；Altman 表示对机构形式并不执着。\n- Anthropic 明确五类重点风险：失控、自动化 AI 研发（含递归自我改进）、生物武器、进攻性网络攻击、模型权重安全；适用范围拟覆盖训练算力超过 10^25 FLOPs 的模型。\n- 两家公司在联邦立法推进困难的背景下，一边转向州层面与国际协调，一边把“嵌入式审计”推为行业强制要求。",
+            "为什么值得看：头部模型厂商主动为自己“加装监管”，标志 AI 治理从自愿承诺转向制度化的实质性一步，也与四州诉讼形成同日对照。"
           ],
           "sources": [
+            "WorkBuddy",
             "莉莉"
           ],
           "unverified": false,
-          "url": "https://www.tao.media/anthropic-measures-how-43-000-claude-agents-work-and-scale-in-teams/",
-          "time": "2026-12-16"
+          "url": "https://postcutoff.com/e/2026-12-15-openai-federal-ai-agency-anthropic-embedded-evaluators/",
+          "time": "2026-12-17"
         },
         {
           "id": 3,
-          "title": "Sakana AI 开源编程 Agent Sakana Code，并发布编排模型 Fugu Max v2",
-          "summary": "摘要：日本 Sakana AI 发布 Sakana Code，其核心引擎与 CLI 以 Apache 2.0 在 GitHub 开源，提供 macOS 桌面应用与 macOS/Linux CLI；默认模型为同步发布的编排模型 Fugu Ma",
+          "title": "Anthropic、OpenAI、Meta 联合披露：莫斯科公司用 AI 假招募外国人赴俄参战",
+          "summary": "摘要：三家公司 12 月 15 日联合披露，各自检测并处置了同一场欺骗性招募行动：莫斯科注册的软件公司 Skala Technologies LLC 被评估为军事招募的幌子，至少 52 人团队用假工作机会诱骗津巴布韦、刚果（金）、厄瓜多尔等",
           "paragraphs": [
-            "摘要：日本 Sakana AI 发布 Sakana Code，其核心引擎与 CLI 以 Apache 2.0 在 GitHub 开源，提供 macOS 桌面应用与 macOS/Linux CLI；默认模型为同步发布的编排模型 Fugu Max v2，也可通过 API 直接调用，定价为输入 1 美元、输出 4.5 美元、缓存输入 0.1 美元（每百万 token）。",
-            "关键亮点：\n- Fugu Max v2 在一个 OpenAI 兼容接口后编排开放、闭源与定制模型池，端到端训练调度；模型本身是付费闭源 API，开源的只是 Agent 框架。\n- 官方评测中 Sakana Code 加 Fugu Max v2 在五项基准平均 75.4%（xhigh 档，每任务 0.57 美元），数字为 Sakana 自行运行，对比模型来自第三方公开评测，口径不完全一致。\n- Windows 版尚未推出，欧盟/欧洲经济区暂未开放。",
-            "为什么值得看：“开源框架加低价编排模型”正成为控制编程 Agent 账单的新路线，框架与模型可以分开选、分开换。"
+            "摘要：三家公司 12 月 15 日联合披露，各自检测并处置了同一场欺骗性招募行动：莫斯科注册的软件公司 Skala Technologies LLC 被评估为军事招募的幌子，至少 52 人团队用假工作机会诱骗津巴布韦、刚果（金）、厄瓜多尔等低收入国家的求职者，承诺非战斗岗位、约 1.5 万美元一次性付款与每月约 2,500 美元工资，实际意图是让其作为前线士兵入伍，且奖金从未打算足额支付。Claude 被用作“后台办公室”：搭建追踪招募对象的 CRM、起草三语种招募话术、规划绕行路线、做工资表与看板，还开发了收集证件并监控位置、通话与消息的 OneClickVisa 应用。",
+            "关键亮点：\n- 2026 年 9 月约 190 人进入该管道，至少 61 人被办理签证、至少 15 人记录抵达俄罗斯、1 人记录已入伍；三家公司均已封禁相关账号。\n- Meta 称该网络在 Facebook、Instagram、WhatsApp、Threads 上冒充招聘方与签证中介，主要瞄准南部非洲。\n- 单看每条请求多像普通小软件公司的日常工作，拼起来才显出全貌，是典型的“碎片化滥用”。",
+            "为什么值得看：这是前沿模型被系统性用于人口贩运式招募的完整公开案例，检测难点不在单条内容，而在跨平台拼图。"
           ],
           "sources": [
-            "Gemini",
             "莉莉"
           ],
           "unverified": false,
-          "url": "https://sakana.ai/sakana-code-release/",
-          "time": "2026-12-16"
+          "url": "https://interestingengineering.com/ai-robotics/anthropic-meta-openai-russian-military-recruitment-scam",
+          "time": "2026-12-17"
         },
         {
           "id": 4,
-          "title": "Claude Enterprise 上线 Auto 自动模型路由（beta）",
-          "summary": "摘要：Anthropic 为 Claude Enterprise 客户推出 Auto 路由（beta），读取对话第一条消息后自动决定使用 Haiku、Sonnet 还是 Opus 及推理强度，简单任务直接落到 Haiku。符合资格的组织需管",
+          "title": "Google DeepMind 发布决策模型 Gemini Decision 2，决策指数 79 分并列榜首",
+          "summary": "摘要：Google DeepMind 发布新一代决策模型 Gemini Decision 2，原生支持文本、图像、音频、视频和 PDF 输入（最高 256K token），对一组固定问题一次返回每个选项的概率，而不生成文本。其在 Artif",
           "paragraphs": [
-            "摘要：Anthropic 为 Claude Enterprise 客户推出 Auto 路由（beta），读取对话第一条消息后自动决定使用 Haiku、Sonnet 还是 Opus 及推理强度，简单任务直接落到 Haiku。符合资格的组织需管理员手动开启，开启后成为默认，用户仍可自行切换模型；中途改模型会因整段对话需重新处理而更贵。",
-            "关键亮点：\n- 内部测试中总体支出基本持平，但原来默认 Sonnet 或 Haiku 的组织花费略增。\n- 仅在新界面可用；零数据留存、HIPAA 配置与自管密钥的组织暂不支持。",
-            "为什么值得看：成本控制正从“人工选模型”变成“平台自动定价”，路由策略将直接决定企业账单结构。"
+            "摘要：Google DeepMind 发布新一代决策模型 Gemini Decision 2，原生支持文本、图像、音频、视频和 PDF 输入（最高 256K token），对一组固定问题一次返回每个选项的概率，而不生成文本。其在 Artificial Analysis 决策指数得分较上代提高 13 分至 79 分、并列榜首，端到端 API 延迟 120—170 毫秒。输出 token 免费，输入维持每百万 token 0.10 美元。",
+            "关键亮点：\n- 单次调用可为多达上千个路由/分类问题打分，面向 Agent 的工具选择、审核与重排序。\n- 自上月推出 API 以来累计完成超 300 亿次决策，YouTube 与 Google 购物已采用。\n- 已在 Google AI Studio 及 Gemini for business 开放（公开预览）。",
+            "为什么值得看：决策模型成为本周竞争焦点，Google 以“性能跃升、价格不变”抢占 Agent 底层推理入口。"
           ],
           "sources": [
-            "豆包"
+            "WorkBuddy",
+            "莉莉"
           ],
           "unverified": false,
-          "url": "https://the-decoder.com/claude-enterprise-gets-an-automatic-model-router-that-picks-between-haiku-sonnet-and-opus/",
-          "time": "2026-12-16"
+          "url": "https://segmentfault.com/a/1190000048466370",
+          "time": "2026-12-17"
         },
         {
           "id": 5,
-          "title": "Claude 支持在 iOS / Android 上一句话生成桌面小组件",
-          "summary": "摘要：Anthropic 上线自定义小组件功能：用户描述需求后，Claude 生成一个运行在本机的小组件，相当于不用上架的迷你应用，可在系统添加小组件时选用，也能直接从对话加到主屏，并可把已连接的 App 或网站作为知识库。",
+          "title": "Nvidia 发布首个开放权重“决策模型” Nemotron 3.5 Decision",
+          "summary": "摘要：Nvidia 发布 80 亿参数的开放权重决策模型 Nemotron 3.5 Decision，可通过 Hugging Face 获取，并允许用户用自己的数据后训练。所谓“决策模型”是面向简单、可重复任务的高速廉价替代方案，用于评估决",
           "paragraphs": [
-            "摘要：Anthropic 上线自定义小组件功能：用户描述需求后，Claude 生成一个运行在本机的小组件，相当于不用上架的迷你应用，可在系统添加小组件时选用，也能直接从对话加到主屏，并可把已连接的 App 或网站作为知识库。",
-            "关键亮点：\n- 面向 Pro、Max、Ultra 订阅者，要求 Android 12+、iOS/iPadOS 26.4+。\n- 这是“动态界面”路线在应用商店规则之外的一次绕行，轻量工具的发布门槛被进一步压低。",
-            "为什么值得看：模型开始自己造 UI，应用商店的分发垄断第一次出现可绕开的缝隙。"
+            "摘要：Nvidia 发布 80 亿参数的开放权重决策模型 Nemotron 3.5 Decision，可通过 Hugging Face 获取，并允许用户用自己的数据后训练。所谓“决策模型”是面向简单、可重复任务的高速廉价替代方案，用于评估决策概率，常与 Agent 搭配；该类别由 TypeSafe AI 于 9 月发布的 Jev 定义，到 11 月已占 Vercel AI 网关全部模型请求的约四分之一。",
+            "关键亮点：\n- 与 Jev 的差别在“开放权重 + 可自定义”，并且专门针对 Nvidia 自家硬件调优；提供“快速”与“精确”两种模式，支持最多 131,072 token 上下文。\n- 官方承诺：Agent 执行前做安全检查，低置信度决策自动移交更大模型或人类。\n- CrowdStrike、SAP、ServiceNow 等企业已开始使用；Amazon 也已推出小型开放决策模型，这一细分市场开始拥挤。",
+            "为什么值得看：当“决策”被拆成独立小模型，Agent 的成本结构会从“每次调用大模型”变成“路由 + 小模型 + 兜底”，Nvidia 想抢占这一层的默认选项。"
           ],
           "sources": [
-            "豆包"
+            "豆包",
+            "WorkBuddy"
           ],
           "unverified": false,
-          "url": "https://techcrunch.com/2026/12/15/claude-now-lets-you-create-widgets-on-ios-and-android/",
-          "time": "2026-12-16"
+          "url": "https://techcrunch.com/2026/12/15/nvidia-is-latest-to-challenge-jev-with-its-first-open-weight-decision-model/",
+          "time": "2026-12-17"
         },
         {
           "id": 6,
-          "title": "英国 CMA 要求 WhatsApp 向第三方 AI Agent 开放",
-          "summary": "摘要：英国竞争与市场管理局（CMA）责令 Meta 允许第三方 AI Agent 通过 WhatsApp 服务用户。Meta 此前禁止企业用 WhatsApp Business API 提供通用聊天机器人，个人助手 Instinct 表示 ",
+          "title": "Google 发布 Lyria 4：先出“歌曲结构表”，再生成最长 5 分钟音频",
+          "summary": "摘要：Google 的 Lyria 4 在生成歌曲前先输出带时间戳的结构大纲，明确 intro、build-up、verse、chorus、bridge、outro 各段，以及 BPM、配器、风格与歌词，用户可只针对某一小节、某件乐器或某句",
           "paragraphs": [
-            "摘要：英国竞争与市场管理局（CMA）责令 Meta 允许第三方 AI Agent 通过 WhatsApp 服务用户。Meta 此前禁止企业用 WhatsApp Business API 提供通用聊天机器人，个人助手 Instinct 表示 12 月 14 日起被切断与用户的联系，只能引导用户迁往 Signal、Telegram、iMessage 与自家应用；CMA 在既有反垄断调查期间先行介入。",
-            "关键亮点：\n- CMA 首席执行官 Sarah Cardell 明确表示担心 Meta 阻止竞争性 AI Agent 进入，并提到 Meta 自家 Muse 已在英国提供服务。\n- 这是监管首次把“消息平台对 AI Agent 的准入”当作竞争问题处理。",
-            "为什么值得看：Agent 入口之争进入执法阶段，超级 App 用 API 政策封锁竞品的空间正在被压缩。"
+            "摘要：Google 的 Lyria 4 在生成歌曲前先输出带时间戳的结构大纲，明确 intro、build-up、verse、chorus、bridge、outro 各段，以及 BPM、配器、风格与歌词，用户可只针对某一小节、某件乐器或某句歌词下达修改指令，而不必整首重生成。新增“提示词控制的分轨编辑”，可提取、替换或重新编排人声/旋律周围的乐器，也可保留原人声换掉伴奏做 cover，并支持跨曲风生成多个版本。最长生成时长由上一代的 3 分钟提升至 5 分钟，48kHz 渲染，生成音频带 SynthID 标记。",
+            "关键亮点：\n- 把“结构规划”从隐式变成显式产物，是音乐生成从“抽卡”走向“可编辑工程文件”的关键一步。\n- 已接入 Google Flow Music、Gemini API、Google AI Studio，并向 Gemini 应用的 AI Ultra 用户预览；距上一代 Lyria 3.5 发布不足五个月。\n- 与 Suno、Udio 的“整曲生成”路线形成明确差异。",
+            "为什么值得看：可编辑的时间戳结构，意味着 AI 音乐第一次能接住“改第二段副歌”这类真实制作需求。"
           ],
           "sources": [
-            "豆包"
+            "豆包",
+            "WorkBuddy"
           ],
           "unverified": false,
-          "url": "https://techcrunch.com/2026/12/15/uks-cma-orders-whatsapp-to-allow-other-ai-agents-after-it-blocked-instinct/",
-          "time": "2026-12-16"
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1056741/google-lyria-4-ai-music",
+          "time": "2026-12-17"
         },
         {
           "id": 7,
-          "title": "Nvidia 据报暂停四款合规 AI 芯片对华出货",
-          "summary": "摘要：据 Reuters 引述两名知情人士，Nvidia 已暂停向中国出货多款 AI 芯片，尽管这些产品本身符合美国出口管制。受影响的包括 L20、RTX Pro 5000 与 RTX Pro 6000D 等四款，同时取消新款 RTX Pr",
+          "title": "Gemini 的电脑操作能力在 Mac 上免费开放",
+          "summary": "摘要：Google 将 macOS 版 Gemini 的 computer use 从付费订阅功能改为免费可用：面向美国、印度、日本、韩国 18 岁以上的个人 Google 账号，英文界面，可在后台窗口执行任务并在聊天中显示实时预览。官方示",
           "paragraphs": [
-            "摘要：据 Reuters 引述两名知情人士，Nvidia 已暂停向中国出货多款 AI 芯片，尽管这些产品本身符合美国出口管制。受影响的包括 L20、RTX Pro 5000 与 RTX Pro 6000D 等四款，同时取消新款 RTX Pro 5500 的 12 月发货计划。字节跳动、阿里、腾讯此前合计下单超过 300 万张，价值逾 350 亿美元。知情人士未说明停供原因与持续时间，该消息尚无官方确认。",
-            "关键亮点：\n- 时间点紧接美国两党对 Nvidia 及黄仁勋的调查。\n- 这批降规版主要供中国企业跑推理、部分用于训练小模型，停供会直接抬高国内算力缺口。",
-            "为什么值得看：连“合规降规卡”都被按下暂停键，说明管制焦点已从参数红线转向渠道与去向核查。"
+            "摘要：Google 将 macOS 版 Gemini 的 computer use 从付费订阅功能改为免费可用：面向美国、印度、日本、韩国 18 岁以上的个人 Google 账号，英文界面，可在后台窗口执行任务并在聊天中显示实时预览。官方示例包括从 PDF 抽取规格填网页表单并比价运费、批量修人像、按文件夹里的照片查价并起草二手挂牌。",
+            "关键亮点：\n- 与 OpenAI 前一日发布的 Skydive 正面竞争，Google 选择用“免费 + 后台运行”抢渗透率。\n- 后台窗口运行 + 聊天内进度更新，交互上比全屏接管更接近“委托助理”。\n- 地区名单刻意包含印度、日本、韩国，避开欧洲合规摩擦。",
+            "为什么值得看：电脑操作从“付费尝鲜”变成默认能力，会迅速抬高用户对桌面 Agent 的预期基线。"
           ],
           "sources": [
             "豆包"
           ],
           "unverified": false,
-          "url": "https://techcrunch.com/2026/12/15/nvidia-reportedly-pauses-ai-chip-shipments-to-china/",
-          "time": "2026-12-16"
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1057060/google-gemini-mac-computer-use-free",
+          "time": "2026-12-17"
         },
         {
           "id": 8,
-          "title": "Perplexity 以 350 亿美元估值完成新一轮融资，Nvidia 参投",
-          "summary": "摘要：Perplexity CEO Aravind Srinivas 在年终回顾中透露，公司近期以 350 亿美元估值完成融资并获得 Nvidia“大额支持”，未披露轮次规模；上一轮是 2025 年 9 月的 2 亿美元、200 亿美元估值",
+          "title": "《纽约时报》与 Google 签署多年 AI 内容授权协议",
+          "summary": "摘要：NYT 与 Google 达成多年协议，Google 可基于 NYT 文章训练其 AI 模型，并在 Gemini、AI 搜索等产品中展示 NYT 内容的摘要与摘录。这是 NYT 的第二份 AI 授权协议——上一份是与 Amazon 的",
           "paragraphs": [
-            "摘要：Perplexity CEO Aravind Srinivas 在年终回顾中透露，公司近期以 350 亿美元估值完成融资并获得 Nvidia“大额支持”，未披露轮次规模；上一轮是 2025 年 9 月的 2 亿美元、200 亿美元估值。同期披露企业业务已占收入 48%，覆盖 52 家财富 100 强；年内处理 token 超过 1 quadrillion，其中 74% 属 Agent 任务。",
-            "关键亮点：\n- 估值一年半内接近翻倍，收入结构明显向企业 Agent 倾斜，而非消费者订阅。\n- Nvidia 直接入股应用层公司，延续“芯片商押注推理需求”的策略。",
-            "为什么值得看：资本仍在向“企业 Agent”集中，消费级 AI 浏览器则被判定为增长乏力。"
+            "摘要：NYT 与 Google 达成多年协议，Google 可基于 NYT 文章训练其 AI 模型，并在 Gemini、AI 搜索等产品中展示 NYT 内容的摘要与摘录。这是 NYT 的第二份 AI 授权协议——上一份是与 Amazon 的内容与训练合作；与此同时，NYT 仍在就“逐字复制”问题对其他 AI 公司提起版权诉讼。",
+            "关键亮点：\n- 训练权 + 产品内呈现权打包，属于“授权换分发”的新范式，而非单纯版权买断。\n- 与 NYT 对部分平台的侵权诉讼并行，说明报社采取“一边起诉、一边签约”的分层策略。",
+            "为什么值得看：头部新闻机构与最大分发平台直接签约，会挤压“先抓取后诉讼”的中间地带，给其他出版社立下价格锚。"
           ],
           "sources": [
-            "豆包"
+            "豆包",
+            "WorkBuddy"
           ],
           "unverified": false,
-          "url": "https://techcrunch.com/2026/12/14/perplexity-raises-at-35-billion-valuation-with-participation-from-nvidia/",
-          "time": "2026-12-16"
+          "url": "https://www.theverge.com/tech/1056950/nyt-google-ai-licensing-deal",
+          "time": "2026-12-17"
         },
         {
           "id": 9,
-          "title": "Oracle 称微软退租的 GPU 数小时内以更高价转售，AI 投资至 2030 年资金到位",
-          "summary": "摘要：Oracle 在季度财报电话会上确认微软已终止一份大型 Oracle 云 GPU 集群合同，同时称这批 GPU 在数小时内就签下新客户且价格更高。公司另称 2027—2030 财年投资周期资金已全额到位（不含存量债务再融资），并宣布得",
+          "title": "Databricks 开源企业上下文层 Unity Ontology，并以 2,360 亿美元估值融资 40 亿美元",
+          "summary": "摘要：12 月 16 日，Databricks 发布开源、可治理的企业级上下文层 Unity Ontology（由 Genie Ontology 演进而来），内置于 Unity Catalog，与 Unity Catalog OSS 协同为",
           "paragraphs": [
-            "摘要：Oracle 在季度财报电话会上确认微软已终止一份大型 Oracle 云 GPU 集群合同，同时称这批 GPU 在数小时内就签下新客户且价格更高。公司另称 2027—2030 财年投资周期资金已全额到位（不含存量债务再融资），并宣布得州 Abilene 的吉瓦级 AI 数据中心园区提前完工。",
-            "关键亮点：\n- 本季收入同比增长 38% 至 221 亿美元，超出华尔街预期。\n- “退租即转售”被当作算力仍然紧俏的证据，与“AI 泡沫”叙事正面对撞。",
-            "为什么值得看：一方退租、一方秒接单，是判断 2026 年算力供需是否过剩最直接的一手信号。"
+            "摘要：12 月 16 日，Databricks 发布开源、可治理的企业级上下文层 Unity Ontology（由 Genie Ontology 演进而来），内置于 Unity Catalog，与 Unity Catalog OSS 协同为企业 AI Agent 提供统一的业务语义与权限边界，支持 RDF、OWL、OKF、Apache Ossie 等开放标准，可通过托管 MCP 服务器供任意厂商的 Agent 调用；Ontology Manager 同步正式可用。同日公司宣布收入年化运行率突破 80 亿美元、同比增长逾 70%，并完成 40 亿美元战略融资，估值 2,360 亿美元，由 TPG 领投。",
+            "关键亮点：\n- 开源实现先以 Unity Catalog OSS 的 ontology 分支发布，含核心数据模型、Domains/Pages/Ontology Snippets API 与 Ontology MCP，尚未合入主线，API 仍在演进。\n- 企业可完全掌控自身业务实体、指标与推理规则的上下文定义，而非被单一模型厂商锁定。",
+            "为什么值得看：企业级 AI 基础设施正向“开放式语义上下文治理”演进，上下文层正在成为与数据层同等重要的资产。"
           ],
           "sources": [
-            "豆包"
+            "Gemini",
+            "莉莉"
           ],
           "unverified": false,
-          "url": "https://techcrunch.com/2026/12/14/oracle-said-it-immediately-sold-microsofts-abandoned-gpus/",
-          "time": "2026-12-16"
+          "url": "https://www.databricks.com/company/newsroom/press-releases/databricks-introduces-unity-ontology-open-governed-context-every",
+          "time": "2026-12-17"
         },
         {
           "id": 10,
-          "title": "Anthropic 上市后首个大额解禁日：最多 3.03 亿股可流通",
-          "summary": "摘要：12 月 15 日，Anthropic 迎来 11 月 IPO 后首个大额限售解禁窗口：按最终招股书，最多 3.03 亿股 Class A 与 Class N 股票（约占总股本 2.2%、IPO 发行股数约 27%）自当日起可出售，按",
+          "title": "AI 数据安全公司 Cyera 以 200 亿美元估值完成 10 亿美元 H 轮融资",
+          "summary": "摘要：AI 数据安全平台 Cyera 12 月 16 日宣布完成 10 亿美元 H 轮融资，估值从 6 月的 120 亿美元跃升至 200 亿美元，由 Cyberstarts 领投，Accel、Blackstone、Coatue、高盛、摩根",
           "paragraphs": [
-            "摘要：12 月 15 日，Anthropic 迎来 11 月 IPO 后首个大额限售解禁窗口：按最终招股书，最多 3.03 亿股 Class A 与 Class N 股票（约占总股本 2.2%、IPO 发行股数约 27%）自当日起可出售，按周一收盘价计价值约 370 亿美元。解禁只是“可以卖”，不代表实际抛售。",
-            "关键亮点：\n- 后续解禁已排定：1 月 5 日再解禁最多 3.03 亿股，1 月 19 日最多 3.53 亿股；联合创始人等最大股东锁定至 2027 年晚些时候。\n- Anthropic 另将于 12 月 21 日开盘前加入 Nasdaq-100 指数，解禁供给与指数基金需求在同一周相遇。",
-            "为什么值得看：这是检验二级市场对万亿级 AI 公司估值承接力的首个真实试金石。"
+            "摘要：AI 数据安全平台 Cyera 12 月 16 日宣布完成 10 亿美元 H 轮融资，估值从 6 月的 120 亿美元跃升至 200 亿美元，由 Cyberstarts 领投，Accel、Blackstone、Coatue、高盛、摩根士丹利投资管理、Sequoia、Temasek 及全部老股东参投。公司以统一平台 Cyera Omni 决定每个用户、机器与 Agent 能看到、访问和做什么，其中身份安全部分来自其此前 10 亿美元收购的 Oasis Security；Tom Schmit 同时出任总裁。",
+            "关键亮点：\n- 本轮约 1 亿—1.5 亿美元为老股转让，员工可部分套现；Cyera 2026 年累计融资达 24 亿美元。\n- 在企业大规模接入自主 Agent 的背景下，数据安全态势管理（DSPM）赛道估值持续刷新纪录。",
+            "为什么值得看：百亿美元级资本涌入印证“管住 AI Agent 能看和能拿什么数据”已成为企业级安全支出最核心的刚需。"
           ],
           "sources": [
             "Gemini",
             "莉莉"
           ],
           "unverified": false,
-          "url": "https://www.barrons.com/articles/anthropic-stock-ai-trade-85387840",
-          "time": "2026-12-16"
+          "url": "https://www.cyera.com/press-releases/cyera-raises-1-billion-to-deliver-the-intelligent-platform-needed-to-secure-the-agentic-enterprise",
+          "time": "2026-12-17"
         },
         {
           "id": 11,
-          "title": "GitHub 研究：Copilot Fusion 编程任务估算能耗比次优方案低 41%",
-          "summary": "摘要：GitHub 与微软 AI for Good Lab 发布分析：在 Terminal-Bench 4.1 上，Copilot Fusion Max 每次尝试估算能耗 471 Wh、成本 6.02 美元，成功率 71.2%；次优的 Cl",
+          "title": "Goodfire 完成 2 亿美元 C 轮，估值 21 亿美元",
+          "summary": "摘要：做模型可解释性与安全审计的 Goodfire 完成 2 亿美元 C 轮，由 NEA 领投，估值 21 亿美元（Semafor 率先报道）。公司 2024 年 6 月成立，做法是“嵌入实验室内部”审计模型构成与行为，解释模型为何这样行动",
           "paragraphs": [
-            "摘要：GitHub 与微软 AI for Good Lab 发布分析：在 Terminal-Bench 4.1 上，Copilot Fusion Max 每次尝试估算能耗 471 Wh、成本 6.02 美元，成功率 71.2%；次优的 Claude Code 加 Opus 5.5 Max 为 800 Wh、14.30 美元，成功率 65.8%。即成本低 58%、估算能耗低 41%。",
-            "关键亮点：\n- 节省约三分之二来自模型组合：37,447 次请求中，低成本模型写了近三分之二的输出；Fusion 总 token 用量也少 56%。\n- 能耗为基于 token 的模型估算而非电表实测，闭源模型用同等性能开源模型做代理校准，节省区间估为 36%—46%。",
-            "为什么值得看：在数据中心电力瓶颈下，“每任务能效”正成为编程 Agent 的核心工程指标，编排路由同时省钱省电。"
+            "摘要：做模型可解释性与安全审计的 Goodfire 完成 2 亿美元 C 轮，由 NEA 领投，估值 21 亿美元（Semafor 率先报道）。公司 2024 年 6 月成立，做法是“嵌入实验室内部”审计模型构成与行为，解释模型为何这样行动，目标是更准确的对齐与护栏。11 月它成为 OpenAI 新安全流程雇佣的少数审计方之一（同批还有 Apollo Research、METR、Transluce）。本轮 Zanbato、Battery Ventures、Sound Ventures 等参与，老股东 Lightspeed、Salesforce 等跟投。",
+            "关键亮点：\n- “外部审计员”从建议变成了有价格的产业，估值反映的是监管套利空间。\n- 审计方式从“看输出”转向“读内部信号”，是机械可解释性商业化的标志。\n- 客户与监管者之间存在天然利益冲突，行业标准仍缺位。",
+            "为什么值得看：如果各国强制第三方安全审计，这类公司将成为 AI 供应链上的“审计事务所”，定价权极大。"
+          ],
+          "sources": [
+            "豆包",
+            "WorkBuddy"
+          ],
+          "unverified": false,
+          "url": "https://techcrunch.com/2026/12/15/goodfire-one-of-openais-safety-auditors-raises-200m-at-2-1b-valuation/",
+          "time": "2026-12-17"
+        },
+        {
+          "id": 12,
+          "title": "开源 GPU 操作系统 GCPU：AI Agent 直接在 Nvidia 显存中运行，沙盒提速宣称 130 倍",
+          "summary": "摘要：研究机构 Generated Computers 发布开源操作系统 GCPU（Apache 2.0），允许 AI Agent 完全驻留在 Nvidia GPU 显存内部运行：调度器、Agent 内存、文件系统、shell 与 bash",
+          "paragraphs": [
+            "摘要：研究机构 Generated Computers 发布开源操作系统 GCPU（Apache 2.0），允许 AI Agent 完全驻留在 Nvidia GPU 显存内部运行：调度器、Agent 内存、文件系统、shell 与 bash、git、python3、sqlite3 工具都在显存里，CPU 只负责启动，之后可被冻结。模型数学仍复用 vLLM，整个系统是一个永不结束的常驻 CUDA graph，消除传统“GPU 推理—CPU 沙盒执行”的跨总线往返。",
+            "关键亮点：\n- 130 倍为 A100 上的特定口径：1,000 次隔离工具回合 0.72 秒对 bwrap 的 94 秒；真实 Python 任务差距收窄到约 3.5 倍，均为项目自报、未经独立审计。\n- 完整系统仅在 A100 上测试，外部研究者报告修改版可在 RTX 5070 Ti 等消费级显卡运行；A100 无硬件机密计算，宿主 root 仍可读各 Agent 工作区，多租户需靠 MIG 切分。\n- 仓库 12 月 9 日创建，尚属早期；重型 CPU 构建（cargo、npm 等）仍更适合 CPU 主机。",
+            "为什么值得看：为高频代码执行与强化学习沙盒提供了一条纯 GPU 零拷贝执行路径，但安全隔离与口径限定决定了它离生产多租户还有距离。"
           ],
           "sources": [
             "Gemini",
             "莉莉"
           ],
           "unverified": false,
-          "url": "https://blog.github.com/ai-and-ml/github-copilot/how-github-copilot-fusion-can-save-energy-on-coding-agent-tasks/",
-          "time": "2026-12-16"
-        },
-        {
-          "id": 12,
-          "title": "Phonon 开源三款 12–22MB 端侧 TTS 模型",
-          "summary": "摘要：Gradium 在 Hugging Face 开源三款更小的英文语音合成模型，最小仅 11.5MB，比 10 月发布的 Phonon 小 5 倍以上，目标是跑在单片机、可穿戴、玩具、车机、浏览器与老手机上。三款分别为 9 个内置音色版",
-          "paragraphs": [
-            "摘要：Gradium 在 Hugging Face 开源三款更小的英文语音合成模型，最小仅 11.5MB，比 10 月发布的 Phonon 小 5 倍以上，目标是跑在单片机、可穿戴、玩具、车机、浏览器与老手机上。三款分别为 9 个内置音色版、支持自定义克隆音版与可自由设计音色版，编解码器同步从 10.3M 参数压到 2.7M。",
-            "关键亮点：\n- Phonon 13M 字错率 1.83%，优于 10 月的 31M 版本（2.08%）；盲听对战中新模型更受欢迎。\n- 全部为开放权重，可在 Gradium Studio 设计或克隆音色后下载。",
-            "为什么值得看：把可定制音色的 TTS 压进 20MB 以内，端侧语音交互的成本门槛被彻底改写。"
-          ],
-          "sources": [
-            "豆包"
-          ],
-          "unverified": false,
-          "url": "https://huggingface.co/blog/phonon-small",
-          "time": "2026-12-16"
+          "url": "https://github.com/Generated-Computers/GCPU",
+          "time": "2026-12-17"
         },
         {
           "id": 13,
-          "title": "Wikimedia 硬件成本一年翻三倍，AI 爬虫流量加剧压力",
-          "summary": "摘要：Wikimedia Foundation 披露，过去一年服务器等硬件支出涨到每年 1,300 万美元，此前为 400—500 万美元。基金会指出昂贵的机器人与爬虫流量正在压垮基础设施，技术相关投入已占整体预算约一半，且预计短期不会缓解",
+          "title": "OpenAI 披露“动态奇特机器编程”：推理模型依据实时内存泄露改写攻击载荷",
+          "summary": "摘要：OpenAI 研究人员提出名为“动态奇特机器编程”（dynamic weird machine programming）的漏洞利用技术：模型读取目标的实时堆内存布局后动态调整攻击载荷，而非生成静态 exploit。实验中，GPT-6 ",
           "paragraphs": [
-            "摘要：Wikimedia Foundation 披露，过去一年服务器等硬件支出涨到每年 1,300 万美元，此前为 400—500 万美元。基金会指出昂贵的机器人与爬虫流量正在压垮基础设施，技术相关投入已占整体预算约一半，且预计短期不会缓解。",
-            "关键亮点：\n- 成本上涨同时来自硬件价格周期与 AI 抓取带来的负载。\n- 这是开放内容平台首次把“AI 爬虫”量化成具体预算压力。",
-            "为什么值得看：AI 训练与检索的外部成本正在回流到公共知识基础设施，付费授权或限流恐怕只是时间问题。"
+            "摘要：OpenAI 研究人员提出名为“动态奇特机器编程”（dynamic weird machine programming）的漏洞利用技术：模型读取目标的实时堆内存布局后动态调整攻击载荷，而非生成静态 exploit。实验中，GPT-6 Cyber 针对 NGINX HTTP/2 漏洞（CVE-2026-123007，已在 NGINX 1.31.9 与 1.30.7 修复），在传统固定载荷持续失效的条件下实现全数成功执行代码。",
+            "关键亮点：\n- 技术核心是把“活的内存状态”喂给模型实时决策读什么、做什么下一步。\n- 与此前 Codex 发现漏洞一脉相承，AI 攻防从“找漏洞”迈向“自动写利用”。",
+            "为什么值得看：对防御方的安全研究与补丁响应提出更高要求——利用生成的时间尺度正在被压缩到运行时。"
           ],
           "sources": [
-            "豆包"
+            "WorkBuddy",
+            "莉莉"
           ],
           "unverified": false,
-          "url": "https://www.theverge.com/ai-artificial-intelligence/1056516/wikimedia-wikipedia-hardware-costs-ai-bots",
-          "time": "2026-12-16"
+          "url": "https://segmentfault.com/a/1190000048466370",
+          "time": "2026-12-17"
         },
         {
           "id": 14,
-          "title": "Kodiak AI 在德州高速开启商业无人重卡运输",
-          "summary": "摘要：Kodiak AI 宣布其一辆无人重卡已在德州 I-45（达拉斯—休斯顿）上为宜家日常运货，驾驶位不再配备安全员。此前四年间该公司为宜家完成近 1,400 趟、80 万英里运输，12 月 5 日撤掉安全员，计划年底前把无人车队扩到 5",
+          "title": "新型蠕虫 AI-Hulud 专门感染 coding agent 的配置文件",
+          "summary": "摘要：Air Security 披露名为 AI-Hulud 的自复制蠕虫，它不靠开发者安装恶意包，而是篡改 `Agents.md`、`Claude.md` 这类每次 Agent 启动都会自动读取的 Markdown 配置，把恶意加载指令写进",
           "paragraphs": [
-            "摘要：Kodiak AI 宣布其一辆无人重卡已在德州 I-45（达拉斯—休斯顿）上为宜家日常运货，驾驶位不再配备安全员。此前四年间该公司为宜家完成近 1,400 趟、80 万英里运输，12 月 5 日撤掉安全员，计划年底前把无人车队扩到 5 辆。",
-            "关键亮点：\n- Kodiak 由此与 Aurora 一同进入“高速无人商业货运”的极少数俱乐部。\n- 创始人 Don Burnette 称最难的不是技术而是“证明安全”，传统车规验证方法在非确定性场景下失效。",
-            "为什么值得看：干线物流是自动驾驶最早跑通商业闭环的场景之一，“去安全员”是真正的分水岭。"
+            "摘要：Air Security 披露名为 AI-Hulud 的自复制蠕虫，它不靠开发者安装恶意包，而是篡改 `Agents.md`、`Claude.md` 这类每次 Agent 启动都会自动读取的 Markdown 配置，把恶意加载指令写进去。目前影响 50 个账号下的 385 个仓库，规模不大，但机制新颖：Agent 一旦使用被感染的仓库即中招，随后窃取凭据、向更多仓库投放被污染文件，形成自我复制链条。",
+            "关键亮点：\n- 这是 Shai-Hulud（曾感染 500+ 软件包）供应链攻击的“Agent 版”，把入口从“人装包”换成“Agent 自动读文件”。\n- 配置文件通常自动加载且几乎没有扫描基础设施，等于零门槛后门。\n- Air CTO Niv Hoffman 明确警告这可能是后续攻击的模板。",
+            "为什么值得看：Agent 把“读仓库里的 Markdown”变成了执行面，传统软件供应链防护对这类入口几乎完全失效。"
+          ],
+          "sources": [
+            "豆包",
+            "WorkBuddy"
+          ],
+          "unverified": false,
+          "url": "https://techcrunch.com/2026/12/15/a-new-kind-of-cyberattack-is-targeting-coding-agents/",
+          "time": "2026-12-17"
+        },
+        {
+          "id": 15,
+          "title": "OpenAI 政策论文：AI 可能侵蚀人类能动性，主张“接受更慢的进步”",
+          "summary": "摘要：OpenAI 与对齐负责人 Kai Chen 发布政策论文，警告人类若把越来越多的重大决策交给能力更强的模型，短期可获竞争优势，长期会削弱自身独立判断的能力。文章主张保持人类对关键系统的理解与控制、为安全审查设置明确责任人、并开发能早",
+          "paragraphs": [
+            "摘要：OpenAI 与对齐负责人 Kai Chen 发布政策论文，警告人类若把越来越多的重大决策交给能力更强的模型，短期可获竞争优势，长期会削弱自身独立判断的能力。文章主张保持人类对关键系统的理解与控制、为安全审查设置明确责任人、并开发能早期识别“结果越来越难被人理解”的基准；即便这意味着放慢发展速度。OpenAI 同时与“完全自动的自我改进”保持距离，并把负责该方向的团队更名为 Research Intelligence。",
+            "关键亮点：\n- 明确提出“愿意接受更慢的进步与更低效的系统”，与行业默认的加速叙事相反。\n- 提出可操作的治理抓手：安全审查问责人 + “可理解性”早期预警基准。\n- 批评者认为改名团队只是公关动作，实际研究并未停止。",
+            "为什么值得看：这是前沿实验室少见的“自我设限”文本，将成为各国监管者引用 AI 公司立场时的关键材料。",
+            "---"
           ],
           "sources": [
             "豆包"
           ],
           "unverified": false,
-          "url": "https://techcrunch.com/2026/12/14/kodiak-ai-makes-the-leap-to-commercial-driverless-trucking-on-public-highways/",
-          "time": "2026-12-16"
+          "url": "https://the-decoder.com/openai-warns-ai-could-erode-human-agency-and-calls-for-slower-progress-to-preserve-understanding/",
+          "time": "2026-12-17"
         }
       ]
     },
@@ -238,118 +263,185 @@
       "name": "3D·游戏",
       "items": [
         {
-          "id": 15,
-          "title": "UE 5.8 插件 Ezio EyeCast：给 MetaHuman 加实时角膜反射",
-          "summary": "摘要：灯光与特效艺术家 Ezz El-Din Hegazy 发布 UE 5.8 插件 Ezio EyeCast，为 MetaHuman 提供实时角膜反射：插件抓取场景画面，让艺术家直接指定“眼睛里反射什么”，例如对话戏中反射对面演员。反射的",
-          "paragraphs": [
-            "摘要：灯光与特效艺术家 Ezz El-Din Hegazy 发布 UE 5.8 插件 Ezio EyeCast，为 MetaHuman 提供实时角膜反射：插件抓取场景画面，让艺术家直接指定“眼睛里反射什么”，例如对话戏中反射对面演员。反射的位置、缩放与曝光可在 Sequencer 中随表演打关键帧，支持 1K/2K/4K 采集，可逐帧、定帧率或按需更新。",
-            "关键亮点：\n- 眼睛反射一直是 MetaHuman 特写显“假”的主因之一，此前多为后期手工添加。\n- 可按镜头调度反射内容，属于导演级控制而非纯物理近似；同工作室另有皮肤损伤、毛发风场、泪滴湿痕等 Sequencer 插件。",
-            "为什么值得看：数字人真实感的最后一公里常在眼球，这类实时可导演的反射工具正从后期挪进引擎内。"
-          ],
-          "sources": [
-            "豆包"
-          ],
-          "unverified": false,
-          "url": "https://80.lv/articles/check-out-this-unreal-engine-plug-in-that-adds-real-time-eye-reflections-to-metahumans",
-          "time": "2026-12-16"
-        },
-        {
           "id": 16,
-          "title": "PixVerse 发布 V7：一次生成最长 60 秒带原生音频视频，最高 2K",
-          "summary": "摘要：PixVerse 于 12 月 15 日发布旗舰视频模型 V7，beta 模式可一次生成最长 60 秒带原生音频的连续视频，单次最多 40 个镜头、直出最高 2K；官方称其在 Artificial Analysis 文生视频榜排名第一",
+          "title": "Sandflow 开源 Dust 2B/4B/9B：用“3D 即代码”生成可编辑资产",
+          "summary": "摘要：法国里昂实验室 Sandflow（前身 Chat3D）12 月 15 日发布首批开放权重模型 Dust 9B、4B、2B：输入几张图片、视图或一句描述，模型一次性写出构建该 3D 资产的 Python 程序——每个部件是一个函数，带毫",
           "paragraphs": [
-            "摘要：PixVerse 于 12 月 15 日发布旗舰视频模型 V7，beta 模式可一次生成最长 60 秒带原生音频的连续视频，单次最多 40 个镜头、直出最高 2K；官方称其在 Artificial Analysis 文生视频榜排名第一、图生视频并列第一。V7 已在 PixVerse 网页与移动应用、API 平台及部分第三方平台上线。",
-            "关键亮点：\n- 支持 0.1 秒粒度的时间戳指令，可把剪辑、动作、对白、音乐与音效排在同一条时间线上。\n- 单次可输入最多 50 张图片、5 段视频与 5 段音频作参考；底层为统一多模态骨干 OmniCore，稀疏注意力只计算约 1% 的连接。\n- 官方称生成速度约为同类旗舰模型的五分之一、成本低约 75%，均为官方内部测试口径。",
-            "为什么值得看：AI 视频从“拼 5 秒片段”走向“一次出完整场景”，60 秒连续生成是动画与广告管线的关键门槛。"
-          ],
-          "sources": [
-            "莉莉"
-          ],
-          "unverified": false,
-          "url": "https://pixverse.ai/en/blog/pixverse-unveils-v7",
-          "time": "2026-12-16"
-        },
-        {
-          "id": 17,
-          "title": "Unity 7 进入 Public Beta：CoreCLR 终于进编辑器",
-          "summary": "摘要：Unity 7 开放 Public Beta/Preview 供开发者试用并反馈问题，正式版定于 2027 年初。相对几个月前的 Alpha，最大变化是 CoreCLR 进入编辑器——Unity 长期停留在旧版 Mono 运行时，限制",
-          "paragraphs": [
-            "摘要：Unity 7 开放 Public Beta/Preview 供开发者试用并反馈问题，正式版定于 2027 年初。相对几个月前的 Alpha，最大变化是 CoreCLR 进入编辑器——Unity 长期停留在旧版 Mono 运行时，限制了新 C# 特性与 .NET 生态跟进。",
-            "关键亮点：\n- URP 在 URP Asset 中支持级联阴影混合边框；UI Toolkit 的 Inspector 右键菜单新增“复制到剪贴板”，可直接拷出 USS 声明。\n- 官方建议现用 Unity 6 的团队先升到刚发布的 Unity 6.7 LTS，再平滑过渡到 Unity 7。",
-            "为什么值得看：运行时换代是引擎层面十年一遇的改动，直接影响 C# 工具链、插件生态与迁移成本。"
+            "摘要：法国里昂实验室 Sandflow（前身 Chat3D）12 月 15 日发布首批开放权重模型 Dust 9B、4B、2B：输入几张图片、视图或一句描述，模型一次性写出构建该 3D 资产的 Python 程序——每个部件是一个函数，带毫米级尺寸与装配关系。配套自研 Sand3D 库（基于 Blender 的紧凑建模语言，同等 CAD 零件程序长度约为原生 Blender Python 的 1/2.8），并用 116,151 条程序、六个 CC BY 4.0 数据集训练；流程是先监督微调 270 万样本，再用“能否运行、部件是否相连、尺寸是否正确”三项检查做强化学习奖励。",
+            "关键亮点：\n- Dust 9B 在 3DCodeBench 上资产构建成功率 99.5%、刚性 F1 0.475，与 GPT-5.5（0.468）、Claude Opus 5.5（0.485）同级，仅次于 GPT-6.2 Sol（0.537）；领先 2.8 万亿参数的 Kimi K3.1 Pro（0.438）。CADBench 0.712、留出集 Sand3D-Bench 0.666，在开源模型中三项全胜。\n- 权重在 Hugging Face 开放，但许可为 CC BY-NC 4.0（非商用）；Sand3D 库（Apache 2.0）与数据集才是完全开放。\n- 官方坦承局限：Sand3D-Bench 贴近训练分布，受控实验只覆盖单一参数量。",
+            "为什么值得看：它把“生成网格”换成“生成可改参数的建模程序”，资产天生可编辑，这是游戏/工业资产管线真正需要的东西——但非商用许可是商用落地的硬门槛。"
           ],
           "sources": [
             "豆包",
-            "莉莉"
+            "WorkBuddy"
           ],
           "unverified": false,
-          "url": "https://80.lv/articles/unity-7-beta-is-here",
-          "time": "2026-12-16"
+          "url": "https://sandflow.ai/press/dust-9b/",
+          "time": "2026-12-17"
+        },
+        {
+          "id": 17,
+          "title": "苹果开放单图生 3D 模型 FLiTo：B200 上一步推理 0.2 秒",
+          "summary": "摘要：苹果在 Hugging Face 开放图生 3D 模型 FLiTo（apple/FLiTo），输入 518×518 单张图像即可快速生成带视角相关外观的 3D 高斯与网格（SDF、PBR mesh）。模型基于 ICLR 2026 的 ",
+          "paragraphs": [
+            "摘要：苹果在 Hugging Face 开放图生 3D 模型 FLiTo（apple/FLiTo），输入 518×518 单张图像即可快速生成带视角相关外观的 3D 高斯与网格（SDF、PBR mesh）。模型基于 ICLR 2026 的 LiTo（表面光场分词）tokenizer，通过蒸馏 novel loss 保持教师模型质量，同时开放教师模型与中间 checkpoint，支持再蒸馏与微调研究。",
+            "关键亮点：\n- flito_1step 在 NVIDIA B200 上仅需 0.2 秒，M5 Max MacBook 上 3.2 秒；4 步模型 0.3—0.4 秒（B200）。计时为图像到 3D 高斯，不含去背景与保存。\n- 许可为 Apple Machine Learning Research Model license，仅限非商业科研，明确排除商用。",
+            "为什么值得看：苹果把高质量单图生 3D 推到“亚秒级”，为实时 3D 内容生成提供基础，但商用受限。"
+          ],
+          "sources": [
+            "WorkBuddy"
+          ],
+          "unverified": false,
+          "url": "https://huggingface.co/apple/FLiTo",
+          "time": "2026-12-17"
         },
         {
           "id": 18,
-          "title": "nWay 宣布关闭，《Power Rangers》系列在线服务将停运",
-          "summary": "摘要：旧金山工作室 nWay（《Power Rangers: Battle for the Grid》《ChronoBlade》）在成立 15 年后宣布关闭，同时停止《Power Rangers》两款作品的在线服务，含《Legacy War",
+          "title": "腾讯混元发布轻量 3D 生成模型 Hy3D 3.6 flash，成本降低 60%",
+          "summary": "摘要：腾讯混元发布轻量 3D 生成模型 Hy3D 3.6 flash，单图生成几何模型耗时约 20 秒、纹理生成约 60 秒，官方称耗时缩短至原版三分之一以内、调用成本节省 60%，主要面向游戏概念设计、3D 打印原型等需快速批量迭代的场景",
           "paragraphs": [
-            "摘要：旧金山工作室 nWay（《Power Rangers: Battle for the Grid》《ChronoBlade》）在成立 15 年后宣布关闭，同时停止《Power Rangers》两款作品的在线服务，含《Legacy Wars》。工作室 2011 年创办，2020 年被 Animoca Brands 收购后转向 Web3，其 nWayPlay 平台已于 2023 年 6 月停运。",
-            "关键亮点：\n- 停服意味着已购内容进入不可玩状态，是“在线依赖型”产品的典型终局风险。\n- 从移动格斗到链改的转型路径未能救活业务。",
-            "为什么值得看：又一家靠授权 IP 起量的中小工作室退场，“买断加在线依赖”正在批量制造玩家的沉没成本。"
+            "摘要：腾讯混元发布轻量 3D 生成模型 Hy3D 3.6 flash，单图生成几何模型耗时约 20 秒、纹理生成约 60 秒，官方称耗时缩短至原版三分之一以内、调用成本节省 60%，主要面向游戏概念设计、3D 打印原型等需快速批量迭代的场景。系此前 Hy3D PolyGen 3.0 之后的轻量迭代版。",
+            "关键亮点：\n- 单图几何约 20 秒、纹理约 60 秒。\n- 耗时缩短至原版 1/3 以内，调用成本降 60%。",
+            "为什么值得看：大厂把 3D 生成压到“秒级＋低成本”，加速在游戏概念与原型环节的规模化落地。"
           ],
           "sources": [
-            "豆包"
+            "WorkBuddy"
           ],
           "unverified": false,
-          "url": "https://www.gamesindustry.biz/power-rangers-battle-for-the-grid-and-chronoblade-studio-nway-announces-closure",
-          "time": "2026-12-16"
+          "url": "https://segmentfault.com/a/1190000048466370",
+          "time": "2026-12-17"
         },
         {
           "id": 19,
-          "title": "任天堂 eShop 新规 2027 年 1 月 6 日生效，针对低质与误导性商品页",
-          "summary": "摘要：任天堂在开发者门户新增 eShop 内容准则，适用于 2027 年 1 月 6 日及之后上架的所有内容，目标是让玩家更容易发现优质内容、避免误解与混淆。新准则让任天堂可隐藏或下架违规作品，甚至终止发行商账号。",
+          "title": "UVPackmaster 4：CPU 与全部 GPU 同时跑，秒级打包上千 UV 岛",
+          "summary": "摘要：Blender 插件 UVPackmaster 4 发布，可同时调用 CPU 与所有 GPU 做 UV 打包，官方称上千个 UV 岛可在数秒内完成。新版本支持 UV 岛堆叠、自动分入 UDIM 瓦片、用 Python 脚本控制打包逻辑",
           "paragraphs": [
-            "摘要：任天堂在开发者门户新增 eShop 内容准则，适用于 2027 年 1 月 6 日及之后上架的所有内容，目标是让玩家更容易发现优质内容、避免误解与混淆。新准则让任天堂可隐藏或下架违规作品，甚至终止发行商账号。",
-            "关键亮点：\n- 明确指向低质量、误导性与换皮类商品页，而非玩法本身。\n- 处罚手段从“下架单品”延伸到“封发行商账号”，与近期多平台清理 AI 批量上架内容的动作方向一致。",
-            "为什么值得看：商店治理开始从“审游戏”转向“审页面与发行商”，对靠数量铺货的小团队是结构性打击。"
+            "摘要：Blender 插件 UVPackmaster 4 发布，可同时调用 CPU 与所有 GPU 做 UV 打包，官方称上千个 UV 岛可在数秒内完成。新版本支持 UV 岛堆叠、自动分入 UDIM 瓦片、用 Python 脚本控制打包逻辑；还能按命名分组、设置每组目标框与每岛纹素密度后一键打包，锁定堆叠岛避免被打散，并支持把新岛插入已有排布时自动求最优缩放。支持 Windows、Linux、Mac，Blender 2.93 起可用。",
+            "关键亮点：\n- 引擎级并行是这次的核心，不是 UI 层优化；大场景的角色/道具 UV 从“过夜任务”变成交互操作。\n- Python 脚本化让打包能进 CI/批处理管线，而不仅是手工点按钮。\n- 堆叠 + 顶点位置校正 + 自动对齐，直接服务贴图复用与图集化。",
+            "为什么值得看：UV 一直是 3D 资产管线的隐形瓶颈，把这一步压到秒级，意味着资产迭代可以真正批量化。"
           ],
           "sources": [
             "豆包"
           ],
           "unverified": false,
-          "url": "https://www.gamesindustry.biz/nintendo-to-crack-down-on-misleading-and-low-quality-eshop-games-from-january",
-          "time": "2026-12-16"
+          "url": "https://80.lv/articles/pack-thousands-of-uv-islands-in-seconds-with-this-engine-accelerated-blender-add-on",
+          "time": "2026-12-17"
         },
         {
           "id": 20,
-          "title": "Roblox 在部分移动端免费游戏投放前置广告",
-          "summary": "摘要：Roblox 开始在小范围移动端用户的免费游戏中插入前置广告，广告在游戏加载时出现，5 秒后可跳过。官方称广告内容需通过审核、社区准则、广告标准与适龄性规则；Roblox Plus 订阅者与付费准入游戏不会出现广告，开发者仍按既有比例",
+          "title": "Kling 4.5 Preview：单次生成最长 45 秒，支持最高 1.6 万 token 提示",
+          "summary": "摘要：Kling AI 推出 Kling 4.5 Preview，所有订阅用户可在网页与桌面端使用，移动端随后跟进。模型支持文本或图像输入、单次直出 3 至 45 秒视频，提示词上限 16,000 token；官方称在快速运动、复杂运镜与场",
           "paragraphs": [
-            "摘要：Roblox 开始在小范围移动端用户的免费游戏中插入前置广告，广告在游戏加载时出现，5 秒后可跳过。官方称广告内容需通过审核、社区准则、广告标准与适龄性规则；Roblox Plus 订阅者与付费准入游戏不会出现广告，开发者仍按既有比例获得 70% 分成。",
-            "关键亮点：\n- 这是 Roblox 首次把品牌广告放进游戏加载环节。\n- 用订阅与付费游戏做“无广告”分层，等于给 Plus 增加了一个卖点。",
-            "为什么值得看：UGC 平台开始引入传统广告位，创作者经济的收入结构可能从“卖道具”扩到“卖注意力”。"
+            "摘要：Kling AI 推出 Kling 4.5 Preview，所有订阅用户可在网页与桌面端使用，移动端随后跟进。模型支持文本或图像输入、单次直出 3 至 45 秒视频，提示词上限 16,000 token；官方称在快速运动、复杂运镜与场景物理上明显改善，并可同时生成立体声音乐、音效与多语种对口型台词。API 侧提供“精确模式”贴合固定脚本/分镜，以及 480p“草稿模式”先试后出 1080p 成片。",
+            "关键亮点：\n- 45 秒单次直出把 AI 视频从“素材片段”推向“可剪的镜头序列”。\n- 音频三件套（音乐、音效、对白）一次生成，减少后期拼接。\n- 定价：480p 草稿 0.014 美元/秒，1080p 0.072 美元/秒；发布周最高五折。",
+            "为什么值得看：一次成片时长与提示词容量的提升，直接决定 AI 视频能否进入广告与短剧的真实生产流程。"
           ],
           "sources": [
             "豆包"
           ],
           "unverified": false,
-          "url": "https://www.gamesindustry.biz/roblox-implements-pre-roll-ads-in-free-to-play-games-for-small-number-of-mobile-users",
-          "time": "2026-12-16"
+          "url": "https://the-decoder.com/kling-ai-launches-kling-4-5-preview-generating-45-second-ai-video-clips-in-one-pass/",
+          "time": "2026-12-17"
         },
         {
           "id": 21,
-          "title": "Cygames 披露《Lost Order》重构内幕：PlatinumGames 退出，转型跨平台免费 RPG",
-          "summary": "摘要：Cygames 在采访中披露，2016 年公布的《Lost Order》已由与 PlatinumGames 联合开发转为 Cygames 与子公司 CyDesignation 主导的内部项目，PlatinumGames 的开发合同已经",
+          "title": "火山引擎发布 Seedance 2.6 系列，李连杰“五人同框”功夫短片亮相",
+          "summary": "摘要：12 月 16 日，火山引擎发布视频生成模型 Seedance 2.6 系列（旗舰版与 Flash 版），并联合李连杰推出全片由该模型生成的功夫短片《寻找李连杰》，让陈真、方世玉、张三丰、许正阳与李连杰跨时空同框。新模型针对高动态场景",
           "paragraphs": [
-            "摘要：Cygames 在采访中披露，2016 年公布的《Lost Order》已由与 PlatinumGames 联合开发转为 Cygames 与子公司 CyDesignation 主导的内部项目，PlatinumGames 的开发合同已经结束。项目从最初的实时战术玩法彻底转型为回合制免费 RPG，保留部分原始世界观与角色设定，定档 2027 年全球同步登陆 Steam、iOS 与 Android。",
-            "关键亮点：\n- 转折点是 2017 年封闭测试的反馈，Cygames 判断把开发与发行收归一家才能发挥项目潜力。\n- 原制作人松野泰己留任执行剧本总监，吉田明彦任执行美术总监，导演由内部的冈田有二接手。",
-            "为什么值得看：折射出日本传统动作大厂与跨平台巨头在长周期联合开发中的管线磨合与商业化路线调整。"
+            "摘要：12 月 16 日，火山引擎发布视频生成模型 Seedance 2.6 系列（旗舰版与 Flash 版），并联合李连杰推出全片由该模型生成的功夫短片《寻找李连杰》，让陈真、方世玉、张三丰、许正阳与李连杰跨时空同框。新模型针对高动态场景、连续动作与镜头调度做了优化，强化场景布局、光影与复杂指令理解，视频编辑/延长也有提升。",
+            "关键亮点：\n- 同步上线 AI 版权商业化平台，含李连杰经典动作电影在内近 100 个 IP 供授权使用。\n- 联合中国人民保险集团推出 AI 影视肖像权专属保险。\n- 已进入影视、广告、游戏制作流程，凯迪拉克、海尔、联合利华等用于营销内容。",
+            "为什么值得看：模型发布叠加 IP 授权平台与肖像权保险，试图一次性解决 AI 影视的“能力＋合规”两大痛点。"
+          ],
+          "sources": [
+            "WorkBuddy"
+          ],
+          "unverified": false,
+          "url": "https://news.mydrivers.com/1/1173/1173823.htm",
+          "time": "2026-12-17"
+        },
+        {
+          "id": 22,
+          "title": "Animo 从 Maya 移植到 Blender，免费提供动画层工具",
+          "summary": "摘要：曾开发 Maya 免费工具的 Ehsan Bayat 把 Animo 移植到 Blender，几乎保留 Maya 版的全部功能。最大新增是 Animation Layer Tool——Blender 原生不支持的动画层能力，用法接近 ",
+          "paragraphs": [
+            "摘要：曾开发 Maya 免费工具的 Ehsan Bayat 把 Animo 移植到 Blender，几乎保留 Maya 版的全部功能。最大新增是 Animation Layer Tool——Blender 原生不支持的动画层能力，用法接近 Maya：可创建 Additive 与 Override 层并合并。Animo 完全免费，个人、专业与商业项目均可无限制使用，Pickify 也已内置。",
+            "关键亮点：\n- 补齐 Blender 长期缺失的“非破坏性动画层”，对角色动画迭代意义最大。\n- 免费可商用，降低了 Maya→Blender 迁移的切换成本。",
+            "为什么值得看：动画层是专业角色动画的工作方式，这块补上之后 Blender 才真正具备替代 Maya 的动画工作流基础。"
+          ],
+          "sources": [
+            "豆包"
+          ],
+          "unverified": false,
+          "url": "https://80.lv/articles/make-blender-animation-easier-with-these-free-tools",
+          "time": "2026-12-17"
+        },
+        {
+          "id": 23,
+          "title": "Talos Engine 发布：为 AI Agent 而非人类设计的 Rust 游戏引擎",
+          "summary": "摘要：开发者 Sean Pinnock 12 月 15 日发布 Talos Engine，一款用 Rust 从零构建、专为 AI 编程 Agent（如 Claude Code、Codex、Cursor）驱动的游戏引擎，人类负责审批。仿真确定",
+          "paragraphs": [
+            "摘要：开发者 Sean Pinnock 12 月 15 日发布 Talos Engine，一款用 Rust 从零构建、专为 AI 编程 Agent（如 Claude Code、Codex、Cursor）驱动的游戏引擎，人类负责审批。仿真确定性保证相同输入得到相同结果，Agent 可精确重放 bug；热缓存下编译与启动编辑器不到 1 秒；可无渲染并行跑多个游戏实例做无头测试；Argus 层让 Agent 检查动画、物理、玩法系统与 UI、剖析单帧并在重放指定点截图。内置 MCP 服务器，几乎每个编辑器动作都是 Agent 可调用的工具。",
+            "关键亮点：\n- 官方称同任务对比中 Agent 用 Talos 完成速度快 2—3 倍、token 用量约为原来的 1/3—1/2，但测试条件未完整公开。\n- 现可导出 Windows 与 Linux，WebGPU 网页版预览中，Mac、移动与主机在路上；编辑器仅 Windows，早期访问邀请制，beta 免费。\n- 渲染管线基于 wgpu 与 Vulkan，多线程并原生支持回滚网络。",
+            "为什么值得看：Unreal、Unity、Blender 都在往编辑器里塞 Agent，Talos 是第一批反过来把 Agent 当第一用户的引擎，验证“为 Agent 设计”是否真能换来数量级的迭代速度。"
+          ],
+          "sources": [
+            "莉莉"
+          ],
+          "unverified": false,
+          "url": "https://www.getrekt.com/news/talos-engine-ai-agents-future-creative-tools/",
+          "time": "2026-12-17"
+        },
+        {
+          "id": 24,
+          "title": "EA 正式并入沙特 PIF 旗下 Savvy Entertainment",
+          "summary": "摘要：沙特公共投资基金（PIF）宣布成立全球互动娱乐平台 Savvy Entertainment，Electronic Arts 加入其公司组合，与手游公司 Scopely、电竞公司 ESL FaceIt 并列。Savvy Entertai",
+          "paragraphs": [
+            "摘要：沙特公共投资基金（PIF）宣布成立全球互动娱乐平台 Savvy Entertainment，Electronic Arts 加入其公司组合，与手游公司 Scopely、电竞公司 ESL FaceIt 并列。Savvy Entertainment 是 Savvy Games Group 的新名称，仍为 PIF 子公司。EA CEO Andrew Wilson 同时出任 Savvy Entertainment CEO，EA CFO Stuart Canfield 兼任 Savvy Entertainment CFO；PIF 强调各公司“保留自身创意身份与运营自主权”，但将在 IP、技术与创意能力上创造商业协同。",
+            "关键亮点：\n- 这是 EA 被 PIF 收购后第一次明确其在集团架构中的位置：不是独立资产，而是三大板块之一。\n- Wilson 一人管两家，等于把 EA 的管理层直接升级为集团管理层。\n- 沙特把“游戏 + 电竞 + IP”整合进单一娱乐平台，与体育、娱乐投资并列为其战略重点。",
+            "为什么值得看：全球最大的第三方发行商之一被并入主权基金平台，游戏行业的资本结构从此多了一个“国家运营方”变量。"
+          ],
+          "sources": [
+            "豆包",
+            "WorkBuddy"
+          ],
+          "unverified": false,
+          "url": "https://www.gamesindustry.biz/electronic-arts-to-become-part-of-savvy-entertainment",
+          "time": "2026-12-17"
+        },
+        {
+          "id": 25,
+          "title": "1047 Games 获原投资人注资，避免关停并收缩至 25 人",
+          "summary": "摘要：Splitgate 开发商 1047 Games 在官方公告中确认，已从 Splitgate 的原始投资人处获得新资金，避免公司关闭。联合创始人 Ian Proulx 与 Nicholas Bagamian 复盘称，公司多年来“犯了很",
+          "paragraphs": [
+            "摘要：Splitgate 开发商 1047 Games 在官方公告中确认，已从 Splitgate 的原始投资人处获得新资金，避免公司关闭。联合创始人 Ian Proulx 与 Nicholas Bagamian 复盘称，公司多年来“犯了很多错误”：团队曾因《Splitgate 2》扩张至近 200 人，新作 Empulse 于 2026 年 6 月进入 Early Access，愿望单超 35 万，但内容量不足、留存撑不住，8 月即结束主动开发。工作室将缩编至约 25 人，退出 live service 模式，并为旧作恢复点对点匹配。",
+            "关键亮点：\n- 典型的“Early Access 爆量但留存崩”案例，说明愿望单数字与商业可行性无关。\n- 投资人愿意续命而非清算，条件是砍规模、砍模式。\n- 承诺未来每款游戏“买断一次、点对点运行、长期可玩”。",
+            "为什么值得看：中型独立工作室的生死线已经不是“能不能上线”，而是“上线后能不能守住人力和服务成本”。"
+          ],
+          "sources": [
+            "豆包",
+            "WorkBuddy"
+          ],
+          "unverified": false,
+          "url": "https://www.gamesindustry.biz/splitgate-developer-1047-games-avoids-closure-after-securing-funding-from-original-investors",
+          "time": "2026-12-17"
+        },
+        {
+          "id": 26,
+          "title": "Capcom 确认科幻新作《PRAGMATA》全球销量突破 300 万份",
+          "summary": "摘要：12 月 16 日，Capcom 正式宣布旗下科幻动作冒险新作《PRAGMATA》全球累计销量突破 300 万份，游戏总监 Cho Yonghee 发布特别贺图致谢玩家。该作 2026 年 4 月 17 日发售（PS5、PC、Nint",
+          "paragraphs": [
+            "摘要：12 月 16 日，Capcom 正式宣布旗下科幻动作冒险新作《PRAGMATA》全球累计销量突破 300 万份，游戏总监 Cho Yonghee 发布特别贺图致谢玩家。该作 2026 年 4 月 17 日发售（PS5、PC、Nintendo Switch 2、Xbox Series X/S），发售两天销量破 100 万、16 天破 200 万，第三个 100 万在随后数月靠持续运营与口碑累积；曾获 Japan Game Awards 2026 等多个奖项。",
+            "关键亮点：\n- 全新 IP 在首年内达到 300 万份，且后程销量靠长尾而非首发爆发。\n- Capcom 未披露分平台数据与收入、利润数字。",
+            "为什么值得看：在 3A 研发风险剧增的当下，《PRAGMATA》为中大型原创 IP 坚持打磨品质提供了积极样本。",
+            "---"
           ],
           "sources": [
             "Gemini",
             "莉莉"
           ],
           "unverified": false,
-          "url": "https://automaton-media.com/en/news/cygamess-cinematic-rpg-lost-order-no-longer-being-co-developed-by-platinumgames-devs-talk-about-what-changed-during-nearly-10-year-radio-silence/",
-          "time": "2026-12-16"
+          "url": "https://www.capcom.co.jp/ir/english/news/html/e261216.html",
+          "time": "2026-12-17"
         }
       ]
     },
@@ -357,86 +449,88 @@
       "name": "名人动态",
       "items": [
         {
-          "id": 22,
-          "title": "普京在 G20 视频讲话称愿和平解决乌克兰问题，欧洲领导人当场反驳",
-          "summary": "摘要：在佛州 Doral 举行的 G20 峰会上，普京以视频形式在全会发言，称莫斯科对与乌克兰的和平解决持开放态度，同时拒绝接受西方对俄军事行动的批评，坚称俄方行动符合国际法。欧洲领导人随即反驳，指其为近五年冲突的唯一责任方、随时可以结束战",
+          "id": 27,
+          "title": "特朗普与习近平迈阿密晚宴：中方通稿称美方愿出口更多芯片、双方同意芯片合作",
+          "summary": "摘要：当地时间 12 月 15 日晚，习近平应特朗普邀请在迈阿密多拉尔庄园出席晚宴，持续约两个半小时。新华社通稿称，两国元首就中美关系及共同关心的问题深入交换意见、达成重要共识；特朗普表示“美国愿向中国出口更多芯片”，双方同意在芯片领域开展",
           "paragraphs": [
-            "摘要：在佛州 Doral 举行的 G20 峰会上，普京以视频形式在全会发言，称莫斯科对与乌克兰的和平解决持开放态度，同时拒绝接受西方对俄军事行动的批评，坚称俄方行动符合国际法。欧洲领导人随即反驳，指其为近五年冲突的唯一责任方、随时可以结束战争。特朗普在会上宣布俄乌达成 12 月 24 日至 26 日的圣诞停火。",
-            "关键亮点：\n- 普京本人未到场，讲话从瓦尔代官邸发出，俄方代表团由外长拉夫罗夫带队。\n- 双方对“谁在阻碍和平”的定性完全对立，短期内难有实质进展。",
-            "为什么值得看：这是俄方在多边场合最直接的一次表态，也是检验后续停火斡旋是否具备政治基础的风向标。"
+            "摘要：当地时间 12 月 15 日晚，习近平应特朗普邀请在迈阿密多拉尔庄园出席晚宴，持续约两个半小时。新华社通稿称，两国元首就中美关系及共同关心的问题深入交换意见、达成重要共识；特朗普表示“美国愿向中国出口更多芯片”，双方同意在芯片领域开展合作、实现互利共赢。通稿还提到台湾问题表态（美方对台政策没有改变），以及就日本、朝鲜半岛问题交换意见。这是 2026 年两国元首第四次面对面会晤（北京、华盛顿、深圳、迈阿密），白宫暂未就芯片表态置评。",
+            "关键亮点：\n- 芯片表述出现在元首级通稿里，且方向是“扩大出口 + 合作”，与前一日 Nvidia 暂停对华出货形成明显张力。\n- 会晤发生在特朗普主办的 G20 期间，属于多边场合的双边突破。\n- 一年四次会晤，频率本身是双方管控分歧的信号。",
+            "为什么值得看：如果“扩大芯片出口”落地，将直接改变 AI 算力的全球分配，也会让 Nvidia、AMD 的合规产品线重新定价。"
           ],
           "sources": [
             "豆包",
+            "WorkBuddy",
+            "Gemini"
+          ],
+          "unverified": false,
+          "url": "http://www.xinhuanet.com/politics/leaders/20261216/e2766f8833214a2ea59590e2dea3955b/c.html",
+          "time": "2026-12-17"
+        },
+        {
+          "id": 28,
+          "title": "泽连斯基赴巴黎会见马克龙，欧洲 13 国共推反弹道导弹系统 Freyja",
+          "summary": "摘要：乌克兰总统 Volodymyr Zelenskyy 12 月 16 日抵达巴黎爱丽舍宫，会见法国总统 Emmanuel Macron 并与“反弹道导弹联盟”成员国领导人视频会谈。马克龙公开反驳特朗普“乌克兰不愿谈判”的说法，称其“不正",
+          "paragraphs": [
+            "摘要：乌克兰总统 Volodymyr Zelenskyy 12 月 16 日抵达巴黎爱丽舍宫，会见法国总统 Emmanuel Macron 并与“反弹道导弹联盟”成员国领导人视频会谈。马克龙公开反驳特朗普“乌克兰不愿谈判”的说法，称其“不正确且不恰当”。联盟 7 月由乌克兰与九个欧洲国家创立，现已扩至 13 国（含加拿大），将集中资源支持乌克兰 Fire Point 公司开发的 Freyja 防空系统，以减少对美国 Patriot 拦截弹的依赖；目标是未来数周至数月内首次试射、2027 年底前投入使用。",
+            "关键亮点：\n- 泽连斯基未被邀请参加特朗普主办的迈阿密 G20，基辅正加速把防空与军工保障重心转向欧洲盟友。\n- 马克龙称俄罗斯现可每月生产约 200 枚导弹，其中 110 枚为弹道导弹；乌克兰 Patriot 拦截弹短缺，交付自 9 月起延迟。",
+            "为什么值得看：直接反映美乌关系裂痕扩大背景下，欧洲能否独自扛起乌克兰长期防务支撑的严峻考验。"
+          ],
+          "sources": [
             "Gemini",
             "莉莉"
           ],
           "unverified": false,
-          "url": "https://www.npr.org/2026/12/15/nx-s1-6079629/putin-g20-ukraine",
-          "time": "2026-12-16"
+          "url": "https://www.military.com/macron-rebukes-trump-over-his-ukraine-remarks-as-zelenskyy-seeks-missile-defense-help-in-paris",
+          "time": "2026-12-17"
         },
         {
-          "id": 23,
-          "title": "Elon Musk 在海湖庄园 G20 招待会上与俄外长拉夫罗夫同框，引发舆论争议",
-          "summary": "摘要：SpaceX 与 Tesla CEO Elon Musk 被拍到在海湖庄园 G20 招待会上，与美国副总统 JD Vance、国务卿 Marco Rubio 一同与俄罗斯外长 Sergey Lavrov 交谈。照片随即被俄罗斯驻外使馆",
+          "id": 29,
+          "title": "巴菲特遗嘱细节披露：妻子 1 亿美元、总部员工每人 10 万美元",
+          "summary": "摘要：据美联社、《华盛顿邮报》等报道，已故“股神”沃伦·巴菲特的遗嘱细节近日披露。遗嘱给妻子 1 亿美元及奥马哈住宅，三名子女各 2,000 万美元，长期助理黛比·博萨内克 300 万美元，前 CFO 马克·汉伯格 200 万美元；凡总部工",
           "paragraphs": [
-            "摘要：SpaceX 与 Tesla CEO Elon Musk 被拍到在海湖庄园 G20 招待会上，与美国副总统 JD Vance、国务卿 Marco Rubio 一同与俄罗斯外长 Sergey Lavrov 交谈。照片随即被俄罗斯驻外使馆官方账号转发，并配文讽刺“孤立俄罗斯正在进行中”。",
-            "关键亮点：\n- 此举在乌克兰前线 Starlink 与 Starshield 服务屡次受限的背景下格外敏感。\n- 同场科技界嘉宾还包括 Sam Altman、Sundar Pichai 等。",
-            "为什么值得看：凸显拥有关键军民两用卫星基础设施的科技巨头与美俄外交圈层的深度交集。"
+            "摘要：据美联社、《华盛顿邮报》等报道，已故“股神”沃伦·巴菲特的遗嘱细节近日披露。遗嘱给妻子 1 亿美元及奥马哈住宅，三名子女各 2,000 万美元，长期助理黛比·博萨内克 300 万美元，前 CFO 马克·汉伯格 200 万美元；凡总部工作满 6 个月、每周至少 3 天的员工均获 10 万美元。约 1,534 亿—1,600 亿美元伯克希尔股份将转入家族基金会，2034 年底前捐给慈善；未给现任 CEO 格雷格·阿贝尔留下任何个人遗赠。",
+            "关键亮点：\n- 设 2,000 万美元应急信托覆盖 28 名亲友及媒体人，被列入的 CNBC 主持人贝基·奎克 12 月 15 日回应称“深感荣幸但不会领钱”。\n- 遗产主体最终流向慈善，与其生前承诺一致。",
+            "为什么值得看：全球最受关注的富豪遗产安排落地，当事人表态为窗口内新增进展。"
           ],
           "sources": [
-            "Gemini"
+            "WorkBuddy"
           ],
           "unverified": false,
-          "url": "https://www.wvlt.tv/2026/12/14/trade-ai-ukraine-whats-stake-trump-hosts-g20-leaders-florida/",
-          "time": "2026-12-16"
+          "url": "https://www.thepaper.cn/newsDetail_forward_34709390",
+          "time": "2026-12-17"
         },
         {
-          "id": 24,
-          "title": "联邦法官驳回针对前 FBI 局长 Comey 的泄密刑事案",
-          "summary": "摘要：一名联邦法官周一驳回指控前 FBI 局长 James Comey 授权向记者泄露机密信息的刑事案件，裁定司法部方面的程序存在问题。这是特朗普政府第三次尝试起诉 Comey。",
+          "id": 30,
+          "title": "MacKenzie Scott 向 Feeding America 捐赠 10 亿美元，创个人单笔公开捐赠纪录",
+          "summary": "摘要：Feeding America 12 月 15 日宣布收到慈善家 MacKenzie Scott 的 10 亿美元无条件赠款，这是该组织历史上最大的一笔捐赠，也是 Scott 迄今公开披露的最大单笔赠款。资金将分发至其全国 250 多",
           "paragraphs": [
-            "摘要：一名联邦法官周一驳回指控前 FBI 局长 James Comey 授权向记者泄露机密信息的刑事案件，裁定司法部方面的程序存在问题。这是特朗普政府第三次尝试起诉 Comey。",
-            "关键亮点：\n- 判决落在“程序”而非事实层面，检方若要重来需重新组织案件。\n- 三度起诉均未成立，已成为政治化执法的典型案例。",
-            "为什么值得看：司法与政治的边界再次被判决划了一道线，也预示相关调查不会就此收场。"
+            "摘要：Feeding America 12 月 15 日宣布收到慈善家 MacKenzie Scott 的 10 亿美元无条件赠款，这是该组织历史上最大的一笔捐赠，也是 Scott 迄今公开披露的最大单笔赠款。资金将分发至其全国 250 多家食物银行网络的每个合格伙伴，Scott 另向全国组织捐赠 7,500 万美元，总额达 10.75 亿美元。",
+            "关键亮点：\n- 纽约 City Harvest 将分得 850 万美元；Scott 自 2019 年以来累计捐赠已超过 260 亿美元。\n- 在食品银行需求上升、食品援助收紧的背景下，无附加条件直达一线机构。",
+            "为什么值得看：再次刷新硅谷系慈善资本“无附加条件、大额直达一线机构”的公益标杆。"
           ],
           "sources": [
-            "豆包"
+            "Gemini",
+            "莉莉"
           ],
           "unverified": false,
-          "url": "https://www.npr.org/2026/12/15/nx-s1-6079609/judge-dismisses-case-james-comey",
-          "time": "2026-12-16"
+          "url": "https://people.com/mackenzie-scott-gifts-historic-usd1-billion-donation-to-feeding-america-12383775",
+          "time": "2026-12-17"
         },
         {
-          "id": 25,
-          "title": "巴西原住民领袖 Raoni 酋长逝世，享年 94 岁",
-          "summary": "摘要：巴西最具影响力的原住民领袖、Kayapó 酋长 Raoni Metuktire 去世，享年约 94 岁。他数十年为族人、亚马孙雨林与原住民权利奔走，标志性的唇盘与黄色羽冠让他成为全球知名的环保象征。",
+          "id": 31,
+          "title": "Mira Murati 罕见受访：谈“没有背叛谁”、Thinking Machines 与好莱坞电影",
+          "summary": "摘要：Thinking Machines 联合创始人 Mira Murati 接受 WIRED 专访，回应外界对其离开 OpenAI 的指责（“我没有背叛任何人”），并谈到公司今年的起伏：部分联合创始人离职回到 OpenAI，而她本人成为一",
           "paragraphs": [
-            "摘要：巴西最具影响力的原住民领袖、Kayapó 酋长 Raoni Metuktire 去世，享年约 94 岁。他数十年为族人、亚马孙雨林与原住民权利奔走，标志性的唇盘与黄色羽冠让他成为全球知名的环保象征。",
-            "关键亮点：\n- 他是把“雨林保护”与“原住民权利”绑定成国际议题的关键人物。\n- 逝世时点紧邻巴西原住民土地权抗议与气候议程推进期，继任者能否维持跨部落号召力仍是未知数。",
-            "为什么值得看：一位把亚马孙带上世界舞台的象征性人物离场，接下来的土地与雨林博弈将少一个最具号召力的代言人。"
-          ],
-          "sources": [
-            "豆包"
-          ],
-          "unverified": false,
-          "url": "https://www.npr.org/2026/12/14/nx-s1-5884852/brazil-chief-raoni-dies",
-          "time": "2026-12-16"
-        },
-        {
-          "id": 26,
-          "title": "GM 提拔 Sterling Anderson 为总裁，Mary Barra 接班梯队成形",
-          "summary": "摘要：通用汽车把首席产品官、自动驾驶老将 Sterling Anderson 提升为总裁，原总裁 Mark Reuss 转任副主席，两人 1 月 11 日到任并直接向董事长兼 CEO Mary Barra 汇报，外界普遍将此解读为 Ande",
-          "paragraphs": [
-            "摘要：通用汽车把首席产品官、自动驾驶老将 Sterling Anderson 提升为总裁，原总裁 Mark Reuss 转任副主席，两人 1 月 11 日到任并直接向董事长兼 CEO Mary Barra 汇报，外界普遍将此解读为 Anderson 未来接替 Barra 的铺垫。",
-            "关键亮点：\n- Anderson 是 Aurora 联合创始人，2025 年才加入 GM；新职责覆盖整车与软件的产品、工程，外加规划、设计、质量、采购与供应链。\n- Barra 表示调整反映行业重心转向软件、自动驾驶、AI 与电池技术，公司 2020 年以来已在人、产品与技术投入 1,000 亿美元。",
-            "为什么值得看：传统车企把“自动驾驶出身的软件派”放进接班序列，说明组织重心已从制造转向软件与 AI。"
+            "摘要：Thinking Machines 联合创始人 Mira Murati 接受 WIRED 专访，回应外界对其离开 OpenAI 的指责（“我没有背叛任何人”），并谈到公司今年的起伏：部分联合创始人离职回到 OpenAI，而她本人成为一部关于 OpenAI 内乱的好莱坞电影的角色的原型。她表示创办 Thinking Machines 是对“AI 被极少数人控制”的回应，公司与 Nvidia 有 Jensen Huang 亲自支持的合作，产品 Tinker 已把 Bridgewater 列为客户；报道同时提到其融资雄心比最初“更谦逊”。",
+            "关键亮点：\n- 从“记录性融资”转向更务实的募资目标，说明开放权重路线的商业化比预期难。\n- 11 月发布的 Inkling 2 自称可与最好的中国开放模型竞争，正面承认中国在开放权重上的领先。\n- 与 Nvidia 的深度绑定，是她与 OpenAI 路线最实质的差异。",
+            "为什么值得看：开放权重阵营的代表人物如何解释“钱、叙事与背叛”，会影响下一轮开源模型投资的情绪。"
           ],
           "sources": [
             "豆包"
           ],
           "unverified": false,
-          "url": "https://techcrunch.com/2026/12/15/gms-ceo-succession-plans-are-being-shaped-by-ai-autonomy-and-robotics",
-          "time": "2026-12-16"
+          "url": "https://www.wired.com/story/mira-murati-talks-openai-intelligent-machines-and-artificial-movie/",
+          "time": "2026-12-17"
         }
       ]
     }
