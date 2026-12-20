@@ -1,0 +1,413 @@
+{
+  "date": "2026-12-21",
+  "sections": [
+    {
+      "name": "AI 综合",
+      "items": [
+        {
+          "id": 1,
+          "title": "OpenAI 声称内部模型证明了 BSD 秩猜想，896 页证明附 Lean 形式化、尚未同行评审",
+          "summary": "摘要：OpenAI 在 GitHub 发布四篇预印本，宣称未具名内部模型证明了有理数域上所有椭圆曲线的 Birch and Swinnerton-Dyer（BSD）秩猜想，CEO Sam Altman 随后在 X 分享。修订版论文 896 ",
+          "paragraphs": [
+            "摘要：OpenAI 在 GitHub 发布四篇预印本，宣称未具名内部模型证明了有理数域上所有椭圆曲线的 Birch and Swinnerton-Dyer（BSD）秩猜想，CEO Sam Altman 随后在 X 分享。修订版论文 896 页，同时公开 Lean 形式化文件与 Comparator 定理声明；克雷数学研究所仍将该问题列为未解决，论文尚未经过同行评审。",
+            "关键亮点：\n- 主张代数秩等于关联 L 函数在 s=1 处的零点阶数，并推广至所有秩、给出可终止的秩计算算法；只证明「秩等式」这一较弱形式，未确定完整 BSD 猜想首个非零项的系数。\n- 属七大千禧年大奖难题之一，悬赏 100 万美元；克雷规则要求成果发表并经至少两年审视才有资格评奖。\n- 贡献者称只比对了定理声明，未在本地运行 Lean 或 Comparator；GitHub 上显示的通过检查只是锁定 PR 的自动化流程，非数学验证。",
+            "为什么值得看：若 Lean 形式化成立，将是 AI 首次在千禧年难题级别产出可机器校验的证明，但当前仍缺独立复核，结论本身未证实。"
+          ],
+          "sources": [
+            "豆包",
+            "WorkBuddy",
+            "莉莉"
+          ],
+          "unverified": false,
+          "url": "https://www.cls.cn/detail/2566968",
+          "time": "2026-12-21"
+        },
+        {
+          "id": 2,
+          "title": "社区推出 MITNC-1.0 许可证：对所有人 MIT，唯独排除 Anthropic，一天破 1 万星",
+          "summary": "摘要：GitHub 仓库 the-shop/mitnc 发布 MITNC-1.0（「MIT + NO CLAUDE」），授予所有人 MIT 式的复制、修改、合并、发布、再许可与销售权利，但明确把 Anthropic PBC 及其关联方、代其",
+          "paragraphs": [
+            "摘要：GitHub 仓库 the-shop/mitnc 发布 MITNC-1.0（「MIT + NO CLAUDE」），授予所有人 MIT 式的复制、修改、合并、发布、再许可与销售权利，但明确把 Anthropic PBC 及其关联方、代其行事的人员、爬虫、训练与评测管线、产品与内部研究模型完全排除在外，并保留全部文本与数据挖掘权利（含欧盟 DSM 指令第 4(3) 条下的权利）。",
+            "关键亮点：\n- 仓库创建于 12 月 19 日 13:24 UTC，不到一天拿到 10,101 星（莉莉复查时 10,567 星），成为当日 GitHub 新仓库第一。\n- 直接动因是 Anthropic 此前宣布自下一个 Opus 起禁止公开用户做 LLM 预训练研究、同时对自家内部研究模型不设上限（昨日简报已收录本体）。\n- 作者理由：「公开的构建者不该把代码、研究、基准和文字，捐给一个限制公众做 AI 研发、却给自己的内部模型开绿灯的实验室。」已有镜像项目专门屏蔽 Anthropic 来源网络。",
+            "为什么值得看：这是本轮 Anthropic 限制政策第一波可量化的社区反制，开源许可证正被用作对 AI 实验室的制裁工具。"
+          ],
+          "sources": [
+            "豆包",
+            "莉莉"
+          ],
+          "unverified": false,
+          "url": "https://github.com/the-shop/mitnc",
+          "time": "2026-12-21"
+        },
+        {
+          "id": 3,
+          "title": "Anthropic 限制预训练研究遭业界反弹，英伟达官方 X 称「困惑」、马斯克附议",
+          "summary": "摘要：英伟达官方 X 账号「NVIDIA AI」发文称「试图限制研究让我们感到困惑」，并配 CEO 黄仁勋此前受访视频，强调若技术全闭源将使研究和创新困难、开源是参与 AI 革命的必要条件。马斯克在该帖下留言「说得有道理」表示赞同。此前 A",
+          "paragraphs": [
+            "摘要：英伟达官方 X 账号「NVIDIA AI」发文称「试图限制研究让我们感到困惑」，并配 CEO 黄仁勋此前受访视频，强调若技术全闭源将使研究和创新困难、开源是参与 AI 革命的必要条件。马斯克在该帖下留言「说得有道理」表示赞同。此前 Anthropic 宣布从下一代 Opus 起禁止用户利用模型开展 LLM 预训练研究，已引发杨立昆、Hugging Face CEO 德朗格、马斯克、Epic Games CEO 斯威尼等反对。",
+            "关键亮点：\n- 黄仁勋视频为今年 3 月 Lex Fridman 访谈切片，主张一流模型专有化与技术广泛普及并行。\n- 反对阵营横跨竞争者、开源阵营与游戏引擎负责人，是近年来针对单一模型厂商政策少见的集体公开表态。\n- 本条为后续进展，只记录新增反弹动态，不重复原政策。",
+            "为什么值得看：头部芯片厂商公开站队开源，使「前沿模型是否应为 AI 研究自我设限」的路线之争进一步公开化。"
+          ],
+          "sources": [
+            "WorkBuddy"
+          ],
+          "unverified": false,
+          "url": "https://news.qq.com/rain/a/20261220A0F0WR00",
+          "time": "2026-12-21"
+        },
+        {
+          "id": 4,
+          "title": "英伟达加码出口合规：要求算力租赁商穿透审查下游间接客户",
+          "summary": "摘要：据 CNBC 获得的合规文件，英伟达正将出口管制合规责任进一步下推到专供 AI 算力的云服务商：不仅审查直接签约客户，还须穿透审查经这些客户间接获得算力的下游公司、应要求提供审计记录，知悉或怀疑违规的运营商还须直接向英伟达报告。消息叠",
+          "paragraphs": [
+            "摘要：据 CNBC 获得的合规文件，英伟达正将出口管制合规责任进一步下推到专供 AI 算力的云服务商：不仅审查直接签约客户，还须穿透审查经这些客户间接获得算力的下游公司、应要求提供审计记录，知悉或怀疑违规的运营商还须直接向英伟达报告。消息叠加黄仁勋复职信披露，当日暗盘美股 AI 硬件股集体走低，英伟达跌近 1%。",
+            "关键亮点：\n- 新增审查程序可能延迟部分英伟达芯片出货，影响范围从大规模算力采购直至小型 GPU 集群交易。\n- 文件系美国 11 月 19 日实施新一轮出口管制措施后发给 AI 云服务提供商，合规与审计记录负担随之增加。\n- 英伟达发言人 John Rizzo 表示董事会尊重国会问询、愿继续与政策制定者沟通。",
+            "为什么值得看：出口管制从「卖芯片」向「用算力」环节延伸，可能成为影响全球 AI 算力交付节奏的新变量。"
+          ],
+          "sources": [
+            "WorkBuddy"
+          ],
+          "unverified": false,
+          "url": "https://finance.sina.com.cn/jjxw/2026-12-20/doc-inkeuwim8065426.shtml",
+          "time": "2026-12-21"
+        },
+        {
+          "id": 5,
+          "title": "微软 CEO Nadella：AI 正把网络攻防天平压向攻击方，实验室应优先做防御",
+          "summary": "摘要：Satya Nadella 公开警告 AI 正把网络安全的力量对比危险地推向攻击者一侧：模型到处发现漏洞，攻击者破坏系统的速度快于防御者修补的速度，过去需要国家级资源才能发动的攻击，现在一条发给 AI agent 的消息就够。",
+          "paragraphs": [
+            "摘要：Satya Nadella 公开警告 AI 正把网络安全的力量对比危险地推向攻击者一侧：模型到处发现漏洞，攻击者破坏系统的速度快于防御者修补的速度，过去需要国家级资源才能发动的攻击，现在一条发给 AI agent 的消息就够。",
+            "关键亮点：\n- 他称之为「网络空间的新物理学」，并借用 Jamie Dimon 的说法——向 AI 实验室购买网络防御，「像是从纵火犯手里买灭火器」。\n- 诉求三条：实验室把更多精力放在防御而非找漏洞、安全团队应获得新模型的早期访问权、各国政府对攻击者加重执法。\n- 企业侧建议：用多模型组合的防御（成本只体现为算力）、更彻底的系统隔离、用 AI 更快打补丁。",
+            "为什么值得看：微软掌门人对「AI 安全外部性」最直白的一次定性，可能影响下一轮企业 AI 安全预算的分配逻辑。"
+          ],
+          "sources": [
+            "豆包",
+            "莉莉"
+          ],
+          "unverified": false,
+          "url": "https://the-decoder.com/microsoft-ceo-satya-nadella-warns-ai-favors-cyberattackers-and-urges-labs-to-prioritize-defense/",
+          "time": "2026-12-21"
+        },
+        {
+          "id": 6,
+          "title": "斯坦福研究：1,538 份现行服务条款正在阻断独立 AI 测试",
+          "summary": "摘要：斯坦福研究者分析了 30,003 份现行的服务条款与许可协议（含历史版本共 229,368 份），覆盖 AI 与软件公司、其他科技公司及非科技行业供应商，发现其中 1,538 份现行文本含有会加大独立质量与安全测试难度、或限制结果发表",
+          "paragraphs": [
+            "摘要：斯坦福研究者分析了 30,003 份现行的服务条款与许可协议（含历史版本共 229,368 份），覆盖 AI 与软件公司、其他科技公司及非科技行业供应商，发现其中 1,538 份现行文本含有会加大独立质量与安全测试难度、或限制结果发表的条款。",
+            "关键亮点：\n- 研究指出真正的障碍不是「进不去闭源系统」，而是即便按预期使用产品，条款本身也不允许你独立评估它。\n- 样本横跨多行业，说明这是平台合同的普遍现象而非 AI 独有。\n- 与本周线索呼应：Anthropic 用使用政策限制预训练研究、科技公司用 ToS 限制测试、社区用许可证反制——三层文本规则正在同时收紧。",
+            "为什么值得看：它把「AI 可评估性」问题从技术黑箱转移到了合同法层面，为监管者提供了可引用的量化基线。"
+          ],
+          "sources": [
+            "豆包"
+          ],
+          "unverified": false,
+          "url": "https://the-decoder.com/tech-companies-are-using-terms-of-service-to-block-independent-ai-tests/",
+          "time": "2026-12-21"
+        },
+        {
+          "id": 7,
+          "title": "Anthropic 内部研究：简单 AI agent 在找「逻辑 bug」上打败专业分析工具",
+          "summary": "摘要：Anthropic 安全研究团队发现，结构简单的 AI agent 在定位软件逻辑 bug 上明显优于复杂的自动化分析工具。团队用这套朴素方法在 macOS、Linux、Rust 编译器以及芯片开源安全组件 Caliptra 中找出了",
+          "paragraphs": [
+            "摘要：Anthropic 安全研究团队发现，结构简单的 AI agent 在定位软件逻辑 bug 上明显优于复杂的自动化分析工具。团队用这套朴素方法在 macOS、Linux、Rust 编译器以及芯片开源安全组件 Caliptra 中找出了若干此前未知的 bug（其中并非全部属于安全漏洞）。",
+            "关键亮点：\n- sanitizer、fuzzer、静态分析器针对的是内存错误；逻辑 bug 依赖每个程序独有的、通常没写下来的不变量，很少导致崩溃，历史上只能靠人工逐行审查。\n- 该方法的优势在于让 agent 自己推断不变量、再构造触发路径，而不是依赖预置规则。\n- 与同一周「多 agent 未必更强」结论并列，构成对「堆叠复杂工具链」路线的双重质疑。",
+            "为什么值得看：逻辑 bug 一直是自动化测试的盲区，如果简单 agent 能在操作系统与编译器级别稳定产出新发现，代码审计的经济学将被重写。"
+          ],
+          "sources": [
+            "豆包"
+          ],
+          "unverified": false,
+          "url": "https://the-decoder.com/even-simple-ai-agents-outperform-complex-analysis-tools-at-detecting-software-logic-bugs/",
+          "time": "2026-12-21"
+        },
+        {
+          "id": 8,
+          "title": "AI 数据服务商 Mercor 证实遭遇网络攻击，Anthropic 已暂停合作",
+          "summary": "摘要：据路透社披露，估值百亿美元级别的 AI 训练数据标注初创公司 Mercor 正式确认近期遭遇网络攻击；此前 Anthropic 已暂停与该公司的相关合作项目，其他部分客户项目也受到波及，具体数据泄露范围仍在评估中。",
+          "paragraphs": [
+            "摘要：据路透社披露，估值百亿美元级别的 AI 训练数据标注初创公司 Mercor 正式确认近期遭遇网络攻击；此前 Anthropic 已暂停与该公司的相关合作项目，其他部分客户项目也受到波及，具体数据泄露范围仍在评估中。",
+            "关键亮点：\n- 事件发生在美国两党众议员质询数据公司对华供数之后，头部标注供应链再曝安全失守。\n- 泄露范围未公布，客户项目受影响程度仍在全面评估。",
+            "为什么值得看：AI 上游数据供应链的安全治理正成为前沿实验室合作审查的硬门槛。"
+          ],
+          "sources": [
+            "Gemini"
+          ],
+          "unverified": false,
+          "url": "https://aiedgeinsights.com/ai-news-today-december-20-2026-top-5-updates/",
+          "time": "2026-12-21"
+        },
+        {
+          "id": 9,
+          "title": "Nvidia 联手以色列 Sheba Medical Center 成立医疗 AI 实验室",
+          "summary": "摘要：12 月 20 日《以色列时报》报道，Nvidia 已与以色列顶级医疗机构 Sheba Medical Center 达成合作，共同在斯德罗特（Sderot）建立全新医疗健康 AI 实验室，聚焦临床场景 AI 诊断、医疗大模型应用与本",
+          "paragraphs": [
+            "摘要：12 月 20 日《以色列时报》报道，Nvidia 已与以色列顶级医疗机构 Sheba Medical Center 达成合作，共同在斯德罗特（Sderot）建立全新医疗健康 AI 实验室，聚焦临床场景 AI 诊断、医疗大模型应用与本地医疗创新生态培育。",
+            "关键亮点：\n- 算力巨头通过与顶级临床医院共建联合实验室切入医疗 AI 垂类场景。\n- 实验室落户斯德罗特，兼顾本地医疗创新生态。",
+            "为什么值得看：反映出算力厂商正加速在全球范围内以临床合作锁定医疗 AI 的数据与场景入口。"
+          ],
+          "sources": [
+            "Gemini"
+          ],
+          "unverified": false,
+          "url": "https://www.timesofisrael.com/liveblog_entry/nvidia-teams-up-with-sheba-medical-center-to-build-health-ai-lab-in-sderot/",
+          "time": "2026-12-21"
+        },
+        {
+          "id": 10,
+          "title": "贷款方据报拒绝为 OpenAI 提供五年期贷款，只给三年并要求租约到期前还清",
+          "summary": "摘要：据 Financial Times 引述知情人士，正在谈判中的贷款方要求把还款期从惯例的五年缩短到三年，并要求 OpenAI 在租约到期时全额偿清债务，理由是市场对其信用状况的疑虑上升。",
+          "paragraphs": [
+            "摘要：据 Financial Times 引述知情人士，正在谈判中的贷款方要求把还款期从惯例的五年缩短到三年，并要求 OpenAI 在租约到期时全额偿清债务，理由是市场对其信用状况的疑虑上升。",
+            "关键亮点：\n- OpenAI 没有主要评级机构的信用评级，无法发行公司债，只能依赖更贵的贷款。\n- The Information 数据：OpenAI 预计 2026 年烧掉 450 亿美元、2027 年再烧 400 亿美元；Broadcom 正承担其定制芯片 Jalapeño 数十亿美元融资的大部分。\n- 一位投资人向 FT 表态：「要么收入增长快得多，要么卖算力。二者必居其一，现状无法持续。」OpenAI 近期已接触银行寻求更大授信额度，为 IPO 做准备，据报道目标为 2027 年春季上市。",
+            "为什么值得看：如果条款收紧属实，AI 基建的债务结构正在从「长期低息」转向「短周期、抵押化」，直接改变整个算力扩张的融资成本。传闻标注：未证实，来源 2 家（Financial Times、The Information），均为引述匿名信源的财经媒体，OpenAI 未公开回应，可信度中高。"
+          ],
+          "sources": [
+            "豆包"
+          ],
+          "unverified": true,
+          "url": "https://the-decoder.com/nervous-lenders-are-reportedly-closing-the-door-on-five-year-loans-for-openai/",
+          "time": "2026-12-21"
+        }
+      ]
+    },
+    {
+      "name": "3D·游戏",
+      "items": [
+        {
+          "id": 11,
+          "title": "mote：用 WebGPU 直接从密度场生成整颗星球的高斯泼溅引擎，无需训练",
+          "summary": "摘要：开源项目 mote 是一个 WebGPU 引擎，把「整个世界」直接画成高斯泼溅——不是先采集再训练，而是由定义世界的密度场在显卡上按需生成每一个 splat，从轨道高度一直到一颗石子。",
+          "paragraphs": [
+            "摘要：开源项目 mote 是一个 WebGPU 引擎，把「整个世界」直接画成高斯泼溅——不是先采集再训练，而是由定义世界的密度场在显卡上按需生成每一个 splat，从轨道高度一直到一颗石子。",
+            "关键亮点：\n- 纯 TypeScript 加手写 WGSL，无引擎框架、无三角形；项目自述「没有任何东西需要采集」。\n- 尺度：地球大小（周长 6,371 公里）分 29 级细节，从 6 万公里外一直到 1.4 毫米的砂砾；每个 16×16×16 单元格的「砖块」由父级场叠加新细节生成，splat 的位置、朝向、颜色与粗糙度在砖块生成时一次算定。\n- 限制明确：需要桌面版 Chrome 或 Edge 157 以上与符合要求的 GPU，Firefox、Safari 与手机暂不支持；仓库 12 月 19 日创建，莉莉复查时 254 星。",
+            "为什么值得看：它把「程序化生成的几何」与「泼溅渲染」合并，给开放世界与地形管线提供了一种不依赖采集数据、也不吃三角形预算的新基底。"
+          ],
+          "sources": [
+            "豆包",
+            "莉莉"
+          ],
+          "unverified": false,
+          "url": "https://github.com/3merillon/mote",
+          "time": "2026-12-21"
+        },
+        {
+          "id": 12,
+          "title": "ThreadFit：C++ + WebAssembly 的实时布料模拟，支持自由裁布与多层服装",
+          "summary": "摘要：ThreadFit 是一个实时布料模拟项目，用 C++ 编译到 WebAssembly 在浏览器内运行，提供自由裁布、多层服装叠加、风场与惯性等交互，仓库以 MIT 许可开源并附 179 MB 的完整学习包。",
+          "paragraphs": [
+            "摘要：ThreadFit 是一个实时布料模拟项目，用 C++ 编译到 WebAssembly 在浏览器内运行，提供自由裁布、多层服装叠加、风场与惯性等交互，仓库以 MIT 许可开源并附 179 MB 的完整学习包。",
+            "关键亮点：\n- 两个在线场景：裁布页可手动斜切布面、观察网格分离与布片下落；着装页提供穿红外套与长裙的体模，演示跑步、急停与转身时的布料形变。\n- README 直接面向 AI coding agent：给出一段可直接粘给 Codex 的接入指令，要求其读 AGENTS.md、跑通示例、接入自有模型与动作、检查穿模并实测每帧耗时。\n- 提供中文、英文、日文三版文档与服装接入示例。",
+            "为什么值得看：布料一直是角色管线的性能瓶颈，一个能在浏览器里跑、且由 agent 按文档自助接入的实现，意味着中小团队可以用极低成本验证服装动态。"
+          ],
+          "sources": [
+            "豆包"
+          ],
+          "unverified": false,
+          "url": "https://github.com/ycwdjb599-hub/ThreadFit",
+          "time": "2026-12-21"
+        },
+        {
+          "id": 13,
+          "title": "Rust 编写的开源 rust-blender-mcp 走红，21 个强类型工具高速驱动 Blender",
+          "summary": "摘要：开源社区近期热捧由 Rust 语言开发的 Model Context Protocol（MCP）服务器 rust-blender-mcp，GitHub 星标已突破 1,624，专为 AI 客户端更低延迟地操控 Blender 设计；e",
+          "paragraphs": [
+            "摘要：开源社区近期热捧由 Rust 语言开发的 Model Context Protocol（MCP）服务器 rust-blender-mcp，GitHub 星标已突破 1,624，专为 AI 客户端更低延迟地操控 Blender 设计；explainx.ai 于 12 月 20 日对该性能声明进行了核查分析。",
+            "关键亮点：\n- 内置 21 个强类型（typed）工具，项目宣称相比传统 Python 实现工具调用速度提升 20–30 倍。\n- 随着 MCP 成为 AI 操控 DCC 软件的事实标准，用 Rust 重写高频桥接层正成为提升 Agent 实时建模流畅度的新方向。",
+            "为什么值得看：Blender 的 agent 桥接层正在从「能连通」进入「拼延迟与类型安全」的阶段，直接影响自动建模闭环的可用性。"
+          ],
+          "sources": [
+            "Gemini"
+          ],
+          "unverified": false,
+          "url": "https://explainx.ai/blog/rust-blender-mcp-github-trending-20x-30x-faster-tool-calls-claimed-vs-verified-december-2026",
+          "time": "2026-12-21"
+        },
+        {
+          "id": 14,
+          "title": "Scenario Labs 开源「3D OS」：184 个 Agent Skills 覆盖 Blender、Unreal、Unity、Godot",
+          "summary": "摘要：Scenario Labs 的 Hervé Nivon 以 MIT 许可开源 scenario-labs/skills，给 Claude Code、Codex、Cursor 等编码 agent 提供横跨六个 3D 工作室部门的 184",
+          "paragraphs": [
+            "摘要：Scenario Labs 的 Hervé Nivon 以 MIT 许可开源 scenario-labs/skills，给 Claude Code、Codex、Cursor 等编码 agent 提供横跨六个 3D 工作室部门的 184 个技能，其中本地 Expert Tools 可直接驱动 Blender、Maya、ZBrush、Unreal Engine、Unity、Godot 与 Roblox Studio。",
+            "关键亮点：\n- 六部门镜像完整 3D 生产管线：Animation（绑定与视频转动捕）、Art、Modeling（图生 3D 与硬表面）、Look Dev and Lighting、Worlds、Pipeline（重拓扑、UV 烘焙、游戏就绪导出）。\n- 双轨结构：默认 Scenario 包经 Scenario MCP 生成图像、视频、3D 资产；Expert Tools 独立于 MCP、驱动本地已装软件，源自官方文档与专家教程并附验证说明。\n- 基于 Agent Skills 格式，可用 npx skills add scenario-labs/skills 整包安装，也可按角色或单个技能安装，支持锁定提交版本。",
+            "为什么值得看：这是迄今把「agent 驱动整条 3D 管线」打包成可直接安装技能集最完整的一次开源，技术美术与独立开发者可直接拿来组队。"
+          ],
+          "sources": [
+            "莉莉"
+          ],
+          "unverified": false,
+          "url": "https://karasukami.com/en/news/scenario-labs-3d-os-open-source-184-agent-skills/",
+          "time": "2026-12-21"
+        },
+        {
+          "id": 15,
+          "title": "社区教程：用 Unreal MCP 让 Claude Code 在 UE 5.8 里几乎全自动搭出欧洲山毛榉林空地",
+          "summary": "摘要：Epic 开发者社区发布教程「Unreal MCP + PCG in Unreal 5.8」，实验目标是让 AI agent（Claude Code）几乎完整地搭建一块带废墟的欧洲山毛榉林空地，把人工干预压到最低；教程同时讲清 MCP",
+          "paragraphs": [
+            "摘要：Epic 开发者社区发布教程「Unreal MCP + PCG in Unreal 5.8」，实验目标是让 AI agent（Claude Code）几乎完整地搭建一块带废墟的欧洲山毛榉林空地，把人工干预压到最低；教程同时讲清 MCP 的工具调用原理，以及一个基础 PCG 图如何生成林地与废墟。",
+            "关键亮点：\n- 同一个实验以 13 种语言版本在 Epic 论坛同步发布，覆盖中、日、韩、德、法、西、意、波、俄、葡、土等，属于少见的多语同步社区教学。\n- Epic 官方教程页与论坛讨论帖均可直接访问。",
+            "为什么值得看：这不再是「AI 生成一张图」，而是 agent 通过标准协议操作引擎的场景搭建流程——是 UE 工作流向 agent 化迁移的可复现样例。"
+          ],
+          "sources": [
+            "豆包",
+            "莉莉"
+          ],
+          "unverified": false,
+          "url": "https://forums.unrealengine.com/t/community-tutorial-unreal-mcp-pcg-in-unreal-5-8/2885347",
+          "time": "2026-12-21"
+        },
+        {
+          "id": 16,
+          "title": "开源工具 fab-asset-prep：上传 Fab 前用 Blender 后台脚本质检打包 AI 生成模型",
+          "summary": "摘要：一位在 Fab 销售 AI 辅助资产包的作者把上传前检查清单做成 Blender 后台模式脚本并以 MIT 免费开源：检查三角面、顶点、UV、松散件与开放边并渲染各角度；按真实尺度（门约 2 米）、正面朝 −Y、枢轴在底部整理命名，导",
+          "paragraphs": [
+            "摘要：一位在 Fab 销售 AI 辅助资产包的作者把上传前检查清单做成 Blender 后台模式脚本并以 MIT 免费开源：检查三角面、顶点、UV、松散件与开放边并渲染各角度；按真实尺度（门约 2 米）、正面朝 −Y、枢轴在底部整理命名，导出 FBX + GLB + .blend 并分别打包；再像买家一样解压重导入验证尺寸、UV 与贴图链接，扫描残留的工具名与本机路径。",
+            "关键亮点：\n- 针对 Tripo/Meshy 类静态单贴图网格，不做绑定、LOD 生成或 PBR 烘焙；在 Blender 5.2 Windows 上测试，Win/macOS/Linux 有自动化测试。\n- 保留 AI-generated 披露，只清除文件里的工具名；不许在不属实时宣称「Game Ready / PBR / Clean Topology / LODs」。\n- 同时打包为 Claude skill，但不依赖 Claude 即可命令行运行。",
+            "为什么值得看：AI 生成模型上架前最常见的翻车点（尺度、朝向、贴图丢失、FBX 泄漏本机路径）被做成一条可自动化的质检流水线。"
+          ],
+          "sources": [
+            "莉莉"
+          ],
+          "unverified": false,
+          "url": "https://forums.unrealengine.com/t/free-open-source-tool-to-qc-and-package-ai-generated-models-before-uploading-to-fab/2885256",
+          "time": "2026-12-21"
+        },
+        {
+          "id": 17,
+          "title": "腾讯投资《黄天逆途》研发商成都望虚社、持股 8%，团队取消众筹扩充开发",
+          "summary": "摘要：国产修仙单机《黄天逆途》开发商成都望虚社交互科技发布公告，宣布此前筹备的众筹正式取消、团队敲定与腾讯合作并已获腾讯投资；最新工商信息显示腾讯持股 8%，具体金额未披露。团队称正着手扩充开发团队但不会盲目扩大规模，发售时间建议玩家以「两",
+          "paragraphs": [
+            "摘要：国产修仙单机《黄天逆途》开发商成都望虚社交互科技发布公告，宣布此前筹备的众筹正式取消、团队敲定与腾讯合作并已获腾讯投资；最新工商信息显示腾讯持股 8%，具体金额未披露。团队称正着手扩充开发团队但不会盲目扩大规模，发售时间建议玩家以「两年」为预期。",
+            "关键亮点：\n- 此前团队仅 11 人、未拿过外部投资，靠接外包维持生计。\n- 游戏为买断制俯视角 ARPG（含肉鸽元素），使用虚幻 5（Unreal Engine 5）引擎开发，以黄河为原型、讲「天魔」陆沉横跨四万年的故事。\n- 今年 7 月 25 日发布的 4 分钟实机演示在 B 站播放超 270 万次、曾登上全站排行榜第 41 名；8 月上线 Steam 商店页。",
+            "为什么值得看：在资本对纯新项目趋于谨慎的背景下，老牌大厂以小额参股绑定有社区热度的国产单机团队，是买断制单机赛道回暖的一个具体信号。"
+          ],
+          "sources": [
+            "WorkBuddy",
+            "莉莉"
+          ],
+          "unverified": false,
+          "url": "https://www.ithome.com/1/044/708.htm",
+          "time": "2026-12-21"
+        },
+        {
+          "id": 18,
+          "title": "《如龙》系列负责人横山昌义道歉，但坚持「继续为成年男人做游戏」",
+          "summary": "摘要：RGG Studio 负责人横山昌义就此前关于女性玩家的言论向不满的粉丝道歉，同时重申系列会继续以「成年男人」为目标受众。他在 11 月接受 ABEMA Prime 采访时称女性玩家已约占系列玩家的 40%，并说「只要男人能顶上，她们",
+          "paragraphs": [
+            "摘要：RGG Studio 负责人横山昌义就此前关于女性玩家的言论向不满的粉丝道歉，同时重申系列会继续以「成年男人」为目标受众。他在 11 月接受 ABEMA Prime 采访时称女性玩家已约占系列玩家的 40%，并说「只要男人能顶上，她们全走也没关系」。",
+            "关键亮点：\n- 这次表态与同门另一句「女性粉丝群体消失也没问题」的说法叠加，构成本周日本游戏业最集中的一次受众争议。\n- 道歉措辞为「真的非常抱歉」，但产品定位没有任何调整，系列方向不变。\n- 女性玩家占比接近四成的现实与「目标受众」表述之间的落差，是争议核心。",
+            "为什么值得看：它揭示了日本大厂在用户结构已经改变之后，如何处理「品牌人设」与「商业现实」之间的公开冲突。"
+          ],
+          "sources": [
+            "豆包"
+          ],
+          "unverified": false,
+          "url": "https://www.eurogamer.net/like-a-dragon-yokoyama-apology-female-fans",
+          "time": "2026-12-21"
+        },
+        {
+          "id": 19,
+          "title": "Riot Games 起诉《无尽对决》开发商 Moonton 侵犯《英雄联盟》著作权，双方公开交锋",
+          "summary": "摘要：围绕 Riot Games 在加州中区联邦法院起诉 Moonton 涉嫌抄袭《League of Legends》（涉及可玩角色、世界观美术、UI 与游戏 Logo，每项侵权索赔最高 15 万美元）一案，被诉方公开斥责相关报道为「假新",
+          "paragraphs": [
+            "摘要：围绕 Riot Games 在加州中区联邦法院起诉 Moonton 涉嫌抄袭《League of Legends》（涉及可玩角色、世界观美术、UI 与游戏 Logo，每项侵权索赔最高 15 万美元）一案，被诉方公开斥责相关报道为「假新闻」并威胁起诉媒体。",
+            "关键亮点：\n- 案件聚焦 MOBA 品类头部厂商之间围绕角色设计与视觉标识的知识产权边界裁决。",
+            "为什么值得看：作为全球移动端与 PC 端 MOBA 版权标志性诉讼，其走向将持续影响出海游戏美术合规与竞品借鉴尺度。"
+          ],
+          "sources": [
+            "Gemini"
+          ],
+          "unverified": false,
+          "url": "https://mashable.com/article/riot-league-legends-lawsuit",
+          "time": "2026-12-21"
+        }
+      ]
+    },
+    {
+      "name": "名人动态",
+      "items": [
+        {
+          "id": 20,
+          "title": "特朗普：若把黄仁勋逼太紧恐其投奔中国，以钱学森为前车之鉴",
+          "summary": "摘要：据彭博报道，美国总统特朗普在一场记者会上表示，若把英伟达 CEO 黄仁勋逼得太紧，恐使其转向为中国效力——「他们说黄仁勋永远不会为中国工作，但若你对待他够差劲，我想他有权这么做」，并称北京可能筹资数十亿美元成立公司由黄仁勋打造新一代 ",
+          "paragraphs": [
+            "摘要：据彭博报道，美国总统特朗普在一场记者会上表示，若把英伟达 CEO 黄仁勋逼得太紧，恐使其转向为中国效力——「他们说黄仁勋永远不会为中国工作，但若你对待他够差劲，我想他有权这么做」，并称北京可能筹资数十亿美元成立公司由黄仁勋打造新一代 AI 芯片。彭博资深编辑以 1950 年代美国逼走航天工程师钱学森为鉴，警告反华举措可能适得其反。",
+            "关键亮点：\n- 黄仁勋本月递交国会的声明称「我热爱美国、成为美国人使我自豪」，强调美国须赢得 AI 竞赛；英伟达与白宫均未就钱学森类比置评。\n- 此番表态出现在国会持续施压英伟达出口管制合规、黄仁勋复职争议未平的背景下。",
+            "为什么值得看：现任总统公开为一位华人 CEO 的「去向」背书并援引历史案例，折射出美国 AI 人才政策与对华科技管制之间的深层张力。"
+          ],
+          "sources": [
+            "WorkBuddy"
+          ],
+          "unverified": false,
+          "url": "https://www.cna.com.tw/news/aopl/202612203001.aspx",
+          "time": "2026-12-21"
+        },
+        {
+          "id": 21,
+          "title": "英伟达董事会致信国会：复职黄仁勋属「别无选择」，首次证实接触财长贝森特",
+          "summary": "摘要：据《纽约时报》获得的信件，英伟达致信新泽西州民主党参议员布克，首次系统说明恢复黄仁勋 CEO 职务是因当时没有明确接替人选、董事会担忧没有他公司的未来，属「别无选择」且符合公司与股东最大利益。信中首次证实董事会于 11 月 12 日至",
+          "paragraphs": [
+            "摘要：据《纽约时报》获得的信件，英伟达致信新泽西州民主党参议员布克，首次系统说明恢复黄仁勋 CEO 职务是因当时没有明确接替人选、董事会担忧没有他公司的未来，属「别无选择」且符合公司与股东最大利益。信中首次证实董事会于 11 月 12 日至 16 日与国家情报总监克莱顿、财长贝森特会谈，但只字未提特朗普。布克质疑其刻意回避总统角色，并再寄一份 7 页后续信函追问。",
+            "关键亮点：\n- 董事会称黄仁勋 11 月 11 日辞职次日即启动与政府对话，早于此前认知；两名官员系主动联系董事会。\n- 董事会代表曾与副总统万斯的国安顾问交谈，获保证复职不构成国安风险；独立调查仍将继续。\n- 布克指出信中未说明特朗普向董事会作出哪些保证（是否含免于刑事调查），与特朗普公开表述相矛盾。",
+            "为什么值得看：这是迄今对「黄仁勋复职决策」最清晰的一手还原，信函回避特朗普的细节可能使英伟达面临新的国会追问压力。"
+          ],
+          "sources": [
+            "WorkBuddy"
+          ],
+          "unverified": false,
+          "url": "https://www.thepaper.cn/newsDetail_forward_34747939",
+          "time": "2026-12-21"
+        },
+        {
+          "id": 22,
+          "title": "以色列：内塔尼亚胡支持者发起 Eisenkot 上任以来最大示威，60 余名警民受伤",
+          "summary": "摘要：周六夜间，数千名反政府抗议者在特拉维夫封堵主干道、点燃篝火并与警方冲突，成为总理 Gadi Eisenkot 本月初上任以来规模最大的一场示威。Eisenkot 周日主持内阁会议并谴责了暴力，冲突造成 60 余名警察与抗议者受伤。",
+          "paragraphs": [
+            "摘要：周六夜间，数千名反政府抗议者在特拉维夫封堵主干道、点燃篝火并与警方冲突，成为总理 Gadi Eisenkot 本月初上任以来规模最大的一场示威。Eisenkot 周日主持内阁会议并谴责了暴力，冲突造成 60 余名警察与抗议者受伤。",
+            "关键亮点：\n- 示威主体是前任总理内塔尼亚胡的支持者；内塔尼亚胡持续称新政府「不合法」，并鼓动宗教与民族主义基本盘上街。\n- 当局同步加强对针对阿拉伯公民的暴力警告——阿拉伯裔约占以色列人口 20%，本次大选中投票率创高，使阿拉伯政党成为新政府的关键间接支撑。",
+            "为什么值得看：新政府上台不足一月即面对前总理动员的最大规模街头对抗，以色列内部合法性之争已从议会延伸到公路与篝火。"
+          ],
+          "sources": [
+            "豆包",
+            "Gemini"
+          ],
+          "unverified": false,
+          "url": "https://www.npr.org/2026/12/20/nx-s1-6086718/israels-biggest-protest-eisenkot",
+          "time": "2026-12-21"
+        },
+        {
+          "id": 23,
+          "title": "美国参院连夜收尾第 119 届国会：通过大学体育改革法案、确认逾百名提名人，国防授权法案未过",
+          "summary": "摘要：参议院通宵工作至周日凌晨，为第 119 届国会收尾：以 71-27 通过《Protect College Sports Act》，确认超过 100 名行政分支提名人，使特朗普任内获确认的提名人累计超过 700 名；但年度国防授权法案未",
+          "paragraphs": [
+            "摘要：参议院通宵工作至周日凌晨，为第 119 届国会收尾：以 71-27 通过《Protect College Sports Act》，确认超过 100 名行政分支提名人，使特朗普任内获确认的提名人累计超过 700 名；但年度国防授权法案未能通过。",
+            "关键亮点：\n- 大学体育法案为运动员补偿与转学建立全国统一规则，由 Ted Cruz 与 Maria Cantwell 共同推动，现将送交总统签署。\n- 提名加速得益于参院去年修改的规则：非司法提名可成组以简单多数推进；参院同时通过了对《外国情报监视法》（FISA）的短期续期授权。\n- 新一届国会 1 月 3 日开幕后控制权将移交民主党，这轮确认为共和党抢在交权前的集中动作。",
+            "为什么值得看：一场罕见的跨午夜会期把「人事留任」与「大学体育商业化」同时落地，而国防授权法案的缺席意味着下一届国会开局就要补课。"
+          ],
+          "sources": [
+            "豆包"
+          ],
+          "unverified": false,
+          "url": "https://www.npr.org/2026/12/20/nx-s1-6086783/senate-burns-the-midnight-oil-in-last-gasp-of-119th-congress",
+          "time": "2026-12-21"
+        },
+        {
+          "id": 24,
+          "title": "Timothée Chalamet 在《SNL》闭幕呼吁设立 AI 安全护栏",
+          "summary": "摘要：演员 Timothée Chalamet 第四次主持《Saturday Night Live》，在闭幕致词中罕见跳出娱乐话题，公开呼吁社会重视并设立 AI 安全护栏：「我不是专家，也没有道德高地，但真正懂 AI 的专家们说我们需要护栏",
+          "paragraphs": [
+            "摘要：演员 Timothée Chalamet 第四次主持《Saturday Night Live》，在闭幕致词中罕见跳出娱乐话题，公开呼吁社会重视并设立 AI 安全护栏：「我不是专家，也没有道德高地，但真正懂 AI 的专家们说我们需要护栏……因为我们都不想他妈的去死。」",
+            "关键亮点：\n- 本季 SNL 已多次讽刺科技高管，包括 Jane Wickline 模仿 Anthropic CEO Dario Amodei 的 AI 末日预言；Chalamet 此番发言不在小品内、疑似即兴。\n- TechCrunch 称这一幕标志着「AI 安全焦虑」已彻底走出硅谷圈层进入美国大众文化核心；他当晚是为宣传《Dune Part 3》而来。",
+            "为什么值得看：一线流行偶像借国民级直播舞台发声，正加速推动普通公众对 AI 监管的政治施压。"
+          ],
+          "sources": [
+            "Gemini",
+            "莉莉"
+          ],
+          "unverified": false,
+          "url": "https://techcrunch.com/2026/12/20/timothee-chalamet-closes-snl-with-a-plea-for-ai-guardrails/",
+          "time": "2026-12-21"
+        }
+      ]
+    }
+  ]
+}
