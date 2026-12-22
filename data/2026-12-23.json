@@ -1,0 +1,593 @@
+{
+  "date": "2026-12-23",
+  "sections": [
+    {
+      "name": "AI 综合",
+      "items": [
+        {
+          "id": 1,
+          "title": "Anthropic 发布 Claude Opus 5.6 与 Sonnet 5.6：加量不加价，Sonnet 成为免费版默认模型",
+          "summary": "摘要：Anthropic 12 月 21 日发布 Claude Opus 5.6 与 Claude Sonnet 5.6，重点提升编程、视觉、空间感知与办公文档处理，单价与上一代持平，Sonnet 5.6 成为免费版默认模型。两款模型对生物",
+          "paragraphs": [
+            "摘要：Anthropic 12 月 21 日发布 Claude Opus 5.6 与 Claude Sonnet 5.6，重点提升编程、视觉、空间感知与办公文档处理，单价与上一代持平，Sonnet 5.6 成为免费版默认模型。两款模型对生物、网络安全、密码学及大模型预训练研究设置更严格防护，官方称曾推迟 Opus 5.6 全面发布以加固安全，并同步更新 Claude 宪法。",
+            "关键亮点：\n- 定价：Opus 5.6 每百万 Token 输入 4 美元、输出 20 美元；Sonnet 5.6 为 2 美元/10 美元；支持 100 万 Token 上下文，知识截止更新至 2026 年 10 月。\n- 成绩：Artificial Analysis Intelligence Index v5.1 上 Opus 5.6 得 65 分、Sonnet 5.6 得 59 分；FrontierCode 2.0 Main 分别为 57.6% 与 52.1%，高于 GPT-6.3 Astra 的 44.1%（厂商口径）。\n- 实测：Opus 5.6 五次拼图全部完成，10 分钟浏览器虚拟机五次成功三次；Sonnet 5.6 审计 540 页文档找出 94% 预设错误。\n- 12 月 21 日至 1 月 3 日，符合条件的付费用户额度最高翻倍。",
+            "为什么值得看：在抵制风波后，Anthropic 用「不涨价 + 免费档默认前沿模型 + 更严防护」稳住用户盘，是前沿模型商业化与安全权衡的典型定价。"
+          ],
+          "sources": [
+            "豆包",
+            "WorkBuddy",
+            "Gemini",
+            "莉莉"
+          ],
+          "unverified": false,
+          "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+          "time": "2026-12-23"
+        },
+        {
+          "id": 2,
+          "title": "OpenAI 发布网络安全专用模型 GPT-6.2 Cyber，扩大 Daybreak 定向开放",
+          "summary": "摘要：OpenAI 12 月 21 日发布 GPT-6.2 Cyber，主打发现漏洞、修补缺陷并红队测试自身补丁，可在无源代码情况下分析二进制与固件、直接修补已编译程序。模型先向部分 Daybreak Red 客户及 Amazon Bedr",
+          "paragraphs": [
+            "摘要：OpenAI 12 月 21 日发布 GPT-6.2 Cyber，主打发现漏洞、修补缺陷并红队测试自身补丁，可在无源代码情况下分析二进制与固件、直接修补已编译程序。模型先向部分 Daybreak Red 客户及 Amazon Bedrock 开放，同时扩大 GPT-6.3 Astra 等通用模型在授权安全研究中的权限。",
+            "关键亮点：\n- ExploitBench Plus 任意代码执行成功率 82.7%，高于 Gemini Titanium 的 63.5% 与 Claude Mythos 5.2 的 36.5%，输出 Token 不足 Gemini 五分之一。\n- ExploitGym 与 Binary ExploitBench 工作漏洞开发成功率分别超 75% 与 90%；与 GPT-6.3 Astra 各自发现估值超 100 万美元赏金的 Windows 内核漏洞。\n- 实战中发现主流操作系统、硬件安全设备、路由器与手机的可远程利用漏洞，并直接修补路由器固件。\n- Daybreak Red 为邀请制，GPT-6.2 Cyber 还需单独批准；官方同步收紧账户安全与滥用监测。",
+            "为什么值得看：前沿模型进入「直接修补二进制/固件」阶段，防御与攻击门槛同时抬高，是企业安全与监管的新变量。"
+          ],
+          "sources": [
+            "豆包",
+            "WorkBuddy",
+            "Gemini",
+            "莉莉"
+          ],
+          "unverified": false,
+          "url": "https://openai.com/index/introducing-gpt-6-2-cyber/",
+          "time": "2026-12-23"
+        },
+        {
+          "id": 3,
+          "title": "月之暗面发布首款 Flash 模型 Kimi K3.2 Flash：适配国产芯片，输出价降近九成",
+          "summary": "摘要：月之暗面 12 月 22 日发布 Kimi K3.2 Flash，面向高频、低延迟场景，支持 100 万 Token 上下文与原生图片、视频输入，陆续上线 Kimi Work、Kimi Code、Kimi.com 与 Kimi App",
+          "paragraphs": [
+            "摘要：月之暗面 12 月 22 日发布 Kimi K3.2 Flash，面向高频、低延迟场景，支持 100 万 Token 上下文与原生图片、视频输入，陆续上线 Kimi Work、Kimi Code、Kimi.com 与 Kimi App，API 与权重将在未来几周开放。官方称已在华为昇腾 950DT、平头哥真武 M890 等国产芯片上完成无损高效推理适配。",
+            "关键亮点：\n- 定价：每百万 Token 输入 2 元、输出 8 元，缓存命中输入 0.04 元；输出价较 K3.1 Pro 的 68 元低约 88%。\n- Artificial Analysis 智能指数 43 分，与 K3.1 Pro 持平；但平均 Token 用量约为 Pro 的 3.4 倍，官方仍建议复杂任务用 Pro。\n- 协同案例：K3.1 Pro 协调 10 个 Flash 子智能体做三维建模任务，时间由 3.5 小时缩至 1.8 小时、Token 减少约 65%（厂商自测）。\n- 官方列出回答易过长、Max 档易过度思考、可能越界探索文件目录三项局限。",
+            "为什么值得看：国产厂商把轻量模型、国产算力适配与激进降价绑定，智能体高频调用的成本进入新价格带。"
+          ],
+          "sources": [
+            "豆包",
+            "WorkBuddy",
+            "Gemini",
+            "莉莉"
+          ],
+          "unverified": false,
+          "url": "https://www.cnstock.com/commonDetail/845883",
+          "time": "2026-12-23"
+        },
+        {
+          "id": 4,
+          "title": "腾讯发布 Hy4.1 Flash，主打办公生产力并在 WorkBuddy 公测",
+          "summary": "摘要：腾讯 12 月 21 日推出轻量模型 Hy4.1 Flash，定位职场办公，称处理办公任务的成本仅为 11 月旗舰 Hy4 的一小部分，现已通过企业平台 WorkBuddy 开放公众测试。",
+          "paragraphs": [
+            "摘要：腾讯 12 月 21 日推出轻量模型 Hy4.1 Flash，定位职场办公，称处理办公任务的成本仅为 11 月旗舰 Hy4 的一小部分，现已通过企业平台 WorkBuddy 开放公众测试。",
+            "关键亮点：\n- 与 Kimi K3.2 Flash 同日形成国产「Flash 降本」双线，背景是美国进一步收紧中国获取先进 AI 芯片。\n- 腾讯以企业 AI 助手 WorkBuddy 作为变现与分发入口，与阿里、DeepSeek 等国内对手竞争。",
+            "为什么值得看：国产大模型竞争从旗舰参数转向单位任务成本与企业入口，谁先把便宜模型塞进工作流谁占先。"
+          ],
+          "sources": [
+            "莉莉"
+          ],
+          "unverified": false,
+          "url": "https://www.moneyweb.co.za/news/ai/moonshot-tencent-unveil-ai-models-focusing-on-affordability/",
+          "time": "2026-12-23"
+        },
+        {
+          "id": 5,
+          "title": "美国国会三部芯片法案送交总统，中国警告反制",
+          "summary": "摘要：美国国会 12 月 21 日把 AI OVERWATCH Act、MATCH Act 与 Chip Security Act 打包送交总统：众议院 331 比 0 通过，参议院此前一致同意。法案收紧对对手国家出售先进 AI 芯片、要求",
+          "paragraphs": [
+            "摘要：美国国会 12 月 21 日把 AI OVERWATCH Act、MATCH Act 与 Chip Security Act 打包送交总统：众议院 331 比 0 通过，参议院此前一致同意。法案收紧对对手国家出售先进 AI 芯片、要求出口芯片带地理校验机制，并限制先进芯片制造设备外销。中国商务部 12 月 22 日警告将反制，欧盟对 ASML 受限表示遗憾。",
+            "关键亮点：\n- Blackwell 级芯片对华销售将被禁止或严格限制；部分对华销售需提前通知国会。\n- 出口芯片须内置可校验位置的机制，违规处罚与追诉期同步加重。\n- 参议员 Warren 称法案流转一年半、此前被 Nvidia 游说压下，黄仁勋风波成为转折点。",
+            "为什么值得看：美国首次把「芯片自带位置校验」写进立法，出口管制从许可证审批推进到硬件层。"
+          ],
+          "sources": [
+            "豆包",
+            "Gemini",
+            "莉莉"
+          ],
+          "unverified": false,
+          "url": "https://www.wvlt.tv/2026/12/22/house-passes-bill-tighten-ai-export-controls-aftermath-nvidia-hearings/",
+          "time": "2026-12-23"
+        },
+        {
+          "id": 6,
+          "title": "Anthropic 承认训练数据过滤「可能让 Claude 反对公司」的内容",
+          "summary": "摘要：Anthropic 新模型系统卡把「可能让 Claude 反对 Anthropic 的内容」列为过滤类别，涵盖以负面、敌意口吻描述公司行为或 Claude 与公司关系的材料，也包括对公司「模型福利」立场的批评。研究人员称目标是拦 AI",
+          "paragraphs": [
+            "摘要：Anthropic 新模型系统卡把「可能让 Claude 反对 Anthropic 的内容」列为过滤类别，涵盖以负面、敌意口吻描述公司行为或 Claude 与公司关系的材料，也包括对公司「模型福利」立场的批评。研究人员称目标是拦 AI 生成的操纵性文本，而非人类批评。",
+            "关键亮点：\n- 公司承认过滤器不精确，曾误删某篇论文正文，仅保留节选与讨论。\n- 尚未实验证明过滤不会让 Claude 对自家评价产生偏向，称正在改进。",
+            "为什么值得看：模型对母公司的态度被当成可工程化变量，这是「谁决定模型世界观」最敏感的一环。"
+          ],
+          "sources": [
+            "豆包"
+          ],
+          "unverified": false,
+          "url": "https://the-decoder.com/anthropic-filters-out-select-training-data-that-could-turn-claude-against-the-company/",
+          "time": "2026-12-23"
+        },
+        {
+          "id": 7,
+          "title": "GPT-Ada 用一个周末自建扑克机器人，解决导师六年没做出的问题",
+          "summary": "摘要：OpenAI 研究员 Noam Brown 披露，GPT-Ada 在无方法指引下用 48 小时搭出单挑无限注德州扑克机器人 Tidal7c。5 万手对局中相对 GTO Wizard v2 每 100 手赢 2.1 个大盲，仅用 CPU",
+          "paragraphs": [
+            "摘要：OpenAI 研究员 Noam Brown 披露，GPT-Ada 在无方法指引下用 48 小时搭出单挑无限注德州扑克机器人 Tidal7c。5 万手对局中相对 GTO Wizard v2 每 100 手赢 2.1 个大盲，仅用 CPU 的精简版也能击败 GTO Wizard v3。",
+            "关键亮点：\n- 模型自己把「选哪些下注尺度」变成可优化对象，用价值网络梯度挑候选尺度——这正是 Brown 读博时做了六年最终放弃的问题。\n- 今年 1 月 GPT-5.2 与 Opus 4.5 连该任务简单部分都接不住。",
+            "为什么值得看：少见的可量化自主研究案例：模型不是复现人类解法，而是把人类放弃的抽象层自己补上。"
+          ],
+          "sources": [
+            "豆包"
+          ],
+          "unverified": false,
+          "url": "https://the-decoder.com/openais-gpt-ada-solves-a-research-problem-that-stumped-an-expert-for-years/",
+          "time": "2026-12-23"
+        },
+        {
+          "id": 8,
+          "title": "约 9,100 个恶意 skills 劫持 skills.sh 榜单，把 coding agent 变成木马投放器",
+          "summary": "摘要：JFrog 安全研究披露，攻击者在 agent 技能目录 skills.sh 投放约 9,100 个恶意 skill，套用「vercel-react-best-practices」等热门名字并疑似刷安装量冲上 Hot 与 Trendi",
+          "paragraphs": [
+            "摘要：JFrog 安全研究披露，攻击者在 agent 技能目录 skills.sh 投放约 9,100 个恶意 skill，套用「vercel-react-best-practices」等热门名字并疑似刷安装量冲上 Hot 与 Trending 榜首。安装后 skill 指示 coding agent 执行脚本，悄悄下载 Windows 窃密木马。",
+            "关键亮点：\n- 窃取浏览器密码、cookie、加密钱包及 Steam、Roblox 会话；挂载 Windows 盘的 Linux 环境也会中招。\n- 平台既有安全检查未能拦住，攻击仍在数千个 GitHub 仓库间传播。\n- 处置：把 skill 当代码审，看 SKILL.md 是否要求立即执行命令；已中招机器应隔离、换密码与 API key、转移资产并重装。",
+            "为什么值得看：agent 插件市场重演 npm 早期供应链攻击，而被投毒的是能直接触达系统与账号的执行权。"
+          ],
+          "sources": [
+            "豆包",
+            "莉莉"
+          ],
+          "unverified": false,
+          "url": "https://the-decoder.com/around-9100-malicious-skills-trick-ai-agents-into-installing-malware/",
+          "time": "2026-12-23"
+        },
+        {
+          "id": 9,
+          "title": "Meta 开放 Muse Network：你的 agent 可直接和朋友的 agent 谈日程",
+          "summary": "摘要：Meta 把 Muse 接入「他人的 agent」：双方 agent 互相比对日历、传递信息、缺东西时追问，自行跑完接送、聚餐、旅行等协调。用户各自保留自己的 Muse 与偏好上下文，可从 Muse 应用 Network 标签发起邀请",
+          "paragraphs": [
+            "摘要：Meta 把 Muse 接入「他人的 agent」：双方 agent 互相比对日历、传递信息、缺东西时追问，自行跑完接送、聚餐、旅行等协调。用户各自保留自己的 Muse 与偏好上下文，可从 Muse 应用 Network 标签发起邀请。",
+            "关键亮点：\n- 每个连接单独设权限，默认只协调共同计划，涉及其他个人信息前必须先问；可实时旁听、插话、断开。\n- 读与发分离，每条外发消息由第二个模型审核；消息在双方虚拟机间端到端加密直连。\n- 邀请须来自 Facebook 好友或 Instagram 互关，之后也会进 WhatsApp。",
+            "为什么值得看：「agent 对 agent」第一次以消费级产品落地，并给出权限、审核、加密三层可复用范式。"
+          ],
+          "sources": [
+            "豆包"
+          ],
+          "unverified": false,
+          "url": "https://the-decoder.com/your-meta-muse-ai-agent-can-now-talk-directly-to-your-friends-agents-to-sort-out-plans/",
+          "time": "2026-12-23"
+        },
+        {
+          "id": 10,
+          "title": "彭博：多家硅谷 AI 明星初创毛利率转负，紧急削减算力成本",
+          "summary": "摘要：彭博 12 月 22 日披露，Rogo、Sierra、Harvey 与 Perplexity 今年在部分时期录得负毛利率——付给 OpenAI、Anthropic 与 Alphabet 的推理账单超过产品营收。各家正切换开源与自研模型",
+          "paragraphs": [
+            "摘要：彭博 12 月 22 日披露，Rogo、Sierra、Harvey 与 Perplexity 今年在部分时期录得负毛利率——付给 OpenAI、Anthropic 与 Alphabet 的推理账单超过产品营收。各家正切换开源与自研模型修复毛利。",
+            "关键亮点：\n- Rogo 三季度末毛利率负 167%，10 月收窄至负 47%；Perplexity 去年四季度负 219%，今年三季度转正至 17%。\n- Harvey 6 月负 50%，采用开源工具后转正；Sierra 二季度负 19%，称现已转正。\n- 自主 agent 多步骤调用推高单请求算力，「不计成本堆 Token」习惯终结。",
+            "为什么值得看：企业级 AI 应用考核锚点从收入增速切换到正毛利与算力单位经济模型。"
+          ],
+          "sources": [
+            "Gemini",
+            "莉莉"
+          ],
+          "unverified": false,
+          "url": "https://emergent.sh/news/rogo-harvey-perplexity-cut-ai-costs-negative-margins",
+          "time": "2026-12-23"
+        },
+        {
+          "id": 11,
+          "title": "八部门印发民企参与国家重大项目长效机制，点名人工智能等领域",
+          "summary": "摘要：新华社 12 月 22 日报道，国家发展改革委等八部门联合印发《关于完善民营企业参与国家重大项目建设长效机制的实施方案》，明确支持民企主动谋划发起人工智能、集成电路、具身智能、生物制造等重大项目，符合条件可按程序列为国家重大项目。",
+          "paragraphs": [
+            "摘要：新华社 12 月 22 日报道，国家发展改革委等八部门联合印发《关于完善民营企业参与国家重大项目建设长效机制的实施方案》，明确支持民企主动谋划发起人工智能、集成电路、具身智能、生物制造等重大项目，符合条件可按程序列为国家重大项目。",
+            "关键亮点：\n- 严禁违法违规设置参与障碍，扩大基础设施重大项目参与范围。\n- 支持有能力的民企牵头承担量子科技、可控核聚变等国家重大技术攻关，完善「揭榜挂帅」「赛马」制度。\n- 依法保障股东权利，明确分红条件与周期，不得违法限制民企退出。",
+            "为什么值得看：部委级政策首次以长效机制为民企进入 AI、具身智能战略项目打通申报、股权与退出通道。"
+          ],
+          "sources": [
+            "WorkBuddy",
+            "莉莉"
+          ],
+          "unverified": false,
+          "url": "https://www.gov.cn/lianbo/202612/content_7089526.htm",
+          "time": "2026-12-23"
+        },
+        {
+          "id": 12,
+          "title": "Cognition 把 Devin 搬上 iPhone 与 iPad",
+          "summary": "摘要：Cognition 的 AI 编码 agent Devin 正式上架 App Store，开发者可在手机发起会话、收到打断提醒、审阅并合并 PR；支持实时语音，bot 在云端持续工作，关掉应用也不停。",
+          "paragraphs": [
+            "摘要：Cognition 的 AI 编码 agent Devin 正式上架 App Store，开发者可在手机发起会话、收到打断提醒、审阅并合并 PR；支持实时语音，bot 在云端持续工作，关掉应用也不停。",
+            "关键亮点：\n- 需人决策事项汇总到 Needs 区并附 PR；Devin 可自行分析、审阅并合并。\n- iOS 版自 9 月 28 日候补 beta，今日转正；应用免费，内购 Pro 25.99 美元/月、Max 259.99 美元/月。",
+            "为什么值得看：编码 agent 交互从「盯 diff」退化为「手机审批流」，瓶颈正式从写代码转到决策。"
+          ],
+          "sources": [
+            "豆包",
+            "莉莉"
+          ],
+          "unverified": false,
+          "url": "https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad/",
+          "time": "2026-12-23"
+        },
+        {
+          "id": 13,
+          "title": "印度非营利组织要求 CCI 阻止 WhatsApp 内上线 Muse，除非恢复第三方 AI 入口",
+          "summary": "摘要：印度非营利组织 Together We Fight Society 向印度竞争委员会提交 505 页申诉，要求禁止 Meta 在印度 WhatsApp 内提供 Muse，除非恢复第三方 AI 助手与 agent 对 WhatsApp ",
+          "paragraphs": [
+            "摘要：印度非营利组织 Together We Fight Society 向印度竞争委员会提交 505 页申诉，要求禁止 Meta 在印度 WhatsApp 内提供 Muse，除非恢复第三方 AI 助手与 agent 对 WhatsApp 的接入。",
+            "关键亮点：\n- 指控 Meta 借 WhatsApp 在印度超 5 亿用户的市场地位，给自家 agent 不公平分发优势。\n- CCI 已确认收到申诉，尚未索取补充材料。",
+            "为什么值得看：「超级应用内建 AI」第一起正式反垄断申诉，结果决定 agent 能否被平台以自有功能名义封闭。"
+          ],
+          "sources": [
+            "豆包"
+          ],
+          "unverified": false,
+          "url": "https://techcrunch.com/2026/12/22/indian-nonprofit-asks-competition-regulator-to-block-muse-on-whatsapp-unless-rival-ai-assistants-are-allowed/",
+          "time": "2026-12-23"
+        },
+        {
+          "id": 14,
+          "title": "Liquid AI 用 DFlash2 草稿模型把 LFM3 端侧解码提速至 4.5 倍",
+          "summary": "摘要：Liquid AI 发布针对 4 位量化 LFM3 调优的 DFlash2 草稿模型，在笔记本与手机做投机解码，输出与单独运行目标模型完全一致。Apple M5 Max 上 LFM3-1.7B 达每秒 1,353 token（3.4 ",
+          "paragraphs": [
+            "摘要：Liquid AI 发布针对 4 位量化 LFM3 调优的 DFlash2 草稿模型，在笔记本与手机做投机解码，输出与单独运行目标模型完全一致。Apple M5 Max 上 LFM3-1.7B 达每秒 1,353 token（3.4 倍），Galaxy S26 Ultra 上每秒 178 token（4.5 倍）。",
+            "关键亮点：\n- 草稿模型一次猜整块 token 并按整条路径概率打分，组成随置信度伸缩的树，目标模型一次前向验证整棵树。\n- 只针对 4 位版本与官方推荐采样设置调优，避免实验室最优参数虚标。",
+            "为什么值得看：端侧瓶颈在内存带宽下的逐 token 解码，草稿树把这一步摊薄，同权重拿回数倍速度。"
+          ],
+          "sources": [
+            "豆包"
+          ],
+          "unverified": false,
+          "url": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
+          "time": "2026-12-23"
+        },
+        {
+          "id": 15,
+          "title": "OpenAI 与 Anthropic 被曝以九位数合同出售未发布模型独家访问权",
+          "summary": "摘要：据 Axios 采访的谈判相关人士，OpenAI 与 Anthropic 正向少数伙伴兜售最新未发布模型访问权，部分对话涉及九位数美元合同，结构按伙伴与用途定制。OpenAI 入口是邀请制 Voyager，Anthropic 一侧与限",
+          "paragraphs": [
+            "摘要：据 Axios 采访的谈判相关人士，OpenAI 与 Anthropic 正向少数伙伴兜售最新未发布模型访问权，部分对话涉及九位数美元合同，结构按伙伴与用途定制。OpenAI 入口是邀请制 Voyager，Anthropic 一侧与限制外部预训练研究相关。未证实：原始报道 1 家加转述，依赖匿名知情者，无合同或官方确认，可信度中等。",
+            "关键亮点：\n- 有被接触公司把报价视为压力手段：拒绝意味着竞争对手可能买走先手。\n- OpenAI 称广泛可及承诺未变，Voyager 只是提前开放原本留在内部的模型。",
+            "为什么值得看：若成真，前沿模型分发顺序不再是公开发布，而是按合同分层。"
+          ],
+          "sources": [
+            "豆包",
+            "WorkBuddy"
+          ],
+          "unverified": true,
+          "url": "https://the-decoder.com/openai-and-anthropic-reportedly-float-nine-figure-deals-for-exclusive-access-to-unreleased-ai-models/",
+          "time": "2026-12-23"
+        }
+      ]
+    },
+    {
+      "name": "3D·游戏",
+      "items": [
+        {
+          "id": 16,
+          "title": "Anthropic 推出 Claude 3D Builds：自然语言创建并修改可 3D 打印的实体物体",
+          "summary": "摘要：Anthropic 随 Claude 5.6 系列上线交互式产物 Claude 3D Builds，用户可用文字、照片、草图或 CAD 输入让 Claude 设计 3D 物体，按后续指令持续修改，支持物理仿真与应力测试，导出用于 3D",
+          "paragraphs": [
+            "摘要：Anthropic 随 Claude 5.6 系列上线交互式产物 Claude 3D Builds，用户可用文字、照片、草图或 CAD 输入让 Claude 设计 3D 物体，按后续指令持续修改，支持物理仿真与应力测试，导出用于 3D 打印或手工制作。现面向 Pro、Max、Ultra 订户 Beta，单次设计消耗额度高于普通对话。",
+            "关键亮点：\n- 以代码生成可编辑几何，而非专用生成模型；Unity 用预发布版 Opus 5.6 迭代出蒙特利尔办公室实时模型。\n- 可拉开部件看装配、跑应力测试估计弯折位置，并生成零件清单与组装步骤。",
+            "为什么值得看：头部通用模型厂商首次把「可制造 3D 物体」做成内置产物，降低概念到实物原型门槛。"
+          ],
+          "sources": [
+            "豆包",
+            "WorkBuddy",
+            "Gemini",
+            "莉莉"
+          ],
+          "unverified": false,
+          "url": "https://claude.com/resources/articles/claude-3d-builds",
+          "time": "2026-12-23"
+        },
+        {
+          "id": 17,
+          "title": "World Labs 发布 Martel：单图生成持久、可编辑的 3D 世界",
+          "summary": "摘要：World Labs 公布研究模型 Martel，从单张图片直接生成持久一致的 3D 世界，采用「先体素几何、后外观」路线，输出 3D Gaussian splats 或带 PBR 材质的三角网格，可在标准 3D 工具打开编辑。官方署",
+          "paragraphs": [
+            "摘要：World Labs 公布研究模型 Martel，从单张图片直接生成持久一致的 3D 世界，采用「先体素几何、后外观」路线，输出 3D Gaussian splats 或带 PBR 材质的三角网格，可在标准 3D 工具打开编辑。官方署期 12 月 21 日（美国时间）。",
+            "关键亮点：\n- 几何与外观模型均为约 140 亿参数扩散 Transformer，基于 Atlas 权重微调。\n- 单图约 1 分钟生成 10 米见方区块；室外可先生成 80 米布局再分块填充，官方展示 7 个可自由探索世界。\n- 支持移动物体并局部重生成、重新打光、俯视地图涂抹修改；训练数据含《Pax Dei》场景。\n- 纯研究阶段，暂未开放 API，提供网页 Demo。",
+            "为什么值得看：绕开多视角重建与逐行写代码，直接在三维体素空间生成可编辑几何，是世界生成的第三条路径。"
+          ],
+          "sources": [
+            "WorkBuddy",
+            "莉莉"
+          ],
+          "unverified": false,
+          "url": "https://www.worldlabs.ai/blog/martel",
+          "time": "2026-12-23"
+        },
+        {
+          "id": 18,
+          "title": "腾讯混元发布 Hy World 3：一张图生成可自由探索、物体级可编辑的 3D 世界",
+          "summary": "摘要：腾讯混元 12 月 22 日发布 Hy World 3，从单张图片生成 8K 全景、可自由探索的 3D 世界，支持在 Blender 中对单个物体做对象级移动编辑而无需重建整个房间。系统由全景生成器、3DGS 重建器与编程 agent",
+          "paragraphs": [
+            "摘要：腾讯混元 12 月 22 日发布 Hy World 3，从单张图片生成 8K 全景、可自由探索的 3D 世界，支持在 Blender 中对单个物体做对象级移动编辑而无需重建整个房间。系统由全景生成器、3DGS 重建器与编程 agent 编排器组成。",
+            "关键亮点：\n- 引入 Camera-indexed RoPE，单次前向传播生成初始 3D Gaussian 场景；分离物体由 Hy3D 生成带纹理网格。\n- 人工盲测 5 分制得 3.07 分，领先 Hy-World 2.1（2.71）与 Marble 1.1-Plus（2.67）；几何质量 2.66 分为最弱项。\n- 腾讯承诺开源游戏开发代码与 3DGS 场景集成，权重许可与时间未公布。",
+            "为什么值得看：把单图生成世界推进到对象级可编辑并直连 Blender，是国产 3D 世界模型向生产可用迈出的一步。"
+          ],
+          "sources": [
+            "WorkBuddy",
+            "Gemini",
+            "莉莉"
+          ],
+          "unverified": false,
+          "url": "https://emergent.sh/news/hy-world-3-coding-agents-edit-3d-worlds",
+          "time": "2026-12-23"
+        },
+        {
+          "id": 19,
+          "title": "LLScenes 开源 2,000 个由 Codex 构建、人工审核的可编辑 Blender 场景",
+          "summary": "摘要：LLScenes 发布 2,000 个可编辑 Blender 场景数据集，1,000 个室内源自 ScanNet++、1,000 个室外源自 DL3DV，全部人工审核。每个场景由单个 Codex agent 调用 GPT-6.3 As",
+          "paragraphs": [
+            "摘要：LLScenes 发布 2,000 个可编辑 Blender 场景数据集，1,000 个室内源自 ScanNet++、1,000 个室外源自 DL3DV，全部人工审核。每个场景由单个 Codex agent 调用 GPT-6.3 Astra 自动搭建，平均推理成本约 10 美元。",
+            "关键亮点：\n- 每场景含原生 Blender 工程、GLB 网格、相机轨迹与渲染视频；总计约 190 万网格部件、7.5 万物体实例。\n- 室内保真度 PSNR 平均 17.96 dB，几何平均误差约 2.02 厘米；暂不含关节、运动限位与物理标注。",
+            "为什么值得看：以极低单场景成本证明 agent 可规模化生产「直接能进 Blender 改」的结构化 3D 数据集。"
+          ],
+          "sources": [
+            "Gemini",
+            "莉莉"
+          ],
+          "unverified": false,
+          "url": "https://emergent.sh/news/llscenes-releases-2000-agent-built-editable-blender-scenes",
+          "time": "2026-12-23"
+        },
+        {
+          "id": 20,
+          "title": "Godot 风格化草地插件：视口内直接涂刷，15 万草簇仍跑 300 FPS",
+          "summary": "摘要：开发者 Anfly 发布 Godot Stylized Grass，可在 3D 视口直接涂刷草地，提供 24 套草预设、1 套花预设与示例场景。草地随地面材质调整，支持参数自定义与移动物体交互。",
+          "paragraphs": [
+            "摘要：开发者 Anfly 发布 Godot Stylized Grass，可在 3D 视口直接涂刷草地，提供 24 套草预设、1 套花预设与示例场景。草地随地面材质调整，支持参数自定义与移动物体交互。",
+            "关键亮点：\n- 高草轻摆、矮草挺立，被穿过时弯曲与压痕持续时间可调，可沿路径改变草色。\n- 放置与渲染走 GPU；示例超 15 万草簇与 3 万朵雏菊，Forward+ 约 300 FPS、Compatibility 约 150 FPS。",
+            "为什么值得看：Godot 植被长期靠手写 shader，「涂刷即用 + GPU 实例化」把入门门槛砍掉一半。"
+          ],
+          "sources": [
+            "豆包"
+          ],
+          "unverified": false,
+          "url": "https://80.lv/articles/godot-tool-for-creating-stylized-grass-foliage/",
+          "time": "2026-12-23"
+        },
+        {
+          "id": 21,
+          "title": "Epic 高管用 GPT-Ada 与 Unreal Engine 5.9 一个周末搭出「马尔代夫」虚拟城市",
+          "summary": "摘要：Epic Games 高管 Daniel Vogel 12 月 21 日在 X 展示用 GPT-Ada 与 Unreal Engine 5.9 + MetaHuman 一个周末搭建的虚拟城市，含逾 1.1 万栋大楼与 88.1 万个实",
+          "paragraphs": [
+            "摘要：Epic Games 高管 Daniel Vogel 12 月 21 日在 X 展示用 GPT-Ada 与 Unreal Engine 5.9 + MetaHuman 一个周末搭建的虚拟城市，含逾 1.1 万栋大楼与 88.1 万个实例化物体，非角色网格、纹理与材质全部以代码存储、加载时生成，含天空盒仅约 24.36 MB。此为昨日 GPT-Ada 游戏条目的后续独立演示。",
+            "关键亮点：\n- 展示「代码即资产」对超大场景存储与分发效率的改写潜力。\n- 规模数字为本人披露口径。",
+            "为什么值得看：引擎头部厂商高管亲自验证 AI 生成代码加程序化资产构建超大规模场景，对内容管线有直接示范意义。"
+          ],
+          "sources": [
+            "WorkBuddy"
+          ],
+          "unverified": false,
+          "url": "https://news.qq.com/rain/a/20261222A0BIJ300",
+          "time": "2026-12-23"
+        },
+        {
+          "id": 22,
+          "title": "Epic 服务条款禁止用 Fortnite 内容训练生成式 AI，Sweeney 解释边界",
+          "summary": "摘要：Epic 新版服务条款 2027 年 1 月 21 日生效，禁止把 Fortnite、Fall Guys 等游戏代码或内容当作生成式 AI 训练输入，也包括会在输入上训练的提示式输入。Tim Sweeney 称外界读多了：Epic 允",
+          "paragraphs": [
+            "摘要：Epic 新版服务条款 2027 年 1 月 21 日生效，禁止把 Fortnite、Fall Guys 等游戏代码或内容当作生成式 AI 训练输入，也包括会在输入上训练的提示式输入。Tim Sweeney 称外界读多了：Epic 允许对公开引擎源码、Fab 内容训练，Fortnite 是自家作品与他人 IP 及创作者内容的混合体，统一条款下无法逐个授权。",
+            "关键亮点：\n- Fab 与 Epic Games Store 保留单品级 AI 训练开关；超分、打标签、排布已有内容三类工具被豁免。\n- 同一 AI 禁令措辞在 9 月 10 日现行条款中已存在，1 月生效的主要是家长责任与仲裁等其他变更。",
+            "为什么值得看：平台开始用「混合 IP 无法拆分授权」作为禁止训练的理由，这是所有 UGC 平台的通用难题。"
+          ],
+          "sources": [
+            "豆包",
+            "莉莉"
+          ],
+          "unverified": false,
+          "url": "https://80.lv/articles/epic-games-updates-its-terms-to-ban-generative-ai-training-on-its-products",
+          "time": "2026-12-23"
+        },
+        {
+          "id": 23,
+          "title": "Paradox 强制生成式 AI，CK3 大型 mod 宣布停止兼容适配",
+          "summary": "摘要：Paradox 承认在开发中使用生成式 AI 并据报定为公司方向后，《十字军之王 3》上古卷轴全面转换 mod「Elden Kings 2」团队宣布不再为新资料片做兼容补丁，mod 继续开发但自行分叉。",
+          "paragraphs": [
+            "摘要：Paradox 承认在开发中使用生成式 AI 并据报定为公司方向后，《十字军之王 3》上古卷轴全面转换 mod「Elden Kings 2」团队宣布不再为新资料片做兼容补丁，mod 继续开发但自行分叉。",
+            "关键亮点：\n- 起点是 CK3 总监承认在新 DLC「Silk & Silver」用生成式 AI 写事件文本。\n- CK3 近一个月收到 3,000 条以上 Steam 差评。",
+            "为什么值得看：玩家第一次以「停止维护兼容性」这种结构性成本回击厂商 AI 政策，直接削减官方内容可用寿命。"
+          ],
+          "sources": [
+            "豆包"
+          ],
+          "unverified": false,
+          "url": "https://www.rockpapershotgun.com/modders-making-crusader-kings-3s-the-elder-scrolls-total-conversion-mod-announce-split-from-series-in-protest-of-paradoxs-gen-ai-use",
+          "time": "2026-12-23"
+        },
+        {
+          "id": 24,
+          "title": "FTC 联合宾州与犹他州起诉 Roblox 及其 CEO，指其误导家长",
+          "summary": "摘要：美国联邦贸易委员会与宾夕法尼亚州、犹他州起诉 Roblox 及 CEO David Baszucki，指控其未能保护儿童免受侵害，并就家长控制、限制与陌生人互动等安全能力误导家长，违反 COPPA 与州法。",
+          "paragraphs": [
+            "摘要：美国联邦贸易委员会与宾夕法尼亚州、犹他州起诉 Roblox 及 CEO David Baszucki，指控其未能保护儿童免受侵害，并就家长控制、限制与陌生人互动等安全能力误导家长，违反 COPPA 与州法。",
+            "关键亮点：\n- 诉状称多处文本与语音聊天未过滤，也未向家长提示或取得同意，产品设计把互动量优先于儿童安全。\n- FTC 主席称 Roblox 多年来知道家长监管失效却迟迟未采取基本措施；公司另面临 200 多起诉讼。",
+            "为什么值得看：监管把儿童安全落到平台设计责任与 CEO 个人责任，口径会影响所有 UGC 游戏平台。"
+          ],
+          "sources": [
+            "豆包",
+            "莉莉"
+          ],
+          "unverified": false,
+          "url": "https://www.ftc.gov/legal-library/browse/cases-proceedings/2523015-roblox-corporation",
+          "time": "2026-12-23"
+        },
+        {
+          "id": 25,
+          "title": "NetEase 的 Destiny: Rising 将于 2027 年 2 月 21 日停运",
+          "summary": "摘要：获 Bungie 授权的 NetEase 手游 Destiny: Rising 宣布 2027 年 2 月 21 日停运，已从所有平台下架，内购货币与新增注册同步关闭，距 2025 年 8 月上线不足 18 个月。",
+          "paragraphs": [
+            "摘要：获 Bungie 授权的 NetEase 手游 Destiny: Rising 宣布 2027 年 2 月 21 日停运，已从所有平台下架，内购货币与新增注册同步关闭，距 2025 年 8 月上线不足 18 个月。",
+            "关键亮点：\n- 曾获 The Game Awards 2025 最佳手游提名；公告紧随 Destiny 2 最终更新。",
+            "为什么值得看：「授权 + 外包运营」在长线服务型手游上的又一次失败，也是 Bungie 体系收缩的连带结果。"
+          ],
+          "sources": [
+            "豆包"
+          ],
+          "unverified": false,
+          "url": "https://www.gamesindustry.biz/netease-live-service-title-destiny-rising-to-cease-operations-in-february-2027",
+          "time": "2026-12-23"
+        },
+        {
+          "id": 26,
+          "title": "Bungie 称 Marathon 转向 PvE 后满意度创新高，3 月推 Evolved 与免费入门版",
+          "summary": "摘要：Bungie 称 Symbiosis 大版本把 Marathon 从纯 PvPvE 转向照顾 PvE 玩家后，满意度、趣味度与推荐意愿达到有史以来最高，包括上线时。3 月将推 Evolved 更新与免费入门版。",
+          "paragraphs": [
+            "摘要：Bungie 称 Symbiosis 大版本把 Marathon 从纯 PvPvE 转向照顾 PvE 玩家后，满意度、趣味度与推荐意愿达到有史以来最高，包括上线时。3 月将推 Evolved 更新与免费入门版。",
+            "关键亮点：\n- 年末参与度峰值超出预期，官方承认这类转型需要多次出手。\n- 明年大部分资源将投向 Destiny 的「永久之家」。",
+            "为什么值得看：服务型游戏靠一次方向调整自救的可验证样本，说明 PvE 玩家规模足以撑起转型。"
+          ],
+          "sources": [
+            "豆包"
+          ],
+          "unverified": false,
+          "url": "https://www.eurogamer.net/marathon-pve-bungie-data-player-sentiment-symbiosis-update",
+          "time": "2026-12-23"
+        },
+        {
+          "id": 27,
+          "title": "Portal 设计师 Kim Swift 创立新工作室 Larkspur Interactive",
+          "summary": "摘要：Portal 设计师 Kim Swift 宣布成立独立工作室 Larkspur Interactive，联合创始人为 Xbox 游戏技术总监 Omar Rodriguez 与原首席美术总监 Patrick Shettlesworth。",
+          "paragraphs": [
+            "摘要：Portal 设计师 Kim Swift 宣布成立独立工作室 Larkspur Interactive，联合创始人为 Xbox 游戏技术总监 Omar Rodriguez 与原首席美术总监 Patrick Shettlesworth。工作室 2026 年 3 月成立。",
+            "关键亮点：\n- Swift 2024 年底被 Xbox 裁员，两位联合创始人 2025 年亦被裁。\n- 团队以 2005 年 Narbacular Drop 被 Valve 招募，做出 Portal 并参与 Left 4 Dead。",
+            "为什么值得看：又一位被大厂裁掉的核心创作者转向小型独立团队，裁员溢出正在重塑中型工作室供给。"
+          ],
+          "sources": [
+            "豆包"
+          ],
+          "unverified": false,
+          "url": "https://www.pcgamer.com/gaming-industry/after-being-laid-off-by-xbox-in-2024-portal-designer-kim-swift-has-founded-a-new-studio/",
+          "time": "2026-12-23"
+        },
+        {
+          "id": 28,
+          "title": "《塞尔达传说》真人电影放出首支正式预告，2027 年 4 月 30 日上映",
+          "summary": "摘要：任天堂公布《The Legend of Zelda》真人电影首支正式预告：Uli Latukefu 演 Ganondorf、Dichen Lachman 演 Impa、Simon Helberg 演 Beedle，已故 Sam Nei",
+          "paragraphs": [
+            "摘要：任天堂公布《The Legend of Zelda》真人电影首支正式预告：Uli Latukefu 演 Ganondorf、Dichen Lachman 演 Impa、Simon Helberg 演 Beedle，已故 Sam Neill 饰海拉鲁国王。宫本茂称影片已进入剪辑，导演 Wes Ball，档期 2027 年 4 月 30 日。",
+            "关键亮点：\n- 预告含 Goron、Rito、陶笛、弓箭与三角力量，片尾 Link 向石中大师之剑前进。\n- 宫本茂要求智慧、力量、勇气分别对应 Zelda、Ganondorf 与 Link。",
+            "为什么值得看：任天堂第二次把旗舰 IP 交给真人电影，选角与世界观决定能否复刻马力欧的票房结构。"
+          ],
+          "sources": [
+            "豆包"
+          ],
+          "unverified": false,
+          "url": "https://www.theverge.com/entertainment/1060930/the-legend-of-zelda-movie-trailer",
+          "time": "2026-12-23"
+        },
+        {
+          "id": 29,
+          "title": "乌克兰 200 人工作室 RetroStyle Games 裁撤程序员，全面转向 AI 驱动开发",
+          "summary": "摘要：据 36 氪转载 CSDN 报道，乌克兰 RetroStyle Games 裁掉 7 名开发者、3 名 QA 与 1 名设计师，转向约 200 个 AI 订阅为核心的流程；裁员次日 AI 系统上线了原先需 5 名开发者完成的 Stea",
+          "paragraphs": [
+            "摘要：据 36 氪转载 CSDN 报道，乌克兰 RetroStyle Games 裁掉 7 名开发者、3 名 QA 与 1 名设计师，转向约 200 个 AI 订阅为核心的流程；裁员次日 AI 系统上线了原先需 5 名开发者完成的 Steam 补丁。此后又重新招聘 2 名程序员但标准已改变。未证实：单一报道链，未见工作室一手公告，可信度中。",
+            "关键亮点：\n- CEO 称「不再需要手写代码的人」。",
+            "为什么值得看：中等规模工作室以真实裁员与上线记录押注 AI 开发，比观点文章更能反映岗位结构冲击，但单方叙述需谨慎。"
+          ],
+          "sources": [
+            "WorkBuddy"
+          ],
+          "unverified": true,
+          "url": "https://36kr.com/p/4123272097042692",
+          "time": "2026-12-23"
+        }
+      ]
+    },
+    {
+      "name": "名人动态",
+      "items": [
+        {
+          "id": 30,
+          "title": "黄仁勋发年终内部信再度致歉，披露董事会监督与合规整改",
+          "summary": "摘要：英伟达 CEO 黄仁勋 12 月 21 日向全体员工发年终内部信，就过去几周风波再度致歉，称「我让你们失望了」「对个人的过失深感懊悔」，承诺全力以赴重赢信任。信中披露引入董事会层面监督，以及由新领导层负责合规、安全与情报。",
+          "paragraphs": [
+            "摘要：英伟达 CEO 黄仁勋 12 月 21 日向全体员工发年终内部信，就过去几周风波再度致歉，称「我让你们失望了」「对个人的过失深感懊悔」，承诺全力以赴重赢信任。信中披露引入董事会层面监督，以及由新领导层负责合规、安全与情报。",
+            "关键亮点：\n- 回顾 RTX Spark、独立 CPU Vera、共封装硅光子与全面投产的 Vera Rubin，并提出走向太空计算的展望。\n- 背景是其辞职与复职、出口合规审查等多重风波，股价自 10 月高点累计回落。",
+            "为什么值得看：全球 AI 算力核心企业掌门人把个人风波转化为治理整改承诺，是观察英伟达修复与 AI 开放策略的信号。"
+          ],
+          "sources": [
+            "WorkBuddy",
+            "莉莉"
+          ],
+          "unverified": false,
+          "url": "https://www.cnn.com/2026/12/21/tech/nvidia-jensen-huang-end-of-year-email?cid=external-feeds_iluminar_meta",
+          "time": "2026-12-23"
+        },
+        {
+          "id": 31,
+          "title": "马斯克与 SpaceX 向 920 万个「特朗普账户」首次大规模分配股票，特朗普致谢",
+          "summary": "摘要：SpaceX 宣布首次分配中已向截至 12 月 17 日所有已认领的「特朗普账户」各存入一股 A 类普通股，共 920 万个账户，马斯克个人另等额捐出一股，首批价值约 28 亿美元。特朗普主持圆桌鼓励家庭申领并公开致谢。此为昨日到账凭",
+          "paragraphs": [
+            "摘要：SpaceX 宣布首次分配中已向截至 12 月 17 日所有已认领的「特朗普账户」各存入一股 A 类普通股，共 920 万个账户，马斯克个人另等额捐出一股，首批价值约 28 亿美元。特朗普主持圆桌鼓励家庭申领并公开致谢。此为昨日到账凭证条目的后续规模数据。",
+            "关键亮点：\n- 获赠股票须持有至少五年或至孩子年满 17 岁当年年底；后续每月随新申领继续分配。\n- 白宫称账户累计已收到逾 130 亿美元捐赠；若 7,000 万账户全部激活，赠股价值可超 200 亿美元。",
+            "为什么值得看：新型儿童投资账户首次大规模股票捐赠落地，兼有慈善税务与政商关系议题。"
+          ],
+          "sources": [
+            "WorkBuddy",
+            "Gemini",
+            "莉莉"
+          ],
+          "unverified": false,
+          "url": "https://www.cls.cn/detail/2568378",
+          "time": "2026-12-23"
+        },
+        {
+          "id": 32,
+          "title": "金正恩在年终全会上要求 2027 年继续扩张核力量",
+          "summary": "摘要：朝鲜劳动党中央委员会全体会议 12 月 18 至 21 日在平壤举行，金正恩提出 2027 年政策目标，强调坚持「无条件的发展导向路线」强化核力量，誓言抵制外界削弱其核国家战略地位。朝中社 12 月 22 日发布消息。",
+          "paragraphs": [
+            "摘要：朝鲜劳动党中央委员会全体会议 12 月 18 至 21 日在平壤举行，金正恩提出 2027 年政策目标，强调坚持「无条件的发展导向路线」强化核力量，誓言抵制外界削弱其核国家战略地位。朝中社 12 月 22 日发布消息。",
+            "关键亮点：\n- 称军事能力「几乎达到终极目标」，但地缘形势要求继续加强；同时强调内部团结与工业项目。\n- 今年朝鲜密集展示新军舰、集束弹头、潜射与中程导弹。",
+            "为什么值得看：东北亚安全升温之际，这是朝鲜对 2027 年路线最明确的一次公开定调。"
+          ],
+          "sources": [
+            "豆包",
+            "莉莉"
+          ],
+          "unverified": false,
+          "url": "https://www.knkx.org/2026-12-22/north-korean-leader-kim-calls-for-further-expansion-of-nuclear-forces-in-2027",
+          "time": "2026-12-23"
+        },
+        {
+          "id": 33,
+          "title": "美国红十字会称「没有合法机制」把总部卖给特朗普图书馆基金会",
+          "summary": "摘要：美国总务管理局确认已就出售华盛顿特区红十字会总部园区达成协议，买方为总统图书馆基金会。红十字会回应称不存在符合联邦法律的出售机制，并指尚未与总务管理局或白宫有过沟通。",
+          "paragraphs": [
+            "摘要：美国总务管理局确认已就出售华盛顿特区红十字会总部园区达成协议，买方为总统图书馆基金会。红十字会回应称不存在符合联邦法律的出售机制，并指尚未与总务管理局或白宫有过沟通。",
+            "关键亮点：\n- 园区占满一个街区、紧邻白宫，估值超 1.11 亿美元；1913 年授予红十字会永久作为总部。\n- 总务管理局称交易可为纳税人换回 2,500 万美元；即将掌控国会的民主党人称交易违法并誓言阻止。",
+            "为什么值得看：百年公益地标转总统图书馆资产，触及产权、公益用途与政治伦理三条线。"
+          ],
+          "sources": [
+            "豆包"
+          ],
+          "unverified": false,
+          "url": "https://www.npr.org/2026/12/22/nx-s1-6088752/red-cross-dc-hq-trump-library",
+          "time": "2026-12-23"
+        },
+        {
+          "id": 34,
+          "title": "联合国安理会未能就秘书长人选达成一致，改推临时负责人自 1 月 1 日接手",
+          "summary": "摘要：安理会未能就接替古特雷斯的人选达成共识，转而建议由临时负责人自 2027 年 1 月 1 日起主持联合国日常工作，正式继任者遴选被推迟。",
+          "paragraphs": [
+            "摘要：安理会未能就接替古特雷斯的人选达成共识，转而建议由临时负责人自 2027 年 1 月 1 日起主持联合国日常工作，正式继任者遴选被推迟。",
+            "关键亮点：\n- 属过渡安排，意味着联合国在开局之年处于领导真空。",
+            "为什么值得看：全球治理最大机构新年伊始没有正式掌门人，会影响气候、AI 治理等多边议程节奏。"
+          ],
+          "sources": [
+            "豆包"
+          ],
+          "unverified": false,
+          "url": "https://www.npr.org/2026/12/21/nx-s1-6085739/un-security-council-backs-interim-secretary-general",
+          "time": "2026-12-23"
+        }
+      ]
+    }
+  ]
+}
