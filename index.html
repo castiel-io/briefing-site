@@ -1478,7 +1478,7 @@
     if (!raw) return '';
     return String(raw)
       .replace(/^\s*(?:[-•]\s*)?(?:简明摘要|核心摘要|摘要)\s*[：:]\s*/, '')
-      .replace(/\s*\n\s*[-•]\s*(?:关键亮点|为什么值得看|原文链接|原文)[：:][\s\S]*$/, '')
+      .replace(/\s*\n\s*[-•]\s*(?:关键亮点|为什么值得看|看点|原文链接|原文)[：:][\s\S]*$/, '')
       .replace(/\s*[-•]\s*关键亮点\s*[：:]\s*[^\n。；;]{0,12}$/, '')
       .replace(/\s*[-•]\s*$/, '')
       .trim();
@@ -1513,7 +1513,7 @@
         if (lm) lead = lm[1].trim();
       }
       if (!why) {
-        var wm = ln.match(/^(?:[-•]\s*)?为什么值得看\s*[：:]\s*(.+)$/);
+        var wm = ln.match(/^(?:[-•]\s*)?(?:为什么值得看|看点)\s*[：:]\s*(.+)$/);
         if (wm) why = wm[1].trim();
       }
     }
@@ -1629,11 +1629,11 @@
     var secs = [], cur = null;
     lines.forEach(function (t) {
       if (/^(?:[-•]\s*)?(?:原文链接|原文|参考链接|来源链接)\s*[：:]/.test(t)) { cur = null; return; }
-      var lm = t.match(/^(?:[-•]\s*)?(简明摘要|核心摘要|摘要|关键亮点|为什么值得看|([A-Za-z0-9\u4e00-\u9fa5]{1,12}补充))\s*[：:]\s*(.*)$/);
+      var lm = t.match(/^(?:[-•]\s*)?(简明摘要|核心摘要|摘要|关键亮点|为什么值得看|看点|([A-Za-z0-9\u4e00-\u9fa5]{1,12}补充))\s*[：:]\s*(.*)$/);
       if (lm) {
         var lbl = lm[1], rest = lm[3].trim();
         var type = (lbl === '简明摘要' || lbl === '核心摘要' || lbl === '摘要') ? 'lead'
-          : (lbl === '为什么值得看' ? 'takeaway' : (/补充$/.test(lbl) ? 'note' : 'highlights'));
+          : ((lbl === '为什么值得看' || lbl === '看点') ? 'takeaway' : (/补充$/.test(lbl) ? 'note' : 'highlights'));
         cur = { type: type, label: lbl, items: [] };
         if (rest) cur.items.push(rest);
         secs.push(cur);
@@ -1658,7 +1658,7 @@
       } else if (sec.type === 'note') {
         html.push('<div class="reader-note"><span class="reader-note-label">' + esc(sec.label) + '</span>' + (sec.items.length === 1 ? '<p>' + renderInline(sec.items[0]) + '</p>' : '<ul class="reader-bullet-list" style="margin-bottom:0">' + sec.items.map(function (x) { return '<li>' + renderInline(x) + '</li>'; }).join('') + '</ul>') + '</div>');
       } else if (sec.type === 'takeaway') {
-        html.push('<div class="reader-callout"><span class="reader-callout-label">✦ 为什么值得看</span>' + sec.items.map(function (p) { return '<p>' + renderInline(p) + '</p>'; }).join('') + '</div>');
+        html.push('<div class="reader-callout"><span class="reader-callout-label">✦ 看点</span>' + sec.items.map(function (p) { return '<p>' + renderInline(p) + '</p>'; }).join('') + '</div>');
       } else {
         sec.items.forEach(function (p) { html.push('<p>' + renderInline(p) + '</p>'); });
       }
@@ -1889,7 +1889,7 @@
         weeklyCoverHTML(item)
       : '<h2 class="card-title">' + esc(item.title) + '</h2>' +
         (parts.lead ? '<p class="card-summary">' + esc(parts.lead) + '</p>' : '') +
-        (parts.why ? '<div class="card-why"><span class="card-why-label">✦ 为什么值得看</span>' + esc(parts.why) + '</div>' : '');
+        (parts.why ? '<div class="card-why"><span class="card-why-label">✦ 看点</span>' + esc(parts.why) + '</div>' : '');
 
     return '<article class="card-slot ' + slotClass + '" data-id="' + item.id + '">' +
       '<div class="card-head">' +
