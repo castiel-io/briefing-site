@@ -975,6 +975,7 @@
       -ms-overflow-style: none;
       display: none;
       opacity: 0;
+      touch-action: pan-y;
       transition: opacity 0.18s ease;
     }
     .reader-overlay::-webkit-scrollbar { display: none; }
@@ -2334,6 +2335,8 @@
   function closeReader() {
     if (!state.readerItem) return;
     state.readerItem = null;
+    el.readerOverlay.style.transition = '';
+    el.readerOverlay.style.transform = '';
     el.readerOverlay.classList.remove('visible');
     setTimeout(function () {
       if (!state.readerItem) el.readerOverlay.classList.remove('open');
@@ -2596,6 +2599,53 @@
       setTimeout(function () { el.sheetSearchInput.focus(); }, 180);
     }
   });
+
+  /* 阅读页右滑返回：跟手拖动，滑够松手关闭，不够弹回；点空白处也关闭 */
+  (function () {
+    var ov = el.readerOverlay, sx = 0, sy = 0, dx = 0, dragging = false, decided = false, suppressClick = false;
+    ov.addEventListener('pointerdown', function (e) {
+      if (e.pointerType === 'mouse' && e.button !== 0) return;
+      sx = e.clientX; sy = e.clientY; dx = 0; dragging = true; decided = false;
+    });
+    ov.addEventListener('pointermove', function (e) {
+      if (!dragging) return;
+      var mx = e.clientX - sx, my = e.clientY - sy;
+      if (!decided) {
+        if (Math.abs(mx) < 10 && Math.abs(my) < 10) return;
+        decided = true;
+        if (!(mx > 0 && mx > Math.abs(my) * 1.2)) { dragging = false; return; }
+        ov.style.transition = 'none';
+        try { ov.setPointerCapture(e.pointerId); } catch (err) {}
+      }
+      dx = Math.max(0, mx);
+      ov.style.transform = 'translateX(' + (dx * 0.92) + 'px)';
+      ov.style.opacity = String(Math.max(0.35, 1 - dx / 520));
+    });
+    function end() {
+      if (!dragging) return; dragging = false;
+      if (!decided || dx === 0) return;
+      suppressClick = true;
+      setTimeout(function () { suppressClick = false; }, 80);
+      if (dx > 92) {
+        ov.style.transition = 'transform .24s cubic-bezier(.22,1,.36,1),opacity .22s ease';
+        ov.style.transform = 'translateX(105%)'; ov.style.opacity = '0';
+        setTimeout(closeReader, 200);
+      } else {
+        ov.style.transition = 'transform .26s cubic-bezier(.34,1.3,.64,1),opacity .2s ease';
+        ov.style.transform = ''; ov.style.opacity = '';
+        setTimeout(function () { ov.style.transition = ''; }, 280);
+      }
+      dx = 0;
+    }
+    ov.addEventListener('pointerup', end);
+    ov.addEventListener('pointercancel', end);
+    ov.addEventListener('click', function (e) {
+      if (suppressClick) return;
+      if (Math.abs(e.clientX - sx) > 8 || Math.abs(e.clientY - sy) > 8) return;
+      if (e.target === ov || e.target.classList.contains('reader-container') ||
+          e.target.classList.contains('reader-topbar-inner')) closeReader();
+    });
+  })();
 
   window.isReaderOpen = function () {
     return !!state.readerItem ||
