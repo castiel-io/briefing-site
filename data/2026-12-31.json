@@ -1,0 +1,2110 @@
+{
+  "date": "2026-12-31",
+  "sections": [
+    {
+      "name": "AI·大陆",
+      "items": [
+        {
+          "id": 1,
+          "title": "小米发布 Xiaomi-Robotics-2 通用机器人基座模型，宣称“真实场景开箱即用”",
+          "summary": "- 简明摘要：12 月 30 日小米发布 Xiaomi-Robotics-2，称其为国内首个“真实场景开箱即用”的通用机器人基座模型；在 RoboCasa365 基准以 69.2% 平均任务成功率位列 Non-agentic 组第一，并在小",
+          "paragraphs": [
+            "- 简明摘要：12 月 30 日小米发布 Xiaomi-Robotics-2，称其为国内首个“真实场景开箱即用”的通用机器人基座模型；在 RoboCasa365 基准以 69.2% 平均任务成功率位列 Non-agentic 组第一，并在小米汽车超级工厂连续 20 小时折叠 3294 个料箱。雷军同日宣布近期将全面开源该模型。\n- 关键亮点：未见环境中仅凭自然语言完成 200+ 开放任务；用 20% 数据微调的成功率仍超同等数据基线 2 倍；家庭场景完成 25 分钟收衣—洗衣—折叠全流程。\n- 为什么值得看：具身模型是否会被通用大模型覆盖的路线之争，第一次有了可复现的量化样本。\n- 原文链接：https://www.qbitai.com/2026/12/520099.html；https://www.ithome.com/1/049/986.htm\n- 原文：https://robotics.xiaomi.com/xiaomi-robotics-2.html"
+          ],
+          "sources": [
+            "豆包",
+            "WorkBuddy"
+          ],
+          "unverified": false,
+          "url": "https://www.qbitai.com/2026/12/520099.html；https://www.ithome.com/1/049/986.htm",
+          "time": "2026-12-31"
+        },
+        {
+          "id": 2,
+          "title": "阿里发布 Qwen-Audio-4 三款语音模型，TTS 登顶 Artificial Analysis 全球第一",
+          "summary": "- 简明摘要：12 月 30 日阿里发布 Qwen-Audio-4 系列，含实时交互 Live、语音合成 TTS 与识别 ASR 三款；TTS 在 Artificial Analysis 语音合成与声音复刻榜登顶，覆盖 138 种语言、24",
+          "paragraphs": [
+            "- 简明摘要：12 月 30 日阿里发布 Qwen-Audio-4 系列，含实时交互 Live、语音合成 TTS 与识别 ASR 三款；TTS 在 Artificial Analysis 语音合成与声音复刻榜登顶，覆盖 138 种语言、24 种方言；ASR 语种扩至 153 种，16 个重点语种平均错误率较上代降 42.2%。\n- 关键亮点：Live 在 FDB 全双工评测六项指标中拿下五项第一；部分后训练在平头哥真武 810 上完成，单卡每小时处理 465 万 token 与 60 小时语音；Live API 低至 0.18 元/分钟。\n- 为什么值得看：语音交互三件套同时换代，且验证了国产芯片可跑通大模型训练闭环。\n- 原文链接：https://www.qbitai.com/2026/12/520085.html\n- 原文：https://www.cnstock.com/commonDetail/849657"
+          ],
+          "sources": [
+            "豆包",
+            "WorkBuddy"
+          ],
+          "unverified": false,
+          "url": "https://www.qbitai.com/2026/12/520085.html",
+          "time": "2026-12-31"
+        },
+        {
+          "id": 3,
+          "title": "蚂蚁灵波完成 60 亿元 A 轮融资，20 余家机构参投",
+          "summary": "- 简明摘要：12 月 29 日蚂蚁集团旗下具身智能公司蚂蚁灵波宣布完成 60 亿元 A 轮融资，中国电信人工智能基金、汇川产投、鱼跃科技、蓝思科技、深创投、君联资本、春华资本等 20 余家机构参投，蚂蚁集团继续加注；4 个月前首轮融资消息",
+          "paragraphs": [
+            "- 简明摘要：12 月 29 日蚂蚁集团旗下具身智能公司蚂蚁灵波宣布完成 60 亿元 A 轮融资，中国电信人工智能基金、汇川产投、鱼跃科技、蓝思科技、深创投、君联资本、春华资本等 20 余家机构参投，蚂蚁集团继续加注；4 个月前首轮融资消息仅为 15 亿元。\n- 关键亮点：该笔金额接近 11 月国内具身智能行业融资总额（67.2 亿元）的九成；LingBot-VLA 2.0 已覆盖约 20 种机器人构型、17 个整机品牌。\n- 为什么值得看：资本开始把“机器人大脑”当作可独立成立的软件生意来定价。\n- 原文链接：https://www.tmtpost.com/8257217.html"
+          ],
+          "sources": [
+            "豆包"
+          ],
+          "unverified": false,
+          "url": "https://www.tmtpost.com/8257217.html",
+          "time": "2026-12-31"
+        },
+        {
+          "id": 4,
+          "title": "最高法终审明确：AI 系统不能作为专利法意义上的发明人",
+          "summary": "- 简明摘要：最高人民法院知识产权法庭就 Thaler 以 AI 系统 DABUS 为发明人的专利申请驳回复审案作出终审判决，认定 AI 系统不属于民事主体，不能被认定为专利法意义上的发明人，与全球多数法域结论一致。\n- 关键亮点：案件完整",
+          "paragraphs": [
+            "- 简明摘要：最高人民法院知识产权法庭就 Thaler 以 AI 系统 DABUS 为发明人的专利申请驳回复审案作出终审判决，认定 AI 系统不属于民事主体，不能被认定为专利法意义上的发明人，与全球多数法域结论一致。\n- 关键亮点：案件完整走完国家知识产权局复审、北京知识产权法院一审、最高法二审；判决对“技术方案由 AI 独立完成、申请人未作创造性贡献”的主张逐项回应。\n- 为什么值得看：AI 生成发明的署名与权属边界，在国内首次由最高审级定调。\n- 原文链接：https://www.ithome.com/1/050/031.htm"
+          ],
+          "sources": [
+            "豆包"
+          ],
+          "unverified": false,
+          "url": "https://www.ithome.com/1/050/031.htm",
+          "time": "2026-12-31"
+        },
+        {
+          "id": 5,
+          "title": "汽车 L2 组合驾驶辅助首个强制性国标 2027 年 1 月 1 日实施",
+          "summary": "- 简明摘要：市场监管总局发布《智能网联汽车 组合驾驶辅助系统安全要求》（GB 47955—2026），自 2027 年 1 月 1 日起强制实施；把 L2 分为基础单车道、基础多车道、领航驾驶辅助三类，明确驾驶员状态检测、人机交互、用户告",
+          "paragraphs": [
+            "- 简明摘要：市场监管总局发布《智能网联汽车 组合驾驶辅助系统安全要求》（GB 47955—2026），自 2027 年 1 月 1 日起强制实施；把 L2 分为基础单车道、基础多车道、领航驾驶辅助三类，明确驾驶员状态检测、人机交互、用户告知与培训要求，厘清驾驶员与系统的责任边界。\n- 关键亮点：新增施工区域识别与响应、环岛通行、踏板式摩托车识别等中国道路特色试验场景；构建仿真、场地、道路试验与文件检验四层验证体系。\n- 为什么值得看：智驾功能的宣传口径与事故责任划分，从此有了强制尺子。\n- 原文链接：https://www.ithome.com/1/049/983.htm"
+          ],
+          "sources": [
+            "豆包"
+          ],
+          "unverified": false,
+          "url": "https://www.ithome.com/1/049/983.htm",
+          "time": "2026-12-31"
+        },
+        {
+          "id": 6,
+          "title": "摩尔线程 MTT S180 首测：3DMark Speedway 3461 分，接近 RTX 5060",
+          "summary": "- 简明摘要：12 月 29 日发布的国产旗舰显卡 MTT S180 在 3DMark Speedway 取得 3461 分、平均 34.62 FPS，成绩介于 GeForce RTX 4060 Ti 8GB 与 RTX 5060 8GB ",
+          "paragraphs": [
+            "- 简明摘要：12 月 29 日发布的国产旗舰显卡 MTT S180 在 3DMark Speedway 取得 3461 分、平均 34.62 FPS，成绩介于 GeForce RTX 4060 Ti 8GB 与 RTX 5060 8GB 之间。\n- 关键亮点：双芯粒设计、“花港”架构、96GB 显存、768-bit 位宽与 920GB/s 带宽、57.6 TFLOPS FP32 与 920 TFLOPS 稠密 AI 算力；支持 DirectX 12 Ultimate、Vulkan 1.4 与硬件光追。\n- 为什么值得看：国产 GPU 第一次在游戏基准上摸到主流甜品卡区间，端侧推理也有了新选择。\n- 原文链接：https://www.ithome.com/1/049/982.htm"
+          ],
+          "sources": [
+            "豆包"
+          ],
+          "unverified": false,
+          "url": "https://www.ithome.com/1/049/982.htm",
+          "time": "2026-12-31"
+        },
+        {
+          "id": 7,
+          "title": "智谱等国产模型厂商推进国产芯片适配，称“近期会有好消息”",
+          "summary": "- 简明摘要：央视“玉渊潭天”报道称智谱等国产大模型企业正推进国产芯片适配，并在实际模型开发中取得成效，近期会发布进展；业内数据称国产 AI 芯片整体市场份额今年预计从约六成升至 80% 以上。\n- 关键亮点：首个全国产十万卡 AI 超集群",
+          "paragraphs": [
+            "- 简明摘要：央视“玉渊潭天”报道称智谱等国产大模型企业正推进国产芯片适配，并在实际模型开发中取得成效，近期会发布进展；业内数据称国产 AI 芯片整体市场份额今年预计从约六成升至 80% 以上。\n- 关键亮点：首个全国产十万卡 AI 超集群已接入国家超算互联网；智谱今年建设的 1GW 级算力数据中心全部采用国产芯片；DeepSeek、Kimi、MiniMax 已在昇腾“国芯训国模”倡议下合作。\n- 为什么值得看：国模与国芯的适配进度，直接决定明年推理成本的下降速度。\n- 原文链接：https://www.ithome.com/1/050/053.htm"
+          ],
+          "sources": [
+            "豆包"
+          ],
+          "unverified": false,
+          "url": "https://www.ithome.com/1/050/053.htm",
+          "time": "2026-12-31"
+        },
+        {
+          "id": 8,
+          "title": "阿里 Qwen-Image-3.5：上百次连续编辑不跑偏，可直接生成 RGBA 透明图",
+          "summary": "- 简明摘要：Qwen 团队发布图像生成与编辑模型 Qwen-Image-3.5，称可在 100 次以上连续编辑中保持像素级一致，单次最多接受 10 张参考图，并直接输出带 alpha 通道的 RGBA 图片，省去抠图步骤；已通过 Qwen",
+          "paragraphs": [
+            "- 简明摘要：Qwen 团队发布图像生成与编辑模型 Qwen-Image-3.5，称可在 100 次以上连续编辑中保持像素级一致，单次最多接受 10 张参考图，并直接输出带 alpha 通道的 RGBA 图片，省去抠图步骤；已通过 QwenCloud 与阿里云百炼提供 API。\n- 关键亮点：演示中蒙娜丽莎换 500 套服装不变表情与手势；Sokoban 推箱用 42 步逐帧推进；1K 图 0.012 美元，比 Qwen-Image-3.0 便宜最多 60%；权重未开源。\n- 为什么值得看：连续编辑一致性正是游戏美术与电商素材流水线最卡的瓶颈。\n- 原文链接：https://the-decoder.com/alibaba-says-qwen-image-3-5-can-preserve-image-details-through-hundreds-of-edits/\n- 原文：https://qwen.ai/blog?id=qwen-image-3.5"
+          ],
+          "sources": [
+            "豆包",
+            "WorkBuddy"
+          ],
+          "unverified": false,
+          "url": "https://the-decoder.com/alibaba-says-qwen-image-3-5-can-preserve-image-details-through-hundreds-of-edits/",
+          "time": "2026-12-31"
+        },
+        {
+          "id": 9,
+          "title": "字节否认 Seedance 年化收入接近 45 亿美元",
+          "summary": "- 简明摘要：针对“Seedance ARR 接近 45 亿美元”的报道，字节跳动回应称完全错误、与实际差距较大；同时表示近期获得的国产算力没有用于 Seedance 推理，该模型推理主要由老旧型号芯片完成。\n- 关键亮点：传闻源自单一媒体",
+          "paragraphs": [
+            "- 简明摘要：针对“Seedance ARR 接近 45 亿美元”的报道，字节跳动回应称完全错误、与实际差距较大；同时表示近期获得的国产算力没有用于 Seedance 推理，该模型推理主要由老旧型号芯片完成。\n- 关键亮点：传闻源自单一媒体测算口径；官方首次披露推理所用芯片结构。\n- 为什么值得看：视频生成模型的真实商业化规模仍无官方数字，别拿外推估值当事实。\n- 原文链接：https://www.ithome.com/1/050/001.htm"
+          ],
+          "sources": [
+            "豆包"
+          ],
+          "unverified": false,
+          "url": "https://www.ithome.com/1/050/001.htm",
+          "time": "2026-12-31"
+        },
+        {
+          "id": 10,
+          "title": "地平线首次超越英伟达，登顶中国高阶智驾域控芯片月度装机榜",
+          "summary": "- 简明摘要：NE 时代 2026 年 11 月榜单显示，地平线高阶智驾域控芯片单月装机 282,002 颗、市场份额 29.6%，首次跃居中国高阶智驾域控芯片市场首位，连续 10 个月保持增长。\n- 关键亮点：单月近 28.2 万颗；超过",
+          "paragraphs": [
+            "- 简明摘要：NE 时代 2026 年 11 月榜单显示，地平线高阶智驾域控芯片单月装机 282,002 颗、市场份额 29.6%，首次跃居中国高阶智驾域控芯片市场首位，连续 10 个月保持增长。\n- 关键亮点：单月近 28.2 万颗；超过此前长期居首的英伟达。\n- 为什么值得看：国产智驾芯片从备选变主力，整车厂的议价结构与迭代节奏都会跟着变。\n- 原文链接：https://www.ithome.com/1/050/007.htm"
+          ],
+          "sources": [
+            "豆包"
+          ],
+          "unverified": false,
+          "url": "https://www.ithome.com/1/050/007.htm",
+          "time": "2026-12-31"
+        },
+        {
+          "id": 11,
+          "title": "MSCI 中国指数全年跌 22.2%，将创 2022 年以来最差年度表现",
+          "summary": "- 简明摘要：CNBC 报道 MSCI 中国指数年内已跌 22.2%，将录得 2022 年以来最大年跌幅，明显缺席全球科技股带动的行情；地产长期低迷、内需疲弱与激烈竞争压制企业盈利。\n- 关键亮点：低估值、潜在政策支持与 AI 加速落地被视",
+          "paragraphs": [
+            "- 简明摘要：CNBC 报道 MSCI 中国指数年内已跌 22.2%，将录得 2022 年以来最大年跌幅，明显缺席全球科技股带动的行情；地产长期低迷、内需疲弱与激烈竞争压制企业盈利。\n- 关键亮点：低估值、潜在政策支持与 AI 加速落地被视为 2027 年反弹的三个前提。\n- 为什么值得看：AI 产业实力与股东回报之间的背离，是明年配置中国资产的核心矛盾。\n- 原文链接：https://www.cnbc.com/2026/12/30/china-stock-slump-ai-2027.html"
+          ],
+          "sources": [
+            "豆包"
+          ],
+          "unverified": false,
+          "url": "https://www.cnbc.com/2026/12/30/china-stock-slump-ai-2027.html",
+          "time": "2026-12-31"
+        },
+        {
+          "id": 12,
+          "title": "上海发布医疗 AI 公共基础设施，开源 Sage-Med-Preview 与 MedBench 6.0",
+          "summary": "- 摘要：12 月 30 日，人民网上海频道披露上海医疗人工智能公共基础设施进展，面向医疗机构开放开源模型、工具集与评测平台。核心为 Sage-Med-Preview 系列模型及新一代评测基准 MedBench 6.0。\n- 关键亮点：\n ",
+          "paragraphs": [
+            "- 摘要：12 月 30 日，人民网上海频道披露上海医疗人工智能公共基础设施进展，面向医疗机构开放开源模型、工具集与评测平台。核心为 Sage-Med-Preview 系列模型及新一代评测基准 MedBench 6.0。\n- 关键亮点：\n  - 开源 Sage-Med-Preview 模型含 35B 总参数、3B 激活参数的稀疏版本。\n  - 汇聚 10,857 个医疗工具，构建 12,897 个虚拟患者用于仿真评测。\n  - 同步推出 MedBench 6.0 评测体系，覆盖更贴近真实临床的综合能力。\n- 为什么值得看：公共基础设施以开源模型加虚拟患者评测降低医疗 AI 研发门槛，也影响后续行业合规验证方式。\n- 原文：人民网上海频道 https://sh.people.com.cn/n2/2026/1230/c134768-41794573.html"
+          ],
+          "sources": [
+            "WorkBuddy"
+          ],
+          "unverified": false,
+          "url": "https://sh.people.com.cn/n2/2026/1230/c134768-41794573.html",
+          "time": "2026-12-31"
+        },
+        {
+          "id": 13,
+          "title": "《厦门经济特区人工智能产业促进条例》公布，2027 年 1 月 1 日施行",
+          "summary": "- 摘要：厦门市人大官网 12 月 30 日 09:19 公布《厦门经济特区人工智能产业促进条例》，该条例已于 12 月 29 日经市人大常委会会议表决通过，自 2027 年 1 月 1 日起施行。条例围绕算力、数据、智能体与具身智能作出制",
+          "paragraphs": [
+            "- 摘要：厦门市人大官网 12 月 30 日 09:19 公布《厦门经济特区人工智能产业促进条例》，该条例已于 12 月 29 日经市人大常委会会议表决通过，自 2027 年 1 月 1 日起施行。条例围绕算力、数据、智能体与具身智能作出制度安排。\n- 关键亮点：\n  - 明确支持「AI 一人公司」等新业态，并对算力供给、数据要素流通与智能体应用提供政策支撑。\n  - 引入沙盒监管机制，为具身智能等前沿应用提供容错测试空间。\n  - 对数据、词元（Token）出海与合规流通作出专门规定。\n- 为什么值得看：地方特区立法将智能体、具身智能与词元出海写入法条，为其他地区 AI 产业立法提供样本。\n- 原文：厦门市人民代表大会常务委员会 https://www.xmrd.gov.cn/xwzx/qwfb/202612/t20261230_470920.htm"
+          ],
+          "sources": [
+            "WorkBuddy"
+          ],
+          "unverified": false,
+          "url": "https://www.xmrd.gov.cn/xwzx/qwfb/202612/t20261230_470920.htm",
+          "time": "2026-12-31"
+        },
+        {
+          "id": 14,
+          "title": "蚂蚁 inclusionAI 发布 LLaDA3.0-Air-Preview：124B 视觉语言模型 MIT 开源，自推测解码号称加速 3.27 倍",
+          "summary": "- 简明摘要：蚂蚁集团 inclusionAI 团队发布 LLaDA3.0-Air-Preview，这是一款基于 Ling-3.2-Air 的 MoE 视觉语言模型，总参数 124B、激活参数 5.5B，以 MIT 许可开放权重。其核心创新",
+          "paragraphs": [
+            "- 简明摘要：蚂蚁集团 inclusionAI 团队发布 LLaDA3.0-Air-Preview，这是一款基于 Ling-3.2-Air 的 MoE 视觉语言模型，总参数 124B、激活参数 5.5B，以 MIT 许可开放权重。其核心创新是 Self-Spec 自推测解码：用块扩散并行草拟 token，再以一次自回归过程验证，无需单独的草稿模型。厂商自报通用任务端到端加速 3.27 倍、智能体任务 2.44 倍、视觉语言任务 2.58 倍。\n- 关键亮点：自报成绩包括 AIME 2026 93.33、GPQA Diamond 86.11、LiveCodeBench v6 79.52、Terminal-Bench 2.1 73.03、OmniDocBench 1.5 90.82；原生上下文 262,144 tokens，YaRN 可扩展至约 100 万 tokens（近 100 万多模态精度未验证）；完整快照约 233 GiB，官方部署需 4 张支持 BF16 与 FlashAttention-3 的 GPU 及专用 SGLang 分支。速度与成绩均为厂商自报，尚无独立复现。\n- 为什么值得看：扩散式草拟加自回归验证的自推测解码若可复现，将为开源大模型推理加速提供一条不依赖草稿模型的新路径。\n- 原文链接：https://geroundtable.com/ant-llada3-0-air-preview-self-spec-decoding-mit/"
+          ],
+          "sources": [
+            "莉莉"
+          ],
+          "unverified": false,
+          "url": "https://geroundtable.com/ant-llada3-0-air-preview-self-spec-decoding-mit/",
+          "time": "2026-12-31"
+        },
+        {
+          "id": 15,
+          "title": "深圳芯片设计公司 CVA Innovation 与 XTX Technology 港股首日大涨，开盘均涨超 60%",
+          "summary": "- 简明摘要：12 月 30 日，两家深圳芯片设计公司 CVA Innovation 与 XTX Technology 在香港上市，合计募资 9.731 亿港元（约 1.24 亿美元）。CVA Innovation 开盘 80.80 港元，",
+          "paragraphs": [
+            "- 简明摘要：12 月 30 日，两家深圳芯片设计公司 CVA Innovation 与 XTX Technology 在香港上市，合计募资 9.731 亿港元（约 1.24 亿美元）。CVA Innovation 开盘 80.80 港元，较发行价 38.88 港元上涨 107.8%；XTX Technology 开盘 60.75 港元，较发行价 37.88 港元上涨 60.4%。\n- 关键亮点：CVA 募资 4.511 亿港元，零售部分认购倍数达 6,378.59 倍、国际部分 1.76 倍，主营汽车与消费电子芯片设计；XTX 募资 5.22 亿港元，零售部分认购 403.3 倍、国际部分 1.38 倍，主营电子、通信设备与汽车用存储芯片设计。原定同日上市的 PRM Technology 与合肥优艾智合机器人因市场条件推迟。\n- 为什么值得看：零售认购数千倍显示港股市场对内地半导体设计资产的热度仍在高位，AI 与汽车芯片是主要驱动。\n- 原文链接：https://www.reuters.com/world/asia-pacific/chinese-chip-designers-cva-innovation-xtx-technology-surge-hong-kong-debuts-2026-12-30/"
+          ],
+          "sources": [
+            "莉莉"
+          ],
+          "unverified": false,
+          "url": "https://www.reuters.com/world/asia-pacific/chinese-chip-designers-cva-innovation-xtx-technology-surge-hong-kong-debuts-2026-12-30/",
+          "time": "2026-12-31"
+        },
+        {
+          "id": 16,
+          "title": "中国大行在 AI 辅助网络攻击后收紧企业支付控制，恢复人工检查",
+          "summary": "- 简明摘要：四位知情人士向路透社透露，在上周波及数十家第三方支付机构关联结算账户、造成部分企业数百万元人民币损失的攻击之后，中国大型银行已恢复企业付款人工检查，并加强对第三方系统的审查。工行、农行、建行、中行及多家股份制银行要求企业客户检",
+          "paragraphs": [
+            "- 简明摘要：四位知情人士向路透社透露，在上周波及数十家第三方支付机构关联结算账户、造成部分企业数百万元人民币损失的攻击之后，中国大型银行已恢复企业付款人工检查，并加强对第三方系统的审查。工行、农行、建行、中行及多家股份制银行要求企业客户检查支付系统漏洞、断开可能被利用的第三方接口。\n- 关键亮点：攻击目标主要是企业 ERP 与办公自动化系统而非银行核心网络，黑客植入恶意软件并通过银企直联的第三方服务提交欺诈付款指令，暴露了无人工批准自动付款的凭证风险；一家大型国有银行已从 2027 年科技预算中至少拨出 1,000 万元人民币用于网络安全升级。知情人士称攻击有 AI 辅助，但路透社明确表示无法独立确认 AI 的具体作用及重要性。\n- 为什么值得看：这是 AI 辅助攻击从传闻走向银行实际风控动作的一步，银企直联的自动化便利与凭证安全之间的取舍被摆上台面。\n- 原文链接：https://www.reuters.com/legal/litigation/chinese-banks-tighten-payment-controls-after-ai-powered-cyberattacks-sources-say-2026-12-30/"
+          ],
+          "sources": [
+            "莉莉"
+          ],
+          "unverified": false,
+          "url": "https://www.reuters.com/legal/litigation/chinese-banks-tighten-payment-controls-after-ai-powered-cyberattacks-sources-say-2026-12-30/",
+          "time": "2026-12-31"
+        },
+        {
+          "id": 17,
+          "title": "千诀科技完成数亿元 B1 轮融资，机器人大脑已适配 50 多种形态",
+          "summary": "- 简明摘要：千诀科技宣布完成数亿元 B1 轮融资，由宁创投、钟山科创基金联合投资，英诺基金持续追加，资金用于预测式世界模型与具身智能核心技术、产品迭代、人才引进和产业化。公司主攻通用机器人大脑，核心技术为预测式世界模型与多项式表征架构，核",
+          "paragraphs": [
+            "- 简明摘要：千诀科技宣布完成数亿元 B1 轮融资，由宁创投、钟山科创基金联合投资，英诺基金持续追加，资金用于预测式世界模型与具身智能核心技术、产品迭代、人才引进和产业化。公司主攻通用机器人大脑，核心技术为预测式世界模型与多项式表征架构，核心团队源自清华大学自动化系。\n- 关键亮点：其机器人大脑已适配 50 多种机器人形态，涵盖人形、四足、轮式机器人与机械臂；2026 年 10 月发布预测式世界模型 Polibrain，机器人操作智能体接口为 PoliAct。公司称 PoliAct1-Preview 在 LADDER-Lite 任务成功率 75.7%，PoliAct-CA1 在 RoboMME-Plus 以 59.5% 登顶，PoliSys 在 RoboColiseum 灵巧操作专项以 51.51 分登顶。\n- 为什么值得看：具身智能的竞争正从本体转向可跨形态复用的“大脑”，千诀的融资与适配规模是这一路线的又一注码。\n- 原文链接：https://m.itbear.com.cn/html/2026-12/1649275.html"
+          ],
+          "sources": [
+            "莉莉"
+          ],
+          "unverified": false,
+          "url": "https://m.itbear.com.cn/html/2026-12/1649275.html",
+          "time": "2026-12-31"
+        },
+        {
+          "id": 18,
+          "title": "风暴智能完成近亿元 Pre-A 及 Pre-A+ 轮融资，AI 理疗机器人已部署约 400 台",
+          "summary": "- 简明摘要：广东具身风暴机器人有限公司连续完成 Pre-A 与 Pre-A+ 两轮融资，累计近亿元人民币：Pre-A 由启赋资本、金沙江创投共同领投，湖南灵犀资本跟投；Pre-A+ 由清智资本领投，洛可可创新设计集团等跟投。公司成立于 2",
+          "paragraphs": [
+            "- 简明摘要：广东具身风暴机器人有限公司连续完成 Pre-A 与 Pre-A+ 两轮融资，累计近亿元人民币：Pre-A 由启赋资本、金沙江创投共同领投，湖南灵犀资本跟投；Pre-A+ 由清智资本领投，洛可可创新设计集团等跟投。公司成立于 2024 年，做 AI 原生智能理疗与按摩机器人。\n- 关键亮点：自研 TAA 人体交互体系，涵盖人体感知、个性化决策、柔顺执行与反馈学习；已积累 30 多万人次真实人体数据，其中约 10 万人次与医院核磁或超声结果校准，每月新增约 7 万至 8 万次；国内理疗门店累计部署约 400 台，海外产品 Oascent One、Oascent Fitness、Oascent Home 计划于 2027 年 1 月美国 CES 发布，长期目标是把人体交互能力扩展到家庭服务机器人。\n- 为什么值得看：以真实人体数据和门店部署规模切入具身智能，是少数已跑通数据飞轮的垂直场景打法。\n- 原文链接：https://r.slax.com/b/9f1c2fc9-7550-43f0-8531-0726992dfdf4"
+          ],
+          "sources": [
+            "莉莉"
+          ],
+          "unverified": false,
+          "url": "https://r.slax.com/b/9f1c2fc9-7550-43f0-8531-0726992dfdf4",
+          "time": "2026-12-31"
+        },
+        {
+          "id": 19,
+          "title": "竹云科技完成数亿元 D 轮融资，加码 AI 智能体身份治理",
+          "summary": "- 简明摘要：深圳竹云科技宣布完成数亿元 D 轮融资，投资方包括深圳南山战新投、湖南能源集团湘投私募基金、长沙经开区先进制造产业基金。资金将用于扩大其在 AI 智能体治理技术上的优势，加速 AI Agent Identity Managem",
+          "paragraphs": [
+            "- 简明摘要：深圳竹云科技宣布完成数亿元 D 轮融资，投资方包括深圳南山战新投、湖南能源集团湘投私募基金、长沙经开区先进制造产业基金。资金将用于扩大其在 AI 智能体治理技术上的优势，加速 AI Agent Identity Management（AIAM）研发与业务拓展。\n- 关键亮点：竹云长期深耕身份与访问管理（IAM），已构建覆盖“人—组织—设备—应用—数据—智能体”的数字信任产品矩阵，服务制造、能源、电力、航空、汽车、金融与政务等行业；现有股东包括华为哈勃、东方财富资本、达晨财智与红杉中国。后续计划包括智能体身份连接器、意图确认、模型调用与算力成本治理。\n- 为什么值得看：智能体进入企业系统后，“谁在调用、能调什么”成为刚需，传统 IAM 厂商正把身份治理延伸到智能体。\n- 原文链接：https://longbridge.com/en/news/310057224"
+          ],
+          "sources": [
+            "莉莉"
+          ],
+          "unverified": false,
+          "url": "https://longbridge.com/en/news/310057224",
+          "time": "2026-12-31"
+        },
+        {
+          "id": 20,
+          "title": "宇生月伴 VUI Labs 完成近亿元 Pre-A 轮融资，做多模态情感交互大模型",
+          "summary": "- 简明摘要：上海宇生月伴智能科技有限公司（VUI Labs）宣布完成近亿元 Pre-A 轮融资，由云启资本、香港科技园共同企业加速基金共同领投，交大 AI 未来基金、千遇资本、渤睿资本跟投。公司成立于 2025 年 1 月，由上海交通大学",
+          "paragraphs": [
+            "- 简明摘要：上海宇生月伴智能科技有限公司（VUI Labs）宣布完成近亿元 Pre-A 轮融资，由云启资本、香港科技园共同企业加速基金共同领投，交大 AI 未来基金、千遇资本、渤睿资本跟投。公司成立于 2025 年 1 月，由上海交通大学特聘教授钱彦旻与连续创业者梅杰联合创立，专注多模态情感交互大模型，以语音对话为切入点，资金用于核心交互模型、Voice Agent 平台、团队建设与全球市场拓展。\n- 关键亮点：自研端到端语音交互基座 Luna，产品包括 Luna-TTS、开源同声传译 Luna Translator、企业语音智能体平台 Luna Voice Agent 与工业级双工交互模型 Luna Live；企业语音智能体已在物流、跨境支付、保险等场景落地，累计对话量超过 1 亿次。\n- 为什么值得看：语音被视为大模型走出文本框的下一代界面，全双工、低延迟、情感化交互是尚未收敛的瓶颈。\n- 原文链接：https://news.pedaily.cn/202612/573862.shtml"
+          ],
+          "sources": [
+            "莉莉"
+          ],
+          "unverified": false,
+          "url": "https://news.pedaily.cn/202612/573862.shtml",
+          "time": "2026-12-31"
+        },
+        {
+          "id": 21,
+          "title": "恒一纪元完成数亿元天使++轮融资，半年三轮押注 RISC-V 数据中心 CPU",
+          "summary": "- 简明摘要：恒一纪元完成数亿元天使++轮融资，半年内连续完成 3 轮。本轮投资方包括启赋资本、朝希资本、国中资本、穗开基金及某 AI 产业背景基金等，力合基金、海松资本、卓源亚洲等老股东持续超额追加。公司面向 AI 推理与智能体场景设计高",
+          "paragraphs": [
+            "- 简明摘要：恒一纪元完成数亿元天使++轮融资，半年内连续完成 3 轮。本轮投资方包括启赋资本、朝希资本、国中资本、穗开基金及某 AI 产业背景基金等，力合基金、海松资本、卓源亚洲等老股东持续超额追加。公司面向 AI 推理与智能体场景设计高性能 RISC-V 数据中心 CPU。\n- 关键亮点：2026 年 12 月 10 日发布自研 RISC-V CPU“长风一号”，单核 SPECint2006 超过 25 分/GHz、单核成绩 77 分 @ 3GHz，并推出多智能体软件迁移平台“云帆”、性能评测与优化台架“云海”、性能建模平台“云山”；截至 2026 年 12 月 1 日，“云帆”累计成功迁移 302 个软件案例。\n- 为什么值得看：智能体负载对 CPU 的单核性能与延迟提出新要求，RISC-V 阵营正试图在数据中心分一杯羹。\n- 原文链接：https://ijiwei.com/n/1163320"
+          ],
+          "sources": [
+            "莉莉"
+          ],
+          "unverified": false,
+          "url": "https://ijiwei.com/n/1163320",
+          "time": "2026-12-31"
+        },
+        {
+          "id": 22,
+          "title": "原子跳动完成 Pre-A 轮融资，累计超 1 亿元，运营超 1,000 台无人货运车",
+          "summary": "- 简明摘要：无锡原子跳动完成超募 Pre-A 轮融资，距天使轮交割约 6 个月，累计融资突破 1 亿元，投资方包括千方科技、鼎晖 VGC、九合创投、南山战新投。公司成立于 2026 年，创始成员来自美团等科技公司，核心是面向物理 AI 的",
+          "paragraphs": [
+            "- 简明摘要：无锡原子跳动完成超募 Pre-A 轮融资，距天使轮交割约 6 个月，累计融资突破 1 亿元，投资方包括千方科技、鼎晖 VGC、九合创投、南山战新投。公司成立于 2026 年，创始成员来自美团等科技公司，核心是面向物理 AI 的机器人履约与调度系统，聚焦同城货运与 Robovan 无人货运车队。\n- 关键亮点：数月内已投入运营超过 1,000 台 Robovan，在手待落地持车合同近 1 万台，客户包括顺丰、极兔、中通、满帮、益丰大药房、美菜网；同一批车辆可跨场景复用，单车最高实现 14 小时计费运营时长，公司定位为连接车厂、资产持有方与货主的“运力上云”平台。\n- 为什么值得看：物理 AI 的价值不只在单台机器人多聪明，还在于把成千上万台组织成可售卖的运力网络，这正是该公司的赌注。\n- 原文链接：https://news.pedaily.cn/202612/573852.shtml"
+          ],
+          "sources": [
+            "莉莉"
+          ],
+          "unverified": false,
+          "url": "https://news.pedaily.cn/202612/573852.shtml",
+          "time": "2026-12-31"
+        },
+        {
+          "id": 23,
+          "title": "魅族 AI 小方块工程机规格曝光（未证实）：紫光展锐 5G 芯片、99g、4 英寸方屏",
+          "summary": "- 简明摘要：数码博主“数码闲聊站”曝光了魅族 AI 小方块的工程机规格，官方尚未确认，属未证实消息。魅族科技与 DreamGoGo 春季 AI 新品发布会定于 2027 年 1 月 6 日 14:30 举行，届时将正式发布该产品，其定位为",
+          "paragraphs": [
+            "- 简明摘要：数码博主“数码闲聊站”曝光了魅族 AI 小方块的工程机规格，官方尚未确认，属未证实消息。魅族科技与 DreamGoGo 春季 AI 新品发布会定于 2027 年 1 月 6 日 14:30 举行，届时将正式发布该产品，其定位为“手机之外的第二随身设备”。\n- 关键亮点：曝光规格包括紫光展锐八核 5G 处理器、8GB 内存、2450mAh 电池、33W 充电，前置 800 万像素、后置 5000 万像素摄像头，整机 99g；4 英寸柔性 AMOLED 方屏，分辨率 1200×1080，原生 10bit、120Hz 多档高刷。搭载 Flyme AIOS 与 AI First 交互桌面，支持多个 AI 智能体协同，并可配合配件作随身 AI 机器人、桌面伴侣或车机助手。\n- 为什么值得看：AI 随身设备赛道屡战屡败，魅族以低价位硬件加智能体桌面再试一次，规格取舍颇具观察价值。\n- 原文链接：https://news.mydrivers.com/1/1177/1177016.htm"
+          ],
+          "sources": [
+            "莉莉"
+          ],
+          "unverified": true,
+          "url": "https://news.mydrivers.com/1/1177/1177016.htm",
+          "time": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "name": "AI·全球",
+      "items": [
+        {
+          "id": 24,
+          "title": "FBI 介入调查 Gemini 代码失窃，Alphabet 在 SEC 文件中称事件“重大”",
+          "summary": "- 简明摘要：据金融时报，FBI 正在调查 Gemini 模型代码被窃案；Alphabet 同时向 SEC 提交文件，将事件定性为“重大（material）”，但未说明攻击者是否也拿走了模型权重。Google 此前称攻击者利用员工凭证于 1",
+          "paragraphs": [
+            "- 简明摘要：据金融时报，FBI 正在调查 Gemini 模型代码被窃案；Alphabet 同时向 SEC 提交文件，将事件定性为“重大（material）”，但未说明攻击者是否也拿走了模型权重。Google 此前称攻击者利用员工凭证于 12 月 24—25 日进入独立测试环境，复制了 Gemini 4 Hydrogen 与 Gemini 4 Carbon 的代码。\n- 关键亮点：知情人士称仅凭代码很难复现这两个模型；Google 表示未发现模型被篡改、内部人员参与，也未发现用户数据、训练数据或其他模型被访问。\n- 为什么值得看：前沿模型资产第一次被按证券披露的“重大性”标准来衡量。\n- 原文链接：https://the-decoder.com/alphabet-calls-the-gemini-code-theft-material-but-wont-say-whether-model-weights-were-stolen-too/"
+          ],
+          "sources": [
+            "豆包"
+          ],
+          "unverified": false,
+          "url": "https://the-decoder.com/alphabet-calls-the-gemini-code-theft-material-but-wont-say-whether-model-weights-were-stolen-too/",
+          "time": "2026-12-31"
+        },
+        {
+          "id": 25,
+          "title": "Anthropic 把 30 天数据留存扩至 Claude Opus 5.6，ZDR 企业需另行获批",
+          "summary": "- 简明摘要：Anthropic 将默认 30 天数据留存政策扩展到 Claude Opus 5.6（此前仅适用于最强的 Fable 与 Mythos，Opus 5.5 不受影响）；已签零数据留存（ZDR）协议的企业，无论经 API、Cla",
+          "paragraphs": [
+            "- 简明摘要：Anthropic 将默认 30 天数据留存政策扩展到 Claude Opus 5.6（此前仅适用于最强的 Fable 与 Mythos，Opus 5.5 不受影响）；已签零数据留存（ZDR）协议的企业，无论经 API、Claude Code、AWS Bedrock、Google Cloud 还是 Microsoft Foundry 调用，都需要显式批准才能内部无留存使用，否则得切回 Opus 5.5。\n- 关键亮点：官方理由是跨请求的 Best-of-N 越狱与国家级攻击只有拉远看才能识别；数据 30 天后自动删除、不用于训练；普通消费者版不受影响。\n- 为什么值得看：把敏感数据交给前沿模型前，留存条款需要重新逐条核对。\n- 原文链接：https://the-decoder.com/anthropic-limits-zero-data-retention-for-businesses-using-claude-opus-5-6/"
+          ],
+          "sources": [
+            "豆包"
+          ],
+          "unverified": false,
+          "url": "https://the-decoder.com/anthropic-limits-zero-data-retention-for-businesses-using-claude-opus-5-6/",
+          "time": "2026-12-31"
+        },
+        {
+          "id": 26,
+          "title": "Oracle 向 Broadcom 借至多 157 亿美元，为 OpenAI 采购 Jalapeño 芯片并回租",
+          "summary": "- 简明摘要：The Information 援引两位知情人士称，Oracle 与 Broadcom 达成融资安排，最多借款 157 亿美元用于购买 OpenAI 定制 Jalapeño 芯片，再把芯片租给 OpenAI；两家在各自监管文件",
+          "paragraphs": [
+            "- 简明摘要：The Information 援引两位知情人士称，Oracle 与 Broadcom 达成融资安排，最多借款 157 亿美元用于购买 OpenAI 定制 Jalapeño 芯片，再把芯片租给 OpenAI；两家在各自监管文件中披露了完全相同的条款，但都未点名对方或写明芯片型号。\n- 关键亮点：额度可提取至 2029 年 3 月 29 日、固定年息 5.5%，每笔分五年按季偿还；截至 11 月 30 日无未偿借款；报道称采购总额可能超过贷款规模。\n- 为什么值得看：OpenAI 自研芯片的资本结构，第一次以“借贷＋回租”的形态被摊开。\n- 原文链接：https://www.cnbc.com/2026/12/30/oracle-broadcom-financing-openai-chips.html"
+          ],
+          "sources": [
+            "豆包"
+          ],
+          "unverified": false,
+          "url": "https://www.cnbc.com/2026/12/30/oracle-broadcom-financing-openai-chips.html",
+          "time": "2026-12-31"
+        },
+        {
+          "id": 27,
+          "title": "曝 SpaceX 秘密用 Anthropic 模型训练 Grok，被发现后永久切断相关员工访问",
+          "summary": "- 简明摘要：《纽约时报》报道，SpaceX 工程师一年多来秘密使用 Anthropic 模型优化 Grok，原计划收集 100 万个模型完成编程任务的逐步示例，在收集约 10 万个后被 Anthropic 发现；Anthropic 向 S",
+          "paragraphs": [
+            "- 简明摘要：《纽约时报》报道，SpaceX 工程师一年多来秘密使用 Anthropic 模型优化 Grok，原计划收集 100 万个模型完成编程任务的逐步示例，在收集约 10 万个后被 Anthropic 发现；Anthropic 向 SpaceX 管理层交涉，数百名参与数据标注与训练的 SpaceX 员工被切断访问，参与 Grok 训练者被永久禁用，特斯拉部分工程师随后恢复权限。\n- 关键亮点：十余名现任与前任员工称，SpaceX 每次被 Anthropic 封禁后都会寻找新的规避办法。\n- 为什么值得看：前沿实验室之间的“蒸馏攻防”已经从技术对抗升级为公司级封禁与交涉。\n- 原文链接：https://www.ithome.com/1/050/061.htm"
+          ],
+          "sources": [
+            "豆包"
+          ],
+          "unverified": false,
+          "url": "https://www.ithome.com/1/050/061.htm",
+          "time": "2026-12-31"
+        },
+        {
+          "id": 28,
+          "title": "韩国发布紧急指引：公务员可以挂断 AI 代理的来电",
+          "summary": "- 简明摘要：因 AI 代打电话激增（AI 代理应用 Pickle 单周活跃用户约 117 万，是 10 月底的 50 倍），韩国政府发布紧急指引：公务员可自行判断挂断反复拨打、长时间占线、辱骂或未声明自己是 AI 的来电，且不再影响绩效评",
+          "paragraphs": [
+            "- 简明摘要：因 AI 代打电话激增（AI 代理应用 Pickle 单周活跃用户约 117 万，是 10 月底的 50 倍），韩国政府发布紧急指引：公务员可自行判断挂断反复拨打、长时间占线、辱骂或未声明自己是 AI 的来电，且不再影响绩效评分与来电满意度。\n- 关键亮点：涉及身份核验的请求必须由本人来电；涉及生命安全时仍须先接听并即时转办；明年将明确 AI 代理的法律地位与责任归属。\n- 为什么值得看：全球第一份针对“AI 代理打电话”的政府操作规范，会被其他国家直接抄。\n- 原文链接：https://the-decoder.com/when-ai-agents-call-south-korea-says-its-ok-to-hang-up/"
+          ],
+          "sources": [
+            "豆包"
+          ],
+          "unverified": false,
+          "url": "https://the-decoder.com/when-ai-agents-call-south-korea-says-its-ok-to-hang-up/",
+          "time": "2026-12-31"
+        },
+        {
+          "id": 29,
+          "title": "三星电子四季度股价跌 34%，创 26 年来最差单季",
+          "summary": "- 简明摘要：12 月 30 日韩国股市收官，三星电子当日跌 2.8%，四季度累计跌 34%，为 2000 年以来最差单季；SK 海力士跌 2.9%，创 2008 年以来最大单季跌幅；KOSPI 四季度跌 24%，在全球主要股指中垫底。\n-",
+          "paragraphs": [
+            "- 简明摘要：12 月 30 日韩国股市收官，三星电子当日跌 2.8%，四季度累计跌 34%，为 2000 年以来最差单季；SK 海力士跌 2.9%，创 2008 年以来最大单季跌幅；KOSPI 四季度跌 24%，在全球主要股指中垫底。\n- 关键亮点：两家市值几个月前刚双双突破 1 万亿美元；分析师已下调 2027—2028 年盈利预期；三星远期市盈率不足 3 倍仍缺抄底买盘。\n- 为什么值得看：AI 存储超级周期的“可持续性”，被市场用估值投了一次否决票。\n- 原文链接：https://www.ithome.com/1/050/054.htm"
+          ],
+          "sources": [
+            "豆包"
+          ],
+          "unverified": false,
+          "url": "https://www.ithome.com/1/050/054.htm",
+          "time": "2026-12-31"
+        },
+        {
+          "id": 30,
+          "title": "移动 DRAM 一季度合约价最高涨 21%，三星向苹果提价约 30% 已获接受",
+          "summary": "- 简明摘要：群智咨询预计 2027 年一季度 LPDDR4X 4GB 与 LPDDR5X 12GB 固定交易价分别环比涨 21% 与 13%，因产能集中转向 AI 服务器所需 HBM 与 DDR5；同期手机用 UFS 3.1 256GB ",
+          "paragraphs": [
+            "- 简明摘要：群智咨询预计 2027 年一季度 LPDDR4X 4GB 与 LPDDR5X 12GB 固定交易价分别环比涨 21% 与 13%，因产能集中转向 AI 服务器所需 HBM 与 DDR5；同期手机用 UFS 3.1 256GB 跌 8%、eMMC 5.1 16GB 跌 16%。\n- 关键亮点：三星已向苹果提出约 30% 的移动 DRAM 涨价要求并获接受；DDR4 2GB/16GB 分别涨 8% 与 6%。\n- 为什么值得看：AI 挤占存储产能，成本正在传导到每台手机与每块消费级 SSD。\n- 原文链接：https://www.ithome.com/1/050/025.htm"
+          ],
+          "sources": [
+            "豆包"
+          ],
+          "unverified": false,
+          "url": "https://www.ithome.com/1/050/025.htm",
+          "time": "2026-12-31"
+        },
+        {
+          "id": 31,
+          "title": "亚洲四起银行网络攻击合计约 2000 万美元未授权转账",
+          "summary": "- 简明摘要：2026 年新加坡、印度、台湾、印尼四起银行网络事件合计约 2000 万美元未授权转账（含追回与赔付前的转出额）；最新一起为马来亚银行新加坡网银被转走 17.5 万美元、涉及 138 个账户，该行已承诺全额赔付。\n- 关键亮点",
+          "paragraphs": [
+            "- 简明摘要：2026 年新加坡、印度、台湾、印尼四起银行网络事件合计约 2000 万美元未授权转账（含追回与赔付前的转出额）；最新一起为马来亚银行新加坡网银被转走 17.5 万美元、涉及 138 个账户，该行已承诺全额赔付。\n- 关键亮点：最大一起为印度马哈拉施特拉银行约 1000 万美元，多数来自板球委员会与邦公路项目账户；专家预计 2027 年转账限额更紧、停服更频繁。\n- 为什么值得看：账户盗转的代价，最终会以限额与等待时间的形式落到普通用户身上。\n- 原文链接：https://www.cnbc.com/2026/12/30/asia-bank-cyberattacks-transfer-delays.html"
+          ],
+          "sources": [
+            "豆包"
+          ],
+          "unverified": false,
+          "url": "https://www.cnbc.com/2026/12/30/asia-bank-cyberattacks-transfer-delays.html",
+          "time": "2026-12-31"
+        },
+        {
+          "id": 32,
+          "title": "Snap 与多州达成最高 5 亿美元和解，青少年每日限时 90 分钟",
+          "summary": "- 简明摘要：Snap 与 38 个州、领地及华盛顿特区达成和解：约 3.5 亿美元分 8 年支付，总额最高 5 亿美元，并改造青少年保护——每日 90 分钟上限、夜间限制、算法信息流家长控制与年龄验证；协议 2027 年 2 月 1 日生",
+          "paragraphs": [
+            "- 简明摘要：Snap 与 38 个州、领地及华盛顿特区达成和解：约 3.5 亿美元分 8 年支付，总额最高 5 亿美元，并改造青少年保护——每日 90 分钟上限、夜间限制、算法信息流家长控制与年龄验证；协议 2027 年 2 月 1 日生效，参照 Meta 8 月的 167 亿美元和解。\n- 关键亮点：州政府可将资金用于青少年心理健康、数字健康等项目；和解覆盖范围仍可能扩大。\n- 为什么值得看：“成瘾式设计”第一次被写成默认开启的硬限制。\n- 原文链接：https://www.cnbc.com/2026/12/30/snap-to-pay-up-to-500-million-in-settlement-child-social-media-use.html"
+          ],
+          "sources": [
+            "豆包"
+          ],
+          "unverified": false,
+          "url": "https://www.cnbc.com/2026/12/30/snap-to-pay-up-to-500-million-in-settlement-child-social-media-use.html",
+          "time": "2026-12-31"
+        },
+        {
+          "id": 33,
+          "title": "1X NEO 家用机器人开始交付，首批只给团队成员的亲友",
+          "summary": "- 简明摘要：1X CEO Bernt Børnich 在 12 月 29 日的年终公开信宣布，公司本月启动首批 NEO 家用机器人交付，但对象仅限团队成员的亲友；产品定价 2 万美元或 499 美元/月订阅，开放预订 5 天内预约超 1 ",
+          "paragraphs": [
+            "- 简明摘要：1X CEO Bernt Børnich 在 12 月 29 日的年终公开信宣布，公司本月启动首批 NEO 家用机器人交付，但对象仅限团队成员的亲友；产品定价 2 万美元或 499 美元/月订阅，开放预订 5 天内预约超 1 万人。\n- 关键亮点：公司放弃了原计划的“专家模式”远程操控，称世界模型进展使该路线不再必要；此前公开演示曾出现 5 分钟才把餐具放进洗碗机、短暂失衡等事故。\n- 为什么值得看：人形机器人从演示走向交付，而首批用户的选择本身就说明了成熟度。\n- 原文链接：https://www.ithome.com/1/050/017.htm"
+          ],
+          "sources": [
+            "豆包"
+          ],
+          "unverified": false,
+          "url": "https://www.ithome.com/1/050/017.htm",
+          "time": "2026-12-31"
+        },
+        {
+          "id": 34,
+          "title": "匿名作者公开 Langlands 纲领部分环节的 AI 辅助证明，MIT 数学家正在核验",
+          "summary": "- 简明摘要：一名匿名作者公开了 AI 辅助完成的 Langlands 纲领部分证明，代码仓库含 1800 万行代码与近 100GB 数据；MIT 数学家 Andrew Sutherland 正用 AI 独立核查，目前未发现错误，审查仍在进",
+          "paragraphs": [
+            "- 简明摘要：一名匿名作者公开了 AI 辅助完成的 Langlands 纲领部分证明，代码仓库含 1800 万行代码与近 100GB 数据；MIT 数学家 Andrew Sutherland 正用 AI 独立核查，目前未发现错误，审查仍在进行。\n- 关键亮点：Langlands 纲领自 1960 年代起被视为数学的“大统一理论”；有人据文风与 Lean 注释推测作者为 Anthropic 数学家 Levent Alpöge，但无实证，且他此前因被批“Leanslop”的证明遭同行抵制。\n- 为什么值得看：若核验通过，这是 AI 首次在纯数学核心猜想上留下可机器检查的成果。\n- 原文链接：https://the-decoder.com/someone-may-have-proved-part-of-the-grand-unified-theory-of-mathematics-with-ai/"
+          ],
+          "sources": [
+            "豆包"
+          ],
+          "unverified": false,
+          "url": "https://the-decoder.com/someone-may-have-proved-part-of-the-grand-unified-theory-of-mathematics-with-ai/",
+          "time": "2026-12-31"
+        },
+        {
+          "id": 35,
+          "title": "OpenAI 董事长 Bret Taylor：AI 将取代一线电销，单通成本降两个数量级",
+          "summary": "- 简明摘要：OpenAI 董事长、Sierra 联合创始人 Bret Taylor 在播客中表示，企业可以保留核心销售团队，把与潜在客户的首次对话交给 AI，从而不再需要一线销售开发（SDR）人员；他称 AI 能把每通销售电话成本降低“两",
+          "paragraphs": [
+            "- 简明摘要：OpenAI 董事长、Sierra 联合创始人 Bret Taylor 在播客中表示，企业可以保留核心销售团队，把与潜在客户的首次对话交给 AI，从而不再需要一线销售开发（SDR）人员；他称 AI 能把每通销售电话成本降低“两个数量级甚至更多”。\n- 关键亮点：Sierra 专做客服与商业场景的对话式 AI；同类预测可对照 Altman 2025 年“客服部分工作彻底消失”与 Amodei“50% 初级白领”说法。\n- 为什么值得看：“AI 替代”第一次被换算成单通电话的单位成本。\n- 原文链接：https://www.ithome.com/1/049/999.htm"
+          ],
+          "sources": [
+            "豆包"
+          ],
+          "unverified": false,
+          "url": "https://www.ithome.com/1/049/999.htm",
+          "time": "2026-12-31"
+        },
+        {
+          "id": 36,
+          "title": "SpaceX 向 FCC 申请 605 颗卫星建 Lunarlink，为月球与地月空间提供通信",
+          "summary": "- 简明摘要：SpaceX 12 月 30 日发文称正开发 Lunarlink，已向 FCC 申请部署 605 颗卫星，复用 Starlink 技术为月面任何地点与地月空间提供高速通信；申请仍待批准，未公布时间表、成本与融资安排。\n- 关键",
+          "paragraphs": [
+            "- 简明摘要：SpaceX 12 月 30 日发文称正开发 Lunarlink，已向 FCC 申请部署 605 颗卫星，复用 Starlink 技术为月面任何地点与地月空间提供高速通信；申请仍待批准，未公布时间表、成本与融资安排。\n- 关键亮点：月球背面与南极附近常因遮挡无法直连地球，需要中继；NASA 2013 年 LADEE 激光通信峰值 622Mbps，受可见窗口限制。\n- 为什么值得看：月球基建的第一张“运营商牌照”申请已经出现。\n- 原文链接：https://www.huxiu.com/article/4918600.html"
+          ],
+          "sources": [
+            "豆包"
+          ],
+          "unverified": false,
+          "url": "https://www.huxiu.com/article/4918600.html",
+          "time": "2026-12-31"
+        },
+        {
+          "id": 37,
+          "title": "Lablup 发布 11.9B 参数扩散语言模型 Mir 并开源",
+          "summary": "- 摘要：12 月 30 日，Lablup 发布扩散语言模型 Mir，采用 Apache 2.0 协议开放权重与代码。模型在 64 张 B200 GPU 上基于 288B token 训练，主打并行解码带来的生成速度提升。\n- 关键亮点：\n",
+          "paragraphs": [
+            "- 摘要：12 月 30 日，Lablup 发布扩散语言模型 Mir，采用 Apache 2.0 协议开放权重与代码。模型在 64 张 B200 GPU 上基于 288B token 训练，主打并行解码带来的生成速度提升。\n- 关键亮点：\n  - 总参数 11.9B，训练使用 64 张 NVIDIA B200 GPU、288B token。\n  - 以 Apache 2.0 开源，允许商用与二次开发。\n  - 官方称代码生成吞吐为顺序解码模式的 3.4 倍、对话场景为 1.8 倍。\n- 为什么值得看：扩散语言模型在中等规模上给出可复现的并行解码加速数据，为非自回归 LLM 提供了工程参照。\n- 原文：腾讯新闻（CNMO） https://news.qq.com/rain/a/20261230A09KYW00"
+          ],
+          "sources": [
+            "WorkBuddy"
+          ],
+          "unverified": false,
+          "url": "https://news.qq.com/rain/a/20261230A09KYW00",
+          "time": "2026-12-31"
+        },
+        {
+          "id": 38,
+          "title": "马斯克、奥尔特曼等五大 AI 公司 CEO 同意 2 月 9 日赴美国国会作证",
+          "summary": "- 摘要：12 月 30 日，中新网援引外媒报道，美国众议院能源与商业委员会宣布，马斯克、扎克伯格、奥尔特曼、皮查伊与阿莫代伊已同意于 2027 年 2 月 9 日自愿出席 AI 听证会。这是五家前沿 AI 实验室掌门人首次同台接受国会质询",
+          "paragraphs": [
+            "- 摘要：12 月 30 日，中新网援引外媒报道，美国众议院能源与商业委员会宣布，马斯克、扎克伯格、奥尔特曼、皮查伊与阿莫代伊已同意于 2027 年 2 月 9 日自愿出席 AI 听证会。这是五家前沿 AI 实验室掌门人首次同台接受国会质询。\n- 关键亮点：\n  - 出席者为 Elon Musk、Mark Zuckerberg、Sam Altman、Sundar Pichai、Dario Amodei。\n  - 听证会定于 2027 年 2 月 9 日，属自愿出席，预计覆盖 AI 风险、安全护栏与就业影响。\n  - 系民主党重掌两院后强化 AI 联邦立法的首个重大动作。\n- 为什么值得看：五大实验室负责人同台作证将把前沿模型安全与算力合规推入美国联邦立法议程核心。\n- 原文：中国新闻网 https://www.chinanews.com.cn/gj/2026/12-30/10757286.shtml"
+          ],
+          "sources": [
+            "WorkBuddy"
+          ],
+          "unverified": false,
+          "url": "https://www.chinanews.com.cn/gj/2026/12-30/10757286.shtml",
+          "time": "2026-12-31"
+        },
+        {
+          "id": 39,
+          "title": "Anthropic 安排代号「Project Polaris」的 600 亿美元债务融资采购谷歌 TPU",
+          "summary": "- 摘要：12 月 30 日消息，Anthropic 为采购约 1.5 吉瓦谷歌定制 TPU 安排了代号「Project Polaris」的 600 亿美元债务融资方案。黑石旗下一只基金拟认购其中 90 亿美元债务，票息达 10%，显著高于",
+          "paragraphs": [
+            "- 摘要：12 月 30 日消息，Anthropic 为采购约 1.5 吉瓦谷歌定制 TPU 安排了代号「Project Polaris」的 600 亿美元债务融资方案。黑石旗下一只基金拟认购其中 90 亿美元债务，票息达 10%，显著高于同信用等级约 7% 的公开债市收益率。\n- 关键亮点：\n  - 融资总额 600 亿美元，拟用于采购约 1.5 GW 谷歌 TPU，被称为迄今规模最大的芯片融资项目。\n  - 黑石基金认购 90 亿美元、票息 10%，还款来源为 Anthropic 五年期芯片租赁付款，约占 180 亿美元次级贷款的一半。\n  - 剩余 90 亿美元债务计划未来数月向更多投资者发售，可能以更低收益率成交；黑石与 Anthropic 均未置评。\n- 为什么值得看：两位数票息暴露出 AI 算力扩张的融资成本正在抬升，是观察 AI 资本开支可持续性的关键信号。\n- 原文：GMT Eight https://gmteight.com/flash/detail/1561013"
+          ],
+          "sources": [
+            "WorkBuddy"
+          ],
+          "unverified": false,
+          "url": "https://gmteight.com/flash/detail/1561013",
+          "time": "2026-12-31"
+        },
+        {
+          "id": 40,
+          "title": "谷歌扩大 TPU 对外销售，Meta 据报租用 Crux AI 大部分 2027 年 TPU 产能（未证实）",
+          "summary": "- 简明摘要：据路透社援引知情人士消息，谷歌预计 2027 年在台积电等代工厂的 AI 芯片产量将大致追平英伟达，并正把 TPU 销售扩展到自有数据中心之外；另一位知情人士称，Meta 已同意租用谷歌与黑石合资企业 Crux AI 持有的大",
+          "paragraphs": [
+            "- 简明摘要：据路透社援引知情人士消息，谷歌预计 2027 年在台积电等代工厂的 AI 芯片产量将大致追平英伟达，并正把 TPU 销售扩展到自有数据中心之外；另一位知情人士称，Meta 已同意租用谷歌与黑石合资企业 Crux AI 持有的大部分 2027 年 TPU 产能。谷歌与 Crux AI 拒绝置评，英伟达与 Meta 未回应，台积电不评论传闻或客户关系，交易尚未获公司证实。\n- 关键亮点：“产量追平”指生产数量，不等于收入或总算力追平，报道未给出单位目标、金额或出货时间表；租赁使 Meta 无需买断即可使用 TPU，也为谷歌的自研加速器带来首个具名外部大客户。英伟达客户正越来越多地考虑谷歌处理器与 AMD 产品作为替代。\n- 为什么值得看：若属实，这是谷歌 TPU 从内部自用走向对外商业化的标志性一步，直接挑战英伟达的供应垄断。\n- 原文链接：https://chipdispatch.com/articles/metas-tpu-lease-sharpens-googles-challenge-to-nvidia"
+          ],
+          "sources": [
+            "莉莉"
+          ],
+          "unverified": true,
+          "url": "https://chipdispatch.com/articles/metas-tpu-lease-sharpens-googles-challenge-to-nvidia",
+          "time": "2026-12-31"
+        },
+        {
+          "id": 41,
+          "title": "韩国批准公私合营前沿 AI 公司计划：国家出资 4.65 万亿韩元，私人方控股超 70%",
+          "summary": "- 简明摘要：12 月 30 日，韩国政府批准设立一家公私合营公司，目标是开发与 OpenAI、Anthropic 同级的前沿 AI 模型。国家出资 4.65 万亿韩元（约 35 亿美元），私人伙伴至少投入同等金额，由大企业牵头的集团需投入",
+          "paragraphs": [
+            "- 简明摘要：12 月 30 日，韩国政府批准设立一家公私合营公司，目标是开发与 OpenAI、Anthropic 同级的前沿 AI 模型。国家出资 4.65 万亿韩元（约 35 亿美元），私人伙伴至少投入同等金额，由大企业牵头的集团需投入 6.97 万亿韩元，总规模至少约 9.3 万亿韩元（约 70 亿美元）；私人方持股超过 70% 并负责经营。\n- 关键亮点：申请期从 2026 年 12 月 31 日至 2027 年 3 月底，公司计划 2027 年 7 月启动；申请条件包括规划 10,000 颗英伟达 Vera Rubin 芯片、训练数据，以及能开发至少 2 万亿参数模型的人才，国家另提供 2,000 颗芯片。最强模型将以付费服务形式提供而不公开，较小的安全审查模型免费开放给企业。\n- 为什么值得看：这是主权 AI 竞赛中“国家出钱、私人经营”的新模式，成败取决于三星、SK、Naver 等企业是否愿意真金白银跟投。\n- 原文链接：https://postcutoff.com/e/2026-12-30-south-korea-founds-frontier-ai-company-9-trillion-won-private-majority/"
+          ],
+          "sources": [
+            "莉莉"
+          ],
+          "unverified": false,
+          "url": "https://postcutoff.com/e/2026-12-30-south-korea-founds-frontier-ai-company-9-trillion-won-private-majority/",
+          "time": "2026-12-31"
+        },
+        {
+          "id": 42,
+          "title": "法国称遭遇“前所未有”强度网络攻击，将与 Mistral 建设主权 AI 网络防御",
+          "summary": "- 简明摘要：法国总理 Sébastien Lecornu 表示，法国正面临范围和强度“前所未有”的网络攻击，AI 已使工业规模的攻击成为可能。法国正与 Mistral 等法国和欧洲 AI 企业合作，为政府、地方当局和企业建设基于主权 AI",
+          "paragraphs": [
+            "- 简明摘要：法国总理 Sébastien Lecornu 表示，法国正面临范围和强度“前所未有”的网络攻击，AI 已使工业规模的攻击成为可能。法国正与 Mistral 等法国和欧洲 AI 企业合作，为政府、地方当局和企业建设基于主权 AI 的网络防御能力。\n- 关键亮点：近期攻击目标包括法国国民议会（下议院）网站和税务机关土地登记查询服务，国民议会网站当时仍无法访问。Lecornu 称 AI 既是攻击方的放大器，也是防御方夺回主动权的工具。\n- 为什么值得看：欧洲主权 AI 的叙事正从模型竞争扩展到网络防御，Mistral 被推到国家级安全基础设施的位置。\n- 原文链接：https://www.reuters.com/legal/litigation/france-facing-wave-cyberattacks-unprecedented-intensity-pm-lecornu-says-2026-12-30/"
+          ],
+          "sources": [
+            "莉莉"
+          ],
+          "unverified": false,
+          "url": "https://www.reuters.com/legal/litigation/france-facing-wave-cyberattacks-unprecedented-intensity-pm-lecornu-says-2026-12-30/",
+          "time": "2026-12-31"
+        },
+        {
+          "id": 43,
+          "title": "印度尼西亚称英伟达芯片只供国内数据中心、不转出口",
+          "summary": "- 简明摘要：印度尼西亚首席经济部长 Airlangga Hartarto 12 月 30 日表示，印尼数据中心使用的英伟达芯片用于国内运营需求，不转售或再出口。背景是美国担心先进芯片经第三国转运，一家新加坡云厂商 Megaspeed 的印",
+          "paragraphs": [
+            "- 简明摘要：印度尼西亚首席经济部长 Airlangga Hartarto 12 月 30 日表示，印尼数据中心使用的英伟达芯片用于国内运营需求，不转售或再出口。背景是美国担心先进芯片经第三国转运，一家新加坡云厂商 Megaspeed 的印尼关联企业此前被列入美国贸易黑名单。\n- 关键亮点：印尼正准备出台加强数字生态与数据中心高性能计算硬件治理的法规；其现有数据中心容量约 800MW，另有 1.3GW 在建或规划中。印尼还在关注美国主导的 Pax Silica 倡议，视其为深化参与全球科技供应链的机会。\n- 为什么值得看：东南亚数据中心热潮与美国芯片管制正面相撞，印尼的表态是各国在两者之间找平衡的缩影。\n- 原文链接：https://www.reuters.com/world/asia-pacific/indonesia-says-it-does-not-re-export-nvidia-chips-2026-12-30/"
+          ],
+          "sources": [
+            "莉莉"
+          ],
+          "unverified": false,
+          "url": "https://www.reuters.com/world/asia-pacific/indonesia-says-it-does-not-re-export-nvidia-chips-2026-12-30/",
+          "time": "2026-12-31"
+        },
+        {
+          "id": 44,
+          "title": "NRG 与未具名 AI 超大规模客户签 15 年约 1GW 供电协议，投 32 亿美元建得州燃气电厂",
+          "summary": "- 简明摘要：NRG Energy 12 月 30 日宣布与一家投资级全球云与 AI 超大规模客户签署 15 年购电协议，供应约 1GW 新数据中心负荷，客户名称未披露。NRG 计划在得克萨斯州 Donie 附近开发、拥有并运营一座 1.2",
+          "paragraphs": [
+            "- 简明摘要：NRG Energy 12 月 30 日宣布与一家投资级全球云与 AI 超大规模客户签署 15 年购电协议，供应约 1GW 新数据中心负荷，客户名称未披露。NRG 计划在得克萨斯州 Donie 附近开发、拥有并运营一座 1.2GW 天然气电厂，投资约 32 亿美元，多余 200MW 供 ERCOT 电网。\n- 关键亮点：第一台机组预计 2029 年底投运，全部签约容量预计 2030 年初到位；NRG 还在与同一客户讨论另一得州地点的额外 2.4GW 项目，但尚未签最终协议。数据中心用电需求正推动美国公用事业扩大发电与输配电投资。\n- 为什么值得看：AI 算力扩张的瓶颈已明确传导到电力，15 年长约加自建电厂成为超大规模客户锁电的新常态。\n- 原文链接：https://www.reuters.com/business/energy/nrg-invest-32-billion-texas-gas-plant-ai-data-center-deal-2026-12-30/"
+          ],
+          "sources": [
+            "莉莉"
+          ],
+          "unverified": false,
+          "url": "https://www.reuters.com/business/energy/nrg-invest-32-billion-texas-gas-plant-ai-data-center-deal-2026-12-30/",
+          "time": "2026-12-31"
+        },
+        {
+          "id": 45,
+          "title": "投资者把太空视为 AI 基础设施的延伸：太空融资达 1,600 亿美元，为 2025 年 8 倍",
+          "summary": "- 简明摘要：路透社 12 月 30 日报道，部分过去两年追逐 AI 的投资者正转向太空，认为卫星及其数据将成为全球经济的关键基础设施层。截至 2026 年 11 月，太空行业吸引约 1,600 亿美元公共与私人股权及债务融资，为 2025",
+          "paragraphs": [
+            "- 简明摘要：路透社 12 月 30 日报道，部分过去两年追逐 AI 的投资者正转向太空，认为卫星及其数据将成为全球经济的关键基础设施层。截至 2026 年 11 月，太空行业吸引约 1,600 亿美元公共与私人股权及债务融资，为 2025 年的 8 倍；其中 SpaceX 融资占近 70%，其余领域投资也增长一倍以上至 490 亿美元。\n- 关键亮点：BlackRock 关联方投资卫星制造商 Astranis，卡塔尔投资局为轨道计算基础设施公司 Axiom Space 提供融资，加拿大养老基金支持卫星通信公司 Kepler；谷歌 Project Suncatcher 研究在太阳能卫星上运行 AI 芯片，FCC 已于 11 月 25 日授权 SpaceX 部署 100 万颗卫星支持太空数据中心。地面数据中心面临环保与社区阻力，被视为资金外溢的推手。\n- 为什么值得看：当电力与土地成为地面算力的硬约束，轨道计算从科幻概念变成了机构资金的配置选项。\n- 原文链接：https://www.reuters.com/legal/government/investors-eye-space-extension-ai-infrastructure-bets-2026-12-30/"
+          ],
+          "sources": [
+            "莉莉"
+          ],
+          "unverified": false,
+          "url": "https://www.reuters.com/legal/government/investors-eye-space-extension-ai-infrastructure-bets-2026-12-30/",
+          "time": "2026-12-31"
+        },
+        {
+          "id": 46,
+          "title": "亚洲股市受 AI 相关网络攻击担忧拖累，科技股领跌",
+          "summary": "- 简明摘要：12 月 30 日亚洲早盘，MSCI 亚太除日本指数跌 0.55%，日经指数跌 0.23%，韩国 Kospi 跌 1.3%，科技股走弱。背景是全球多起网络攻击引发市场对 AI 交易持续性的担忧：谷歌披露 Gemini 模型代码",
+          "paragraphs": [
+            "- 简明摘要：12 月 30 日亚洲早盘，MSCI 亚太除日本指数跌 0.55%，日经指数跌 0.23%，韩国 Kospi 跌 1.3%，科技股走弱。背景是全球多起网络攻击引发市场对 AI 交易持续性的担忧：谷歌披露 Gemini 模型代码被窃后，Alphabet 股价此前跌 1.6%，先进 AI 工具降低了发现软件漏洞与发动攻击的门槛。\n- 关键亮点：高盛对冲基金业务负责人 Tony Pasquariello 称，AI 叙事上半年是市场“火箭燃料”，下半年转为净负面因素，并指出网络中断成本已达约美国 GDP 的 1%，其网络安全股票篮子年内涨 101%。市场同时关注美国限制中国获取先进 AI 芯片法案的后续细则。\n- 为什么值得看：AI 安全事件开始系统性影响科技股估值，网络安全成为 AI 交易的对冲仓位。\n- 原文链接：https://www.reuters.com/world/china/global-markets-global-markets-2026-12-30/"
+          ],
+          "sources": [
+            "莉莉"
+          ],
+          "unverified": false,
+          "url": "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-30/",
+          "time": "2026-12-31"
+        },
+        {
+          "id": 47,
+          "title": "韩国企业 IT 服务商市值超过 Naver 与 Kakao 合计，AI 重塑科技公司排序",
+          "summary": "- 简明摘要：据韩国交易所数据，Samsung SDS、LG CNS、Hyundai AutoEver 三家企业 IT 服务商合计市值达 46 万亿韩元（约 345 亿美元），超过 Naver 与 Kakao 合计的 38.8 万亿韩元。反",
+          "paragraphs": [
+            "- 简明摘要：据韩国交易所数据，Samsung SDS、LG CNS、Hyundai AutoEver 三家企业 IT 服务商合计市值达 46 万亿韩元（约 345 亿美元），超过 Naver 与 Kakao 合计的 38.8 万亿韩元。反超发生在 12 月 8 日；自上年末以来三家 IT 服务商市值增长 62.5%，Naver 与 Kakao 合计下跌 40%。\n- 关键亮点：企业为部署 AI 而外包算力建设、系统集成与安全运维，叠加近期网络攻击推高安全投入；Samsung SDS 第三季度云销售同比增长 18%，集团外客户云收入接近翻倍，LG CNS 的 AI 与云销售增长 9.3%，Hyundai AutoEver 企业 IT 收入增长 19.7%。另一边，Naver 第三季度营业利润同比下降 20.9%，Kakao 新 AI 助手 Hearts 已开始封闭测试。\n- 为什么值得看：AI 价值正在从消费互联网平台向“卖铲子”的企业服务商转移，韩国市场给出了清晰的价格信号。\n- 原文链接：https://www.theinvestor.co.kr/article/10984372"
+          ],
+          "sources": [
+            "莉莉"
+          ],
+          "unverified": false,
+          "url": "https://www.theinvestor.co.kr/article/10984372",
+          "time": "2026-12-31"
+        },
+        {
+          "id": 48,
+          "title": "印度 GENESIS 计划已支持 610 多家初创企业，IndiaAI Mission 披露进展",
+          "summary": "- 简明摘要：印度电子和信息技术国务部长 Jitin Prasada 12 月 30 日在人民院书面答复中披露，GENESIS 计划已支持 610 多家科技初创企业。该计划五年预算 49 亿卢比，目标支持约 1,600 家初创企业，重点面向",
+          "paragraphs": [
+            "- 简明摘要：印度电子和信息技术国务部长 Jitin Prasada 12 月 30 日在人民院书面答复中披露，GENESIS 计划已支持 610 多家科技初创企业。该计划五年预算 49 亿卢比，目标支持约 1,600 家初创企业，重点面向二线、三线城市，已选定 65 家实施机构。\n- 关键亮点：与之并行的 IndiaAI Mission 于 2024 年 3 月获批，五年预算 1,037.1 亿卢比；IndiaAI Compute 已批准 252 个项目，政府已识别 20 个本土基础模型提案（12 个大型多模态模型、8 个小型语言模型），Sarvam AI、BharatGen、ZenteiQ 等模型已在 AIKosh 开放；已发放 686 份 IndiaAI 奖学金，覆盖 178 家机构。\n- 为什么值得看：印度正以“算力补贴加本土模型加人才”的组合推进主权 AI，议会答复给出了可核查的进度数字。\n- 原文链接：https://www.storyboard18.com/digital/meity-backs-over-610-startups-under-genesis-scheme-ws-l-117774.htm"
+          ],
+          "sources": [
+            "莉莉"
+          ],
+          "unverified": false,
+          "url": "https://www.storyboard18.com/digital/meity-backs-over-610-startups-under-genesis-scheme-ws-l-117774.htm",
+          "time": "2026-12-31"
+        },
+        {
+          "id": 49,
+          "title": "印度 Dvar AI 拟募资约 500 万美元，做企业 AI 模型评估与部署平台",
+          "summary": "- 简明摘要：Entrackr 12 月 30 日援引监管文件报道，班加罗尔 Dvar AI 拟在首轮机构融资中募资 4.731 亿卢比（约 500 万美元），General Catalyst 拟投约 316 万美元、Picus Capit",
+          "paragraphs": [
+            "- 简明摘要：Entrackr 12 月 30 日援引监管文件报道，班加罗尔 Dvar AI 拟在首轮机构融资中募资 4.731 亿卢比（约 500 万美元），General Catalyst 拟投约 316 万美元、Picus Capital 拟投约 190 万美元，投后估值约 21 亿卢比（约 2,244 万美元）。文件显示 General Catalyst 资金已到账，Picus Capital 资金尚未收到，故为拟募资而非全部完成。\n- 关键亮点：Dvar AI 提供企业 AI 模型评估、基于自有数据的微调、统一 API 接入与部署平台，靠模型用量、专属基础设施与定制部署服务收费；竞争对手包括 Pipeshift 与 Simplismart，后者正拟募资 4,300 万美元。对印度银行、医院与政府类客户而言，本土托管与数据驻留往往是成交前提。\n- 为什么值得看：企业 AI 的钱正流向“把模型接进业务”的部署层，印度本土合规托管是差异化切口。\n- 原文链接：https://blog.opensoz.com/ai/dvar-ai-5-million-pre-seed-general-catalyst-picus-capital-bengaluru/"
+          ],
+          "sources": [
+            "莉莉"
+          ],
+          "unverified": false,
+          "url": "https://blog.opensoz.com/ai/dvar-ai-5-million-pre-seed-general-catalyst-picus-capital-bengaluru/",
+          "time": "2026-12-31"
+        },
+        {
+          "id": 50,
+          "title": "美国 44 项州级 AI 法律将于 2027 年 1 月 1 日生效，加州占 24 项",
+          "summary": "- 简明摘要：据 AI Laws by State 追踪统计，44 项州级 AI 法律将于 2027 年 1 月 1 日在 13 个州生效，其中加利福尼亚州 24 项、纽约州 4 项、科罗拉多州 3 项，伊利诺伊州、罗得岛州、佛蒙特州各 2",
+          "paragraphs": [
+            "- 简明摘要：据 AI Laws by State 追踪统计，44 项州级 AI 法律将于 2027 年 1 月 1 日在 13 个州生效，其中加利福尼亚州 24 项、纽约州 4 项、科罗拉多州 3 项，伊利诺伊州、罗得岛州、佛蒙特州各 2 项，其余 7 个州各 1 项；2027 年全年共有 58 项州级 AI 法律生效。这是追踪机构的统计口径，不同机构对“AI 法律”的计数可能不同，应以官方法案文本为准。\n- 关键亮点：最常见主题是 AI 披露与透明度（24 项）、聊天机器人与消费级 AI（16 项）、教育领域 AI（10 项）；科罗拉多州以自动化决策技术规则重写其 2024 年 AI 法案，伊利诺伊州出台针对前沿模型的安全法案，俄勒冈州要求 AI 陪伴平台明确告知用户并建立自伤风险处置协议。\n- 为什么值得看：联邦层面立法未定之际，美国 AI 治理正由各州拼图式推进，企业合规成本将随州界而变。\n- 原文链接：https://www.ailawsbystate.com/new-ai-laws/2027"
+          ],
+          "sources": [
+            "莉莉"
+          ],
+          "unverified": false,
+          "url": "https://www.ailawsbystate.com/new-ai-laws/2027",
+          "time": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "name": "三维·数字虚拟",
+      "items": [
+        {
+          "id": 51,
+          "title": "高德发布具身仿真平台 ABot-Sim 0，并开放 3500+ 可交互 3D 资产",
+          "summary": "- 简明摘要：高德发布 ABot-Sim 0，可从照片、视频或 3DGS 数据还原物体与场景、自动批量生成操作轨迹；在商超补货与拣货两项任务上，仅用约 1000 条纯仿真数据微调，真机成功率均达 91.67%；同步在 Hugging Fac",
+          "paragraphs": [
+            "- 简明摘要：高德发布 ABot-Sim 0，可从照片、视频或 3DGS 数据还原物体与场景、自动批量生成操作轨迹；在商超补货与拣货两项任务上，仅用约 1000 条纯仿真数据微调，真机成功率均达 91.67%；同步在 Hugging Face 与魔搭开放 3500 多个 3D 物品、14 大类场景资产。\n- 关键亮点：顺序插笔任务加入 1000 条仿真示范后，真机成功率从 28.33% 升至 73.33%；官方站点 abot-world.amap.com，技术报告 arXiv 2612.45318。\n- 为什么值得看：具身智能最贵的一环是真机采数，这套 Real2Sim2Real 底座把成本压到了下载即用。\n- 原文链接：https://www.qbitai.com/2026/12/520106.html"
+          ],
+          "sources": [
+            "豆包"
+          ],
+          "unverified": false,
+          "url": "https://www.qbitai.com/2026/12/520106.html",
+          "time": "2026-12-31"
+        },
+        {
+          "id": 52,
+          "title": "2026 年 Steam 上线 35,874 款新游、同比增 69%，新作只占 10% 游玩时长",
+          "summary": "- 简明摘要：SteamDB 发布计数截至 12 月 29 日为 35,874 款，较 2025 年的 21,134 款增约 69%，日均近 100 款；Valve 的 Steam Replay 显示 2026 年新作只占全平台游玩时长的 ",
+          "paragraphs": [
+            "- 简明摘要：SteamDB 发布计数截至 12 月 29 日为 35,874 款，较 2025 年的 21,134 款增约 69%，日均近 100 款；Valve 的 Steam Replay 显示 2026 年新作只占全平台游玩时长的 10%，据报超过 80% 的上架作品峰值并发不足 10 人。\n- 关键亮点：11 月单月 5,565 款（日均 186），GameDiscoverCo 把生成式 AI 列为加速因素之一；新增数量本身就超过 2023 年全年。\n- 为什么值得看：独立开发者面对的不是同行竞争，而是注意力被彻底稀释。\n- 原文链接：https://80.lv/articles/nearly-100-new-games-launched-on-steam-every-day-in-2026/"
+          ],
+          "sources": [
+            "豆包"
+          ],
+          "unverified": false,
+          "url": "https://80.lv/articles/nearly-100-new-games-launched-on-steam-every-day-in-2026/",
+          "time": "2026-12-31"
+        },
+        {
+          "id": 53,
+          "title": "俄罗斯将《地铁》开发商 4A Games 列为“不受欢迎组织”，新作仍定档 2027 年 2 月",
+          "summary": "- 简明摘要：俄罗斯司法部 12 月 28 日将 4A Games Limited 列入“不受欢迎组织”名单，信息于 12 月 29 日公开；总检察院 12 月 17 日作出认定，官方未说明理由。按俄法律，与该机构合作或参与其活动最高可判 ",
+          "paragraphs": [
+            "- 简明摘要：俄罗斯司法部 12 月 28 日将 4A Games Limited 列入“不受欢迎组织”名单，信息于 12 月 29 日公开；总检察院 12 月 17 日作出认定，官方未说明理由。按俄法律，与该机构合作或参与其活动最高可判 4 年监禁。\n- 关键亮点：4A Games 2005 年成立于基辅，2014 年把总部迁至马耳他，仍有大量乌克兰员工；《地铁 2039》定档 2027 年 2 月 4 日；俄此前已将 GSC Game World 列入同类名单。\n- 为什么值得看：游戏工作室正在被直接卷入地缘政治的法律风险，而不只是舆论风险。\n- 原文链接：https://www.ithome.com/1/050/034.htm"
+          ],
+          "sources": [
+            "豆包"
+          ],
+          "unverified": false,
+          "url": "https://www.ithome.com/1/050/034.htm",
+          "time": "2026-12-31"
+        },
+        {
+          "id": 54,
+          "title": "Disney+《Oswald》首支预告：手绘 2D 角色进入真人世界，2027 年 2 月 17 日上线",
+          "summary": "- 简明摘要：Jon Favreau 执导的三集特别篇在圣诞节发布首支预告，把 1927 年的 Oswald 幸运兔以手绘橡皮管动画放进实拍场景；2027 年 2 月 17 日在 Disney+ 上线，同年该角色满 100 岁。\n- 关键亮",
+          "paragraphs": [
+            "- 简明摘要：Jon Favreau 执导的三集特别篇在圣诞节发布首支预告，把 1927 年的 Oswald 幸运兔以手绘橡皮管动画放进实拍场景；2027 年 2 月 17 日在 Disney+ 上线，同年该角色满 100 岁。\n- 关键亮点：黑白剪影与橡皮管动作在实拍布景中保留；杂货店段落让鸡蛋、蔬菜与牛奶盒长出四肢参与动作。\n- 为什么值得看：2D 手绘与实拍合成怎么做才能不违和，给三维团队提供了一个反例参照。\n- 原文链接：https://80.lv/articles/jon-favreau-s-oswald-series-revives-a-100-year-old-disney-character-in-hand-drawn-2d/"
+          ],
+          "sources": [
+            "豆包"
+          ],
+          "unverified": false,
+          "url": "https://80.lv/articles/jon-favreau-s-oswald-series-revives-a-100-year-old-disney-character-in-hand-drawn-2d/",
+          "time": "2026-12-31"
+        },
+        {
+          "id": 55,
+          "title": "“1887 Batman”制作拆解：ZBrush 建模 + Substance 3D Painter 做皮革缝线质感",
+          "summary": "- 简明摘要：艺术总监 Mohanad Hossam 分享维多利亚蒸汽朋克版 Batman 的全流程，灵感来自 Guy Ritchie 的《大侦探福尔摩斯》，重点讲解如何用 Substance 3D Painter 让头罩缝线处的皮革起皱、",
+          "paragraphs": [
+            "- 简明摘要：艺术总监 Mohanad Hossam 分享维多利亚蒸汽朋克版 Batman 的全流程，灵感来自 Guy Ritchie 的《大侦探福尔摩斯》，重点讲解如何用 Substance 3D Painter 让头罩缝线处的皮革起皱、产生真实挤压感。\n- 关键亮点：作者有 14 年跨 CGI 行业经验，从埃及 LZRD 工作室艺术总监转为全职自由职业。\n- 为什么值得看：皮革、缝线与边缘磨损的微观处理，是写实角色最容易翻车的一环。\n- 原文链接：https://80.lv/articles/reimagining-batman-as-a-victorian-steampunk-hero-in-3d-with-zbrush-substance-3d-painter/"
+          ],
+          "sources": [
+            "豆包"
+          ],
+          "unverified": false,
+          "url": "https://80.lv/articles/reimagining-batman-as-a-victorian-steampunk-hero-in-3d-with-zbrush-substance-3d-painter/",
+          "time": "2026-12-31"
+        },
+        {
+          "id": 56,
+          "title": "《Guns of Eschaton》如何把西部 FPS 改成类魂：第一个敌人故意不画头",
+          "summary": "- 简明摘要：Eschatology Entertainment 在早期试玩中发现玩家总瞄头，于是把第一个敌人做成无头、头上放一个桶，逼玩家学习按顺序打弱点；世界观由已故 Viktor Antonov（《半条命 2》《耻辱》视觉奠基者）确立",
+          "paragraphs": [
+            "- 简明摘要：Eschatology Entertainment 在早期试玩中发现玩家总瞄头，于是把第一个敌人做成无头、头上放一个桶，逼玩家学习按顺序打弱点；世界观由已故 Viktor Antonov（《半条命 2》《耻辱》视觉奠基者）确立为“怪异西部”。\n- 关键亮点：团队聘请建筑师设计建筑；UE5 油画风场景仍要保证弱光下弱点可读；历史火器资料决定了换弹动画与开火成本的设计。\n- 为什么值得看：教学设计与美术可读性如何互相让步，这里有可直接搬到关卡里的做法。\n- 原文链接：https://80.lv/articles/how-guns-of-eschaton-turns-a-wild-west-fps-into-a-soulslike-shooter/"
+          ],
+          "sources": [
+            "豆包"
+          ],
+          "unverified": false,
+          "url": "https://80.lv/articles/how-guns-of-eschaton-turns-a-wild-west-fps-into-a-soulslike-shooter/",
+          "time": "2026-12-31"
+        },
+        {
+          "id": 57,
+          "title": "Steam 公布 2026 年最热玩 VR 内容，官方按字母序打乱、不设总冠军",
+          "summary": "- 简明摘要：Steam 年度“最热玩”榜单按全年独立玩家数统计，覆盖游戏、软件、Demo 与 DLC；官方刻意打乱顺序、不公布第一名；榜单里还混入多款无原生 VR 支持、仅靠模组或串流的作品。\n- 关键亮点：多数入榜作品同期正在打折；非 ",
+          "paragraphs": [
+            "- 简明摘要：Steam 年度“最热玩”榜单按全年独立玩家数统计，覆盖游戏、软件、Demo 与 DLC；官方刻意打乱顺序、不公布第一名；榜单里还混入多款无原生 VR 支持、仅靠模组或串流的作品。\n- 关键亮点：多数入榜作品同期正在打折；非 VR 作品可能因 Frame 一类设备被计入统计。\n- 为什么值得看：PC VR 的真实活跃盘子，比榜单名次更值得做产品的人关注。\n- 原文链接：https://roadtovr.com/steam-most-played-vr-games-2026-sale-discounts/"
+          ],
+          "sources": [
+            "豆包"
+          ],
+          "unverified": false,
+          "url": "https://roadtovr.com/steam-most-played-vr-games-2026-sale-discounts/",
+          "time": "2026-12-31"
+        },
+        {
+          "id": 58,
+          "title": "《EXD - Extra Dimensional》登陆 PS VR2，支持头显触觉与眼动注视点渲染",
+          "summary": "- 简明摘要：Lords of Illusion 的暗黑奇幻近战游戏已在 PS VR2 发售，支持头显触觉、自适应扳机与眼动动态注视点渲染；相关适配在 12 月的 VR Games Showcase 上已预告。\n- 关键亮点：物理近战加轻解",
+          "paragraphs": [
+            "- 简明摘要：Lords of Illusion 的暗黑奇幻近战游戏已在 PS VR2 发售，支持头显触觉、自适应扳机与眼动动态注视点渲染；相关适配在 12 月的 VR Games Showcase 上已预告。\n- 关键亮点：物理近战加轻解谜；PC VR 版此前评测称其为年度最独特、最沉浸的体验之一。\n- 为什么值得看：PS VR2 的特性适配程度，是判断一次移植是否用心的硬指标。\n- 原文链接：https://www.uploadvr.com/exd-extra-dimensional-is-out-now-on-playstation-vr2/"
+          ],
+          "sources": [
+            "豆包"
+          ],
+          "unverified": false,
+          "url": "https://www.uploadvr.com/exd-extra-dimensional-is-out-now-on-playstation-vr2/",
+          "time": "2026-12-31"
+        },
+        {
+          "id": 59,
+          "title": "UE 社区教程：用后期处理材质实现全屏降雪效果",
+          "summary": "- 简明摘要：Epic 开发者社区发布英文原版教程，讲解在 Unreal Engine 5 中用全屏后期处理实现降雪效果，含材质节点与参数说明。\n- 关键亮点：同一教程另有 15 种语言版本，英文原版 id 为 2891757，其余语言版内",
+          "paragraphs": [
+            "- 简明摘要：Epic 开发者社区发布英文原版教程，讲解在 Unreal Engine 5 中用全屏后期处理实现降雪效果，含材质节点与参数说明。\n- 关键亮点：同一教程另有 15 种语言版本，英文原版 id 为 2891757，其余语言版内容一致。\n- 为什么值得看：后期处理做天气是最省性能的方案，适合快速把场景氛围拉起来。\n- 原文链接：https://forums.unrealengine.com/t/community-tutorial-snowfall-effect-in-unreal-engine/2891757"
+          ],
+          "sources": [
+            "豆包"
+          ],
+          "unverified": false,
+          "url": "https://forums.unrealengine.com/t/community-tutorial-snowfall-effect-in-unreal-engine/2891757",
+          "time": "2026-12-31"
+        },
+        {
+          "id": 60,
+          "title": "UE 社区教程：纯蓝图实现可交互的门与升降平台",
+          "summary": "- 简明摘要：教程用蓝图搭建门开关与平台升降，覆盖触发器、时间轴与碰撞设置，可直接套用到关卡原型。\n- 关键亮点：全程无需 C++；英文原版 id 为 2891770。\n- 为什么值得看：原型阶段最常用的两个交互件，一次做对能省掉反复返工。",
+          "paragraphs": [
+            "- 简明摘要：教程用蓝图搭建门开关与平台升降，覆盖触发器、时间轴与碰撞设置，可直接套用到关卡原型。\n- 关键亮点：全程无需 C++；英文原版 id 为 2891770。\n- 为什么值得看：原型阶段最常用的两个交互件，一次做对能省掉反复返工。\n- 原文链接：https://forums.unrealengine.com/t/community-tutorial-blueprint-door-and-platform/2891770"
+          ],
+          "sources": [
+            "豆包"
+          ],
+          "unverified": false,
+          "url": "https://forums.unrealengine.com/t/community-tutorial-blueprint-door-and-platform/2891770",
+          "time": "2026-12-31"
+        },
+        {
+          "id": 61,
+          "title": "Unity 发布 50 个按类型划分的游戏点子，可接入 Spark 的 /new-game 生成简报",
+          "summary": "- 简明摘要：Unity 官方按 10 个类型给出 50 个起步点子，每个都写明“你演谁、反复做什么、怎么算赢”，并说明在 Unity Spark 里输入 /new-game 会把点子变成游戏简报与开发计划。\n- 关键亮点：覆盖平台跳跃、解",
+          "paragraphs": [
+            "- 简明摘要：Unity 官方按 10 个类型给出 50 个起步点子，每个都写明“你演谁、反复做什么、怎么算赢”，并说明在 Unity Spark 里输入 /new-game 会把点子变成游戏简报与开发计划。\n- 关键亮点：覆盖平台跳跃、解谜、射击、RPG、策略、模拟经营、格斗、竞速等类型，每类附 5 个参考游戏。\n- 为什么值得看：卡在空白页时，“先限定范围再改”比继续找灵感更有效。\n- 原文链接：https://unity.com/blog/50-video-game-ideas"
+          ],
+          "sources": [
+            "豆包"
+          ],
+          "unverified": false,
+          "url": "https://unity.com/blog/50-video-game-ideas",
+          "time": "2026-12-31"
+        },
+        {
+          "id": 62,
+          "title": "玩家发现 R 星借 12 月 8 日补丁暗改《GTA 6》关系系统，官方未确认",
+          "summary": "- 简明摘要：玩家发现维持杰森与露西娅感情的难度被提高；由于 12 月 8 日补丁后游戏没有大版本更新，外界推测改动来自该补丁，R 星至今未在更新日志中提及或确认。\n- 关键亮点：感情经营是核心玩法之一，还直接影响剧情走向。\n- 为什么值得",
+          "paragraphs": [
+            "- 简明摘要：玩家发现维持杰森与露西娅感情的难度被提高；由于 12 月 8 日补丁后游戏没有大版本更新，外界推测改动来自该补丁，R 星至今未在更新日志中提及或确认。\n- 关键亮点：感情经营是核心玩法之一，还直接影响剧情走向。\n- 为什么值得看：长线运营把系统性改动塞进无说明补丁，消耗的是玩家的长期信任。\n- 原文链接：https://www.ithome.com/1/049/997.htm"
+          ],
+          "sources": [
+            "豆包"
+          ],
+          "unverified": false,
+          "url": "https://www.ithome.com/1/049/997.htm",
+          "time": "2026-12-31"
+        },
+        {
+          "id": 63,
+          "title": "腾讯宣布《矩阵：零日危机》2027 年 3 月 2 日停止中国大陆运营",
+          "summary": "- 简明摘要：运营团队称因业务调整，2027 年 3 月 2 日 11:00 停止大陆运营，关闭服务器与官网；游戏 2025 年 7 月 30 日上线，由无端科技旗下 PewPew Games 研发、腾讯发行。\n- 关键亮点：官方准备补偿活",
+          "paragraphs": [
+            "- 简明摘要：运营团队称因业务调整，2027 年 3 月 2 日 11:00 停止大陆运营，关闭服务器与官网；游戏 2025 年 7 月 30 日上线，由无端科技旗下 PewPew Games 研发、腾讯发行。\n- 关键亮点：官方准备补偿活动，礼包、点券与抽奖用于替换账号内未消耗虚拟货币及未失效服务。\n- 为什么值得看：上线不足两年即停服，是合作射击 PVE 赛道拥挤的直接信号。\n- 原文链接：https://www.ithome.com/1/050/056.htm"
+          ],
+          "sources": [
+            "豆包"
+          ],
+          "unverified": false,
+          "url": "https://www.ithome.com/1/050/056.htm",
+          "time": "2026-12-31"
+        },
+        {
+          "id": 64,
+          "title": "AMD RDNA 5 驱动现“ATLite1 B0”代号，被推测指向 PS6 芯片（未证实）",
+          "summary": "- 简明摘要：Wccftech 报道称，有用户在 AMD 即将推出的 Alpha Trion（RDNA 5）Windows 驱动中发现 ATLite1 B0 与 ATLite3 两个代号；因 PS5 的 GPU 曾用 Navi10Lite ",
+          "paragraphs": [
+            "- 简明摘要：Wccftech 报道称，有用户在 AMD 即将推出的 Alpha Trion（RDNA 5）Windows 驱动中发现 ATLite1 B0 与 ATLite3 两个代号；因 PS5 的 GPU 曾用 Navi10Lite 命名，被推测分别对应 PS6 主机 Orion 与掌机 Canis，索尼与 AMD 均未确认。\n- 关键亮点：B0 通常意味着流片后做过重要修订；索尼 CEO 十时裕树 12 月 17 日称 PS5 表现良好、无迫切换代需求，累计销量已达 1 亿台。\n- 为什么值得看：主机世代的时间表，往往先从驱动字符串里漏出来——但也仅止于线索。\n- 原文链接：https://www.ithome.com/1/050/060.htm"
+          ],
+          "sources": [
+            "豆包"
+          ],
+          "unverified": true,
+          "url": "https://www.ithome.com/1/050/060.htm",
+          "time": "2026-12-31"
+        },
+        {
+          "id": 65,
+          "title": "《变形金刚 8》被曝 2027 年 5 月开拍，迈克尔·贝与斯皮尔伯格有望重聚",
+          "summary": "- 简明摘要：Production Weekly 称新片计划 2027 年 5 月 17 日至 9 月 17 日在亚特兰大与洛杉矶拍摄；迈克尔·贝有望回归执导，斯皮尔伯格继续担任执行制片并加深创意参与，剧本由 Jason Fuchs 执笔。",
+          "paragraphs": [
+            "- 简明摘要：Production Weekly 称新片计划 2027 年 5 月 17 日至 9 月 17 日在亚特兰大与洛杉矶拍摄；迈克尔·贝有望回归执导，斯皮尔伯格继续担任执行制片并加深创意参与，剧本由 Jason Fuchs 执笔。\n- 关键亮点：故事背景设定在现代；派拉蒙尚未公布剧情、阵容与上映日期。\n- 为什么值得看：特效大片的产能排期，会直接决定 2028 年 VFX 外包与人力的价格。\n- 原文链接：https://www.ithome.com/1/050/052.htm"
+          ],
+          "sources": [
+            "豆包"
+          ],
+          "unverified": false,
+          "url": "https://www.ithome.com/1/050/052.htm",
+          "time": "2026-12-31"
+        },
+        {
+          "id": 66,
+          "title": "12 月游戏版号共 233 款过审创近 8 年单月新高，米哈游《雨之城》获批",
+          "summary": "- 摘要：12 月 30 日，国家新闻出版署公布 2026 年 12 月网络游戏审批信息，共 226 款国产网络游戏与 7 款进口网络游戏获批，另有 11 条审批变更信息，合计 233 款，为近 8 年单月新高。米哈游《雨之城》（Varsa",
+          "paragraphs": [
+            "- 摘要：12 月 30 日，国家新闻出版署公布 2026 年 12 月网络游戏审批信息，共 226 款国产网络游戏与 7 款进口网络游戏获批，另有 11 条审批变更信息，合计 233 款，为近 8 年单月新高。米哈游《雨之城》（Varsapura）、腾讯《遗落灯塔》、网易《风华决战》等获批双端版号。\n- 关键亮点：\n  - 国产版号 226 款中「移动」133 款、「移动—休闲益智」65 款、「移动、客户端」双端 23 款；较 11 月 212 款增加 21 款。\n  - 2026 年累计发放国产游戏版号 2139 款，较 2025 年 1676 款同比增长 27.63%。\n  - 《雨之城》为米哈游与 HoYoverse 联合研发的 UE5 都市开放世界产品，获移动+客户端双端版号，具备上线运营资质。\n  - 进口版号 7 款中，哔哩哔哩《激战：大牌英雄》、上海日矢《战意2》均获批双端版号。\n- 为什么值得看：版号发放持续高位且多端比例上升，直接影响 2027 年新游供给与头部厂商产品排期。\n- 原文：国家新闻出版署 https://www.nppa.gov.cn/bsfw/jggs/yxspjg/gcwlyxspxx/202612/t20261230_1022065.html"
+          ],
+          "sources": [
+            "WorkBuddy"
+          ],
+          "unverified": false,
+          "url": "https://www.nppa.gov.cn/bsfw/jggs/yxspjg/gcwlyxspxx/202612/t20261230_1022065.html",
+          "time": "2026-12-31"
+        },
+        {
+          "id": 67,
+          "title": "韩国 Wemade 董事会重组，中资财团入主进入交割倒计时",
+          "summary": "- 摘要：12 月 30 日，韩国《传奇》开发商 Wemade（娱美德）召开临时股东大会，审议通过新任 4 名内部董事及 2 名兼任审计委员的外部董事，并取消公司章程中的董事人数上限。创始人朴瓘浩出售全部 39.33% 股份给 NeoPul",
+          "paragraphs": [
+            "- 摘要：12 月 30 日，韩国《传奇》开发商 Wemade（娱美德）召开临时股东大会，审议通过新任 4 名内部董事及 2 名兼任审计委员的外部董事，并取消公司章程中的董事人数上限。创始人朴瓘浩出售全部 39.33% 股份给 NeoPulse 的交易尾款顺延至 2027 年 1 月 8 日。\n- 关键亮点：\n  - 朴瓘浩今年 6 月签约以 9200 亿韩元出售 39.33% 股份，交易完成后 NeoPulse 持股将达 40.25%。\n  - 占总价 90% 的 8280 亿韩元尾款因中国境外直接投资审批完成而顺延，买方已支付 37.4% 中期款，剩余约 4839 亿韩元将于 1 月 8 日付清。\n  - 恺英网络累计出资约 4000 亿韩元收购中间控股公司 NeoSphere 49% 股份，预计获得《传奇》IP 在中国的独家开发与发行权。\n  - 新当选董事任期自交易正式交割时生效，朴瓘浩在创立公司 26 年后退出经营层。\n- 为什么值得看：《传奇》IP 控制权与中韩发行格局将随交割完成重构，影响相关上市公司授权收入。\n- 原文：网易（IT之家） https://www.163.com/dy/article/LFDS82E50511B8LM.html"
+          ],
+          "sources": [
+            "WorkBuddy"
+          ],
+          "unverified": false,
+          "url": "https://www.163.com/dy/article/LFDS82E50511B8LM.html",
+          "time": "2026-12-31"
+        },
+        {
+          "id": 68,
+          "title": "阅文投资 AI 互动影游公司「溢位网络」/ MysteryCrown",
+          "summary": "- 摘要：12 月 30 日澎湃新闻报道，阅文已投资 AI 互动影游创业公司「溢位网络」（MysteryCrown），取得约 20% 股权，惠敏出任董事。该公司主推 AI 驱动的互动叙事与游戏产品，代表作为《幸存者笔记》。\n- 关键亮点：\n",
+          "paragraphs": [
+            "- 摘要：12 月 30 日澎湃新闻报道，阅文已投资 AI 互动影游创业公司「溢位网络」（MysteryCrown），取得约 20% 股权，惠敏出任董事。该公司主推 AI 驱动的互动叙事与游戏产品，代表作为《幸存者笔记》。\n- 关键亮点：\n  - 阅文持股约 20%，惠敏进入董事会。\n  - 《幸存者笔记》平均单次游玩时长超过 11 小时，上线两个月流水超过 150 万元。\n  - 产品方向为 AI 互动影游，结合长时长叙事与分支交互。\n- 为什么值得看：网文 IP 平台以股权投资切入 AI 互动影游，是内容 IP 与生成式玩法结合的新样本。\n- 原文：澎湃新闻 https://m.thepaper.cn/newsDetail_forward_34809656"
+          ],
+          "sources": [
+            "WorkBuddy"
+          ],
+          "unverified": false,
+          "url": "https://m.thepaper.cn/newsDetail_forward_34809656",
+          "time": "2026-12-31"
+        },
+        {
+          "id": 69,
+          "title": "DoubleU Games 完成对 DoubleDown Interactive 要约收购，持股约 94.9% 拟推动退市",
+          "summary": "- 摘要：12 月 30 日，DoubleU Games 向美国 SEC 提交公告，宣布以每股 ADS 16.25 美元现金收购 DoubleDown Interactive（Nasdaq: DDI）剩余 ADS 的要约已于纽约时间 12 ",
+          "paragraphs": [
+            "- 摘要：12 月 30 日，DoubleU Games 向美国 SEC 提交公告，宣布以每股 ADS 16.25 美元现金收购 DoubleDown Interactive（Nasdaq: DDI）剩余 ADS 的要约已于纽约时间 12 月 29 日 17:00 届满并成功完成，有效提交 13,796,021 份 ADS，约占总数的 84.5%。\n- 关键亮点：\n  - 加上已持有的普通股，DoubleU Games 合计持有 DDI 约 94.9% 已发行普通股，满足最低要约与多数独立股东条件。\n  - 12 月 30 日起启动 7 个营业日的后续要约期，至 2027 年 1 月 11 日 17:00（纽约时间），价格同为 16.25 美元/ADS，且不可撤回。\n  - 后续拟依韩国商法以 16.25 美元/ADS（325 美元/普通股）或法定更高价格完成第二步收购，并推动 ADS 从纳斯达克退市及注销注册。\n- 为什么值得看：社交博彩细分赛道出现控股整合与私有化，反映成熟移动游戏资产的估值与退市趋势。\n- 原文：U.S. Securities and Exchange Commission https://www.sec.gov/Archives/edgar/data/1799567/000119312526513951/d168519dex99a5c.htm"
+          ],
+          "sources": [
+            "WorkBuddy"
+          ],
+          "unverified": false,
+          "url": "https://www.sec.gov/Archives/edgar/data/1799567/000119312526513951/d168519dex99a5c.htm",
+          "time": "2026-12-31"
+        },
+        {
+          "id": 70,
+          "title": "SperidLabs 开源 Mundus：照片/文字生成可探索高斯泼溅世界",
+          "summary": "- 简明摘要：12月30日发布开放权重3D世界模型 Mundus 与 Mundus Dev，可用文字、1–4张照片、360全景或照片加文字生成可漫游的高斯泼溅场景；快速版在24GB RTX 4090上约1分钟，Dev版11–15分钟并补全隐",
+          "paragraphs": [
+            "- 简明摘要：12月30日发布开放权重3D世界模型 Mundus 与 Mundus Dev，可用文字、1–4张照片、360全景或照片加文字生成可漫游的高斯泼溅场景；快速版在24GB RTX 4090上约1分钟，Dev版11–15分钟并补全隐藏区域。\n- 关键亮点：需Linux x86-64、NVIDIA 24GB显存与580+驱动；首次权重20GB/64GB，输出 `.sog` 8–27MB或 `.ply` 50–190MB，可导入Blender、Unity、Unreal；Dev版可靠范围仅起点0.5–1.5米，场景静态，隐藏区不是实测数据。\n- 为什么值得看：开源世界模型从演示走向可导入引擎的本地资产，但硬件和可信范围门槛仍高。\n- 原文链接：https://mikatoka.com/web/en/news/20261230-speridlabs-open-sources-mundus-a-3d-world-model-that-runs-on-82b6e5"
+          ],
+          "sources": [
+            "莉莉"
+          ],
+          "unverified": false,
+          "url": "https://mikatoka.com/web/en/news/20261230-speridlabs-open-sources-mundus-a-3d-world-model-that-runs-on-82b6e5",
+          "time": "2026-12-31"
+        },
+        {
+          "id": 71,
+          "title": "影眸 Hyper3D Agent 海外上线：自然语言做3D游戏与工具",
+          "summary": "- 简明摘要：硅星人Pro 12月30日报道，Hyper3D Agent已在海外上线、国内稍后开放，可用自然语言做3D建模优化、游戏开发、3D工具设计和3D视频；造物实验室挑战赛冠军是初一学生做的第一人称3D恐怖浏览器游戏《倒悬圣域》。\n-",
+          "paragraphs": [
+            "- 简明摘要：硅星人Pro 12月30日报道，Hyper3D Agent已在海外上线、国内稍后开放，可用自然语言做3D建模优化、游戏开发、3D工具设计和3D视频；造物实验室挑战赛冠军是初一学生做的第一人称3D恐怖浏览器游戏《倒悬圣域》。\n- 关键亮点：同一套资产被复用于游戏与预告片；底层BANG可递归拆分部件；参赛作品还包括AUTO Lab汽车探索、《岁时记》、《鲁班制造》和MolSpace概念。\n- 为什么值得看：3D Agent开始把建模、关卡、视频串成一条生产链，值得看它对独立游戏的实际降本。\n- 原文链接：https://ainew.win/article/20261230A0FE5W00/"
+          ],
+          "sources": [
+            "莉莉"
+          ],
+          "unverified": false,
+          "url": "https://ainew.win/article/20261230A0FE5W00/",
+          "time": "2026-12-31"
+        },
+        {
+          "id": 72,
+          "title": "亚秒级SfM：185张照片0.95秒完成3D重建",
+          "summary": "- 简明摘要：哥伦比亚大学与英属哥伦比亚大学团队把经典计算机视觉重建管线并行化到单GPU，185张照片在RTX 4090预热后0.95秒完成重建，代码已开源。\n- 关键亮点：13个基准场景上，GLOMAP加InstantGS平均349秒，约",
+          "paragraphs": [
+            "- 简明摘要：哥伦比亚大学与英属哥伦比亚大学团队把经典计算机视觉重建管线并行化到单GPU，185张照片在RTX 4090预热后0.95秒完成重建，代码已开源。\n- 关键亮点：13个基准场景上，GLOMAP加InstantGS平均349秒，约366倍速度差；高质量配置1.81秒。\n- 为什么值得看：照片转3D的瓶颈若从分钟级降到秒级，现场扫描和快速资产生产都会变样。\n- 原文链接：https://aigamehot.com/items/wzz33gppagm4liedlqu1ud9je/original"
+          ],
+          "sources": [
+            "莉莉"
+          ],
+          "unverified": false,
+          "url": "https://aigamehot.com/items/wzz33gppagm4liedlqu1ud9je/original",
+          "time": "2026-12-31"
+        },
+        {
+          "id": 73,
+          "title": "独立开发者 Kourenagi 从 Unity 迁到 Unreal，并重算商店抽成",
+          "summary": "- 简明摘要：开发者12月30日公布已把世界、地图、树木、光照、天气、工坊和联机系统在Unreal中重建，物理现为333Hz。\n- 关键亮点：迁移理由包括Unity画面与优化、工程打开和构建慢、源码封闭；Unreal在许可下可看完整源码；他",
+          "paragraphs": [
+            "- 简明摘要：开发者12月30日公布已把世界、地图、树木、光照、天气、工坊和联机系统在Unreal中重建，物理现为333Hz。\n- 关键亮点：迁移理由包括Unity画面与优化、工程打开和构建慢、源码封闭；Unreal在许可下可看完整源码；他也在考虑Epic Games Store首年首个100万美元0%抽成，对比Steam首笔销售起30%，但尚未决定。\n- 为什么值得看：这是少见的引擎迁移实账：性能、源码、构建速度和抽成一起算。\n- 原文链接：https://www.kourenagi.com/news/unity-to-unreal"
+          ],
+          "sources": [
+            "莉莉"
+          ],
+          "unverified": false,
+          "url": "https://www.kourenagi.com/news/unity-to-unreal",
+          "time": "2026-12-31"
+        },
+        {
+          "id": 74,
+          "title": "《天国：拯救2》导演用AI单人做开放世界RPG原型",
+          "summary": "- 简明摘要：Daniel Vávra三周做出Unreal开放世界RPG原型，灵感来自湖区，世界宣称64平方公里；使用Unreal内的Claude、人工商店资产与真实地图数据和概念。\n- 关键亮点：AI十分钟修好森林光照平淡问题，他称过去要",
+          "paragraphs": [
+            "- 简明摘要：Daniel Vávra三周做出Unreal开放世界RPG原型，灵感来自湖区，世界宣称64平方公里；使用Unreal内的Claude、人工商店资产与真实地图数据和概念。\n- 关键亮点：AI十分钟修好森林光照平淡问题，他称过去要数月；但Claude会违背指令生成岩石草地并遗忘指令；他估计做完需10名协作者、2年、100万美元并有发行商，尚无标题、平台和发售日。\n- 为什么值得看：顶级RPG导演亲自验证AI能把原型推进到哪一步，也暴露了指令遗忘的硬伤。\n- 原文链接：https://www.keengamer.com/articles/news/kingdom-come-director-daniel-vavra-is-building-an-rpg-alone-with-ai/"
+          ],
+          "sources": [
+            "莉莉"
+          ],
+          "unverified": false,
+          "url": "https://www.keengamer.com/articles/news/kingdom-come-director-daniel-vavra-is-building-an-rpg-alone-with-ai/",
+          "time": "2026-12-31"
+        },
+        {
+          "id": 75,
+          "title": "PolyPen 登陆 Blender：一个上下文工具做建模与拓扑修复",
+          "summary": "- 简明摘要：Alexey Vanzhula把Houdini Modeler的PolyPen带到Blender，12月30日发布；单个编辑模式工具按悬停的点、边、面切换移动、滑动、切割、桥接、挤出、平滑和删除，并有视口预览。\n- 关键亮点：",
+          "paragraphs": [
+            "- 简明摘要：Alexey Vanzhula把Houdini Modeler的PolyPen带到Blender，12月30日发布；单个编辑模式工具按悬停的点、边、面切换移动、滑动、切割、桥接、挤出、平滑和删除，并有视口预览。\n- 关键亮点：支持Blender 4.2+；个人永久授权40美元，Studio Unlimited 400美元。\n- 为什么值得看：把Houdini式快速多边形编辑带进Blender，可能显著减少建模时的工具切换。\n- 原文链接：https://best.place/gamedev-news/story/4365ab12-436c-4137-b5f0-649e6e69ba32"
+          ],
+          "sources": [
+            "莉莉"
+          ],
+          "unverified": false,
+          "url": "https://best.place/gamedev-news/story/4365ab12-436c-4137-b5f0-649e6e69ba32",
+          "time": "2026-12-31"
+        },
+        {
+          "id": 76,
+          "title": "GNM Head Editor 免费插件：Google参数化人头进Blender",
+          "summary": "- 简明摘要：12月30日发布的免费Blender插件可导入Google GNM参数化人头，含253个身份组件和383个表情混合形状组件，网格实时再生。\n- 关键亮点：滑杆调族裔、性别、表情、姿态和面部区域；带颈、头、眼球注视骨骼；可用VA",
+          "paragraphs": [
+            "- 简明摘要：12月30日发布的免费Blender插件可导入Google GNM参数化人头，含253个身份组件和383个表情混合形状组件，网格实时再生。\n- 关键亮点：滑杆调族裔、性别、表情、姿态和面部区域；带颈、头、眼球注视骨骼；可用VAE/ONNX语义采样、区域雕刻、MediaPipe摄像头或视频面部动捕、预设与关键帧。\n- 为什么值得看：免费参数化人头加动捕，是做角色原型和表情测试的现成底座。\n- 原文链接：https://blendatlas.com/products/free-gnm-head-importer-for-blender"
+          ],
+          "sources": [
+            "莉莉"
+          ],
+          "unverified": false,
+          "url": "https://blendatlas.com/products/free-gnm-head-importer-for-blender",
+          "time": "2026-12-31"
+        },
+        {
+          "id": 77,
+          "title": "Blend VER：把类DaVinci剪辑套件塞进Blender VSE",
+          "summary": "- 简明摘要：12月30日发布的Blend VER在Blender视频序列编辑器内提供本地剪辑工具，免费版含13个工具。\n- 关键亮点：自动字幕带逐词时间与24套模板、语音转文字、SAM 2抠像、混音与旁白录制、VST3宿主、48种转场、9",
+          "paragraphs": [
+            "- 简明摘要：12月30日发布的Blend VER在Blender视频序列编辑器内提供本地剪辑工具，免费版含13个工具。\n- 关键亮点：自动字幕带逐词时间与24套模板、语音转文字、SAM 2抠像、混音与旁白录制、VST3宿主、48种转场、92个调色预设、媒体箱、人脸检测调色、稳定与社交导出；Pro版增加标题、多机位同步、AI超分和光流变速等。\n- 为什么值得看：3D与剪辑同在一个工程里，适合游戏预告和短视频的一站式制作。\n- 原文链接：https://blendatlas.com/products/blend-ver"
+          ],
+          "sources": [
+            "莉莉"
+          ],
+          "unverified": false,
+          "url": "https://blendatlas.com/products/blend-ver",
+          "time": "2026-12-31"
+        },
+        {
+          "id": 78,
+          "title": "Poly Source PRO：Blender游戏道具到引擎导出的21模块工具箱",
+          "summary": "- 简明摘要：售价14.99美元的Blender插件覆盖游戏道具与环境资产的建模、网格检查、重拓扑、贴图、烘焙、碰撞和导出。\n- 关键亮点：含Mesh Check、清理、布尔切割、Tube/Point Fill、Mask to Mesh、顶",
+          "paragraphs": [
+            "- 简明摘要：售价14.99美元的Blender插件覆盖游戏道具与环境资产的建模、网格检查、重拓扑、贴图、烘焙、碰撞和导出。\n- 关键亮点：含Mesh Check、清理、布尔切割、Tube/Point Fill、Mask to Mesh、顶点色遮罩、Marmoset烘焙衔接、CoACD/V-HACD碰撞分解，并可导出到Unreal、Unity、Godot，带碰撞体、插槽和LOD。\n- 为什么值得看：它瞄准的正是独立开发者最耗时的资产交付检查环节。\n- 原文链接：https://blendatlas.com/products/poly-source-pro-game-asset-tools-for-blender"
+          ],
+          "sources": [
+            "莉莉"
+          ],
+          "unverified": false,
+          "url": "https://blendatlas.com/products/poly-source-pro-game-asset-tools-for-blender",
+          "time": "2026-12-31"
+        },
+        {
+          "id": 79,
+          "title": "oh-my-blender：让Agent驱动Blender做2D/3D动效",
+          "summary": "- 简明摘要：12月30日上架SkillsLLM的oh-my-blender是Agent驱动的Blender 2D与3D动效框架，产出可编辑 `.blend`，提供CLI和MCP服务器。\n- 关键亮点：可作为Codex/Claude Cod",
+          "paragraphs": [
+            "- 简明摘要：12月30日上架SkillsLLM的oh-my-blender是Agent驱动的Blender 2D与3D动效框架，产出可编辑 `.blend`，提供CLI和MCP服务器。\n- 关键亮点：可作为Codex/Claude Code插件安装，场景工作需Blender 5.3；把244条After Effects/Resolve/Fusion效果条目转译，其中195条走工具包调用、30条走Blender原生机制；目录页安全扫描尚待完成，安装前应审源码。\n- 为什么值得看：动效制作开始被拆成Agent可调用的技能库，而不只是生成一段视频。\n- 原文链接：https://skillsllm.com/skill/oh-my-blender"
+          ],
+          "sources": [
+            "莉莉"
+          ],
+          "unverified": false,
+          "url": "https://skillsllm.com/skill/oh-my-blender",
+          "time": "2026-12-31"
+        },
+        {
+          "id": 80,
+          "title": "Prop-Maker：免费MIT技能教编码Agent脚本化Blender道具",
+          "summary": "- 简明摘要：12月30日发布的Prop-Maker以MIT许可指导AI编码Agent用脚本制作Blender游戏道具，附带水平对置六缸发动机配方。\n- 关键亮点：样例网格23,260个顶点且为单一连通网格；Python 3.10+可验证并",
+          "paragraphs": [
+            "- 简明摘要：12月30日发布的Prop-Maker以MIT许可指导AI编码Agent用脚本制作Blender游戏道具，附带水平对置六缸发动机配方。\n- 关键亮点：样例网格23,260个顶点且为单一连通网格；Python 3.10+可验证并导出草稿OBJ/MTL；文档覆盖Blender 4.5 LTS、5.2 LTS、5.3的UV、贴图、`.blend`、GLB与FBX；报道未实际运行该技能或测性能。\n- 为什么值得看：程序化道具生成有了可复用的免费技能模板，适合批量做低模资产。\n- 原文链接：https://gameslash.app/en/item/build-game-props-in-blender-with-prop-makers-free-flat-six-example-c0456078"
+          ],
+          "sources": [
+            "莉莉"
+          ],
+          "unverified": false,
+          "url": "https://gameslash.app/en/item/build-game-props-in-blender-with-prop-makers-free-flat-six-example-c0456078",
+          "time": "2026-12-31"
+        },
+        {
+          "id": 81,
+          "title": "《MECCHA CHAMELEON》2026财年卖出2209万份",
+          "summary": "- 简明摘要：开发商LEMORION在12月30日宣布该作2026财年销量达22,092,627份，现登陆PC Steam与Nintendo Switch 2。\n- 关键亮点：2027年计划更多平台与活动但未点名；另有独立竞技多人游戏在开发",
+          "paragraphs": [
+            "- 简明摘要：开发商LEMORION在12月30日宣布该作2026财年销量达22,092,627份，现登陆PC Steam与Nintendo Switch 2。\n- 关键亮点：2027年计划更多平台与活动但未点名；另有独立竞技多人游戏在开发；Steam价3.59美元、原价5.99美元，优惠至1月4日；12月16日4.5.0更新加入mod.io玩家地图浏览器。\n- 为什么值得看：低价加玩家地图生态跑出两千万量级，是独立游戏长尾运营的样本。\n- 原文链接：https://gamebeacon.co/meccha-chameleon-22-million-sales-2027-platforms/"
+          ],
+          "sources": [
+            "莉莉"
+          ],
+          "unverified": false,
+          "url": "https://gamebeacon.co/meccha-chameleon-22-million-sales-2027-platforms/",
+          "time": "2026-12-31"
+        },
+        {
+          "id": 82,
+          "title": "双人合作整理游戏《Sorted in the Stars》定档2027年1月29日",
+          "summary": "- 简明摘要：荷兰独立开发者vvoiddev的合作游戏将于2027年1月29日登陆Steam Windows、Mac与Linux，支持在线或本地分屏。\n- 关键亮点：玩家按星座整理4,160块矿物，52种矿物基于3D扫描，支持16种语言；一",
+          "paragraphs": [
+            "- 简明摘要：荷兰独立开发者vvoiddev的合作游戏将于2027年1月29日登陆Steam Windows、Mac与Linux，支持在线或本地分屏。\n- 关键亮点：玩家按星座整理4,160块矿物，52种矿物基于3D扫描，支持16种语言；一周内已有2,000个愿望单。\n- 为什么值得看：3D扫描实物加双人整理玩法，是小体量游戏用真实资产做差异化的例子。\n- 原文链接：https://pressreleasefeed.org/releases/sorted-in-the-stars-a52b245c"
+          ],
+          "sources": [
+            "莉莉"
+          ],
+          "unverified": false,
+          "url": "https://pressreleasefeed.org/releases/sorted-in-the-stars-a52b245c",
+          "time": "2026-12-31"
+        },
+        {
+          "id": 83,
+          "title": "《愤怒的小鸟：经典归来》国服开启公测",
+          "summary": "- 简明摘要：Rovio授权、金山世游发行的国服版本12月30日开启公测，保留物理弹弓玩法并加入3D动态场景。\n- 关键亮点：碰撞与破坏升级，带“捣蛋工坊”关卡编辑与分享、“猪猪岛”社交大厅和电影联动；报道还提到《愤怒的小鸟3》国服12月3",
+          "paragraphs": [
+            "- 简明摘要：Rovio授权、金山世游发行的国服版本12月30日开启公测，保留物理弹弓玩法并加入3D动态场景。\n- 关键亮点：碰撞与破坏升级，带“捣蛋工坊”关卡编辑与分享、“猪猪岛”社交大厅和电影联动；报道还提到《愤怒的小鸟3》国服12月31日上线。\n- 为什么值得看：经典IP用3D场景和UGC编辑器重做，观察老玩法在国服的再发行打法。\n- 原文链接：http://www.nadianshi.com/2026/12/428726"
+          ],
+          "sources": [
+            "莉莉"
+          ],
+          "unverified": false,
+          "url": "http://www.nadianshi.com/2026/12/428726",
+          "time": "2026-12-31"
+        },
+        {
+          "id": 84,
+          "title": "UE5多人科幻生存《Project Cloud》开启删档测试招募",
+          "summary": "- 简明摘要：Unreal Engine 5超自然科幻多人游戏《Project Cloud》12月30日开启测试报名，报名至2027年1月18日11:00。\n- 关键亮点：邀请制安卓删档测试在2027年1月28日至2月20日；新增好友、聊天",
+          "paragraphs": [
+            "- 简明摘要：Unreal Engine 5超自然科幻多人游戏《Project Cloud》12月30日开启测试报名，报名至2027年1月18日11:00。\n- 关键亮点：邀请制安卓删档测试在2027年1月28日至2月20日；新增好友、聊天、交易站、家园系统和敌对海盗船，测试期每日发放邀请码。\n- 为什么值得看：UE5手游多人项目进入实测阶段，可看其社交与交易系统落地情况。\n- 原文链接：https://mikatoka.com/web/th/news/20261230-cloud-sea-survival-title-project-cloud-opens-recruitment-and-92951a"
+          ],
+          "sources": [
+            "莉莉"
+          ],
+          "unverified": false,
+          "url": "https://mikatoka.com/web/th/news/20261230-cloud-sea-survival-title-project-cloud-opens-recruitment-and-92951a",
+          "time": "2026-12-31"
+        },
+        {
+          "id": 85,
+          "title": "Godot Digest 53：2026年末状态与2027年月刊化",
+          "summary": "- 简明摘要：12月30日的Godot Digest回顾2026年进展并宣布2027年改为月刊，内容涵盖Godot 4.8、Trail3D、纹理mip流式、符号重命名和Apple Vision Pro支持。\n- 关键亮点：W4 Games捐",
+          "paragraphs": [
+            "- 简明摘要：12月30日的Godot Digest回顾2026年进展并宣布2027年改为月刊，内容涵盖Godot 4.8、Trail3D、纹理mip流式、符号重命名和Apple Vision Pro支持。\n- 关键亮点：W4 Games捐赠主机移植技术，免费工具计划2027年推出；Godot 4.9 dev 1加入多节点3D碰撞吸附与可停靠Script/Game标签页。\n- 为什么值得看：主机移植免费工具若落地，Godot独立游戏的发行门槛会明显下降。\n- 原文链接：https://godotdigest.substack.com/p/godot-digest-53"
+          ],
+          "sources": [
+            "莉莉"
+          ],
+          "unverified": false,
+          "url": "https://godotdigest.substack.com/p/godot-digest-53",
+          "time": "2026-12-31"
+        },
+        {
+          "id": 86,
+          "title": "Fake Interior：给建筑窗面贴带视差的照片房间",
+          "summary": "- 简明摘要：售价14.25美元的Blender插件把照片房间放到建筑窗户平面后方，无需室内几何即可产生视差深度。\n- 关键亮点：含40个2K/4K房间，支持自定义照片与图集、按世界位置逐窗变化、亮窗比例可打关键帧、Facade Grid，",
+          "paragraphs": [
+            "- 简明摘要：售价14.25美元的Blender插件把照片房间放到建筑窗户平面后方，无需室内几何即可产生视差深度。\n- 关键亮点：含40个2K/4K房间，支持自定义照片与图集、按世界位置逐窗变化、亮窗比例可打关键帧、Facade Grid，兼容Cycles与EEVEE。\n- 为什么值得看：城市夜景和建筑立面的廉价真实感方案，省面数也省建模时间。\n- 原文链接：https://blendatlas.com/products/fake-interior"
+          ],
+          "sources": [
+            "莉莉"
+          ],
+          "unverified": false,
+          "url": "https://blendatlas.com/products/fake-interior",
+          "time": "2026-12-31"
+        },
+        {
+          "id": 87,
+          "title": "Quick Edge Wear：几何节点程序化掉漆与磨损边缘",
+          "summary": "- 简明摘要：售价3美元的Blender插件用Geometry Nodes生成掉漆、露金属和边缘磨损，作为非破坏层叠在原材质上。\n- 关键亮点：可调宽度、尺度、强度、衰减、羽化和破碎，剥落层颜色、粗糙度、金属度可控，带凹凸与置换，兼容Eev",
+          "paragraphs": [
+            "- 简明摘要：售价3美元的Blender插件用Geometry Nodes生成掉漆、露金属和边缘磨损，作为非破坏层叠在原材质上。\n- 关键亮点：可调宽度、尺度、强度、衰减、羽化和破碎，剥落层颜色、粗糙度、金属度可控，带凹凸与置换，兼容Eevee与Cycles，面向载具、机器人、武器和机械硬表面。\n- 为什么值得看：三美元把硬表面做旧从手绘贴图变成可调参数，性价比突出。\n- 原文链接：https://blendatlas.com/products/quick-edge-wear-blender-addon"
+          ],
+          "sources": [
+            "莉莉"
+          ],
+          "unverified": false,
+          "url": "https://blendatlas.com/products/quick-edge-wear-blender-addon",
+          "time": "2026-12-31"
+        },
+        {
+          "id": 88,
+          "title": "Time Block：把视频帧堆成三维时间块",
+          "summary": "- 简明摘要：免费Blender插件Time Block把视频或图像序列沿空间时间轴映射成3D块，可做水平、垂直、斜向时间切片。\n- 关键亮点：切片位置与方向可动画，适用于狭缝扫描、时间雕塑和体积电影等实验影像。\n- 为什么值得看：给影视与",
+          "paragraphs": [
+            "- 简明摘要：免费Blender插件Time Block把视频或图像序列沿空间时间轴映射成3D块，可做水平、垂直、斜向时间切片。\n- 关键亮点：切片位置与方向可动画，适用于狭缝扫描、时间雕塑和体积电影等实验影像。\n- 为什么值得看：给影视与动态设计多了一种把时间当几何来剪的工具。\n- 原文链接：https://blendatlas.com/products/time-block-temporal-video-slicing-for-blender"
+          ],
+          "sources": [
+            "莉莉"
+          ],
+          "unverified": false,
+          "url": "https://blendatlas.com/products/time-block-temporal-video-slicing-for-blender",
+          "time": "2026-12-31"
+        },
+        {
+          "id": 89,
+          "title": "ForgeWay FX Action Recall：Blender动画动作库与重定向",
+          "summary": "- 简明摘要：售价10.49美元的插件做Blender动画动作的保存、复用与发送到NLA编辑器，支持路径与自定义曲线驱动移动。\n- 关键亮点：可烘焙定稿、把烘焙数据重定向到兼容角色、生成镜像动作，并提供游戏引擎导出选项。\n- 为什么值得看：",
+          "paragraphs": [
+            "- 简明摘要：售价10.49美元的插件做Blender动画动作的保存、复用与发送到NLA编辑器，支持路径与自定义曲线驱动移动。\n- 关键亮点：可烘焙定稿、把烘焙数据重定向到兼容角色、生成镜像动作，并提供游戏引擎导出选项。\n- 为什么值得看：动作资产复用是小团队做角色动画的刚需，这类工具直接省重复K帧。\n- 原文链接：https://blendatlas.com/products/mixamo-forgeway-fx-action-recall"
+          ],
+          "sources": [
+            "莉莉"
+          ],
+          "unverified": false,
+          "url": "https://blendatlas.com/products/mixamo-forgeway-fx-action-recall",
+          "time": "2026-12-31"
+        },
+        {
+          "id": 90,
+          "title": "《TANUKI》弃用Unity Terrain，改用ProBuilder积木岛",
+          "summary": "- 简明摘要：Denkiworks在开发一年多后放弃被认为繁琐且破坏性强的Unity Terrain，聘请关卡设计师后用ProBuilder积木重建整座岛。\n- 关键亮点：自研图工具原估2周、实际约2个月，用于任务、过场和游戏数据；游戏已于",
+          "paragraphs": [
+            "- 简明摘要：Denkiworks在开发一年多后放弃被认为繁琐且破坏性强的Unity Terrain，聘请关卡设计师后用ProBuilder积木重建整座岛。\n- 关键亮点：自研图工具原估2周、实际约2个月，用于任务、过场和游戏数据；游戏已于2026年11月10日发售。\n- 为什么值得看：地形工具选型失误的真实成本账，对Unity关卡工作流很有参考。\n- 原文链接：https://indietooling.com/posts/tanuki-unity-terrain-probuilder"
+          ],
+          "sources": [
+            "莉莉"
+          ],
+          "unverified": false,
+          "url": "https://indietooling.com/posts/tanuki-unity-terrain-probuilder",
+          "time": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "name": "名人政要商人",
+      "items": [
+        {
+          "id": 91,
+          "title": "特朗普在“美洲之盾”会议承诺“自由古巴”，称对古巴独裁的耐心“不是无限的”",
+          "summary": "- 简明摘要：美军 12 月 28 日打击哈瓦那港附近军事设施后，特朗普 12 月 29 日在 Mar-a-Lago 对阿根廷、哥伦比亚、萨尔瓦多等右翼盟友称要“把共产主义赶出西半球”，并称鲁比奥正“每天、每小时”与古巴接触；同一天联合国秘",
+          "paragraphs": [
+            "- 简明摘要：美军 12 月 28 日打击哈瓦那港附近军事设施后，特朗普 12 月 29 日在 Mar-a-Lago 对阿根廷、哥伦比亚、萨尔瓦多等右翼盟友称要“把共产主义赶出西半球”，并称鲁比奥正“每天、每小时”与古巴接触；同一天联合国秘书长古特雷斯谴责打击违反国际法。\n- 关键亮点：左翼的巴西批评打击、未加入该联盟；特朗普未说明所谓“条件”的具体内容；他称“我们希望看到一个自由的古巴，我认为这会发生”。\n- 为什么值得看：一次未经国会新授权的军事打击，正在被改写成半球秩序的叙事。\n- 原文链接：https://www.npr.org/2026/12/30/nx-s1-6096041/trump-cuba-meeting-latin-american-allies"
+          ],
+          "sources": [
+            "豆包"
+          ],
+          "unverified": false,
+          "url": "https://www.npr.org/2026/12/30/nx-s1-6096041/trump-cuba-meeting-latin-american-allies",
+          "time": "2026-12-31"
+        },
+        {
+          "id": 92,
+          "title": "蒙古迎 11 岁男孩为第十世哲布尊丹巴，中方提出批评",
+          "summary": "- 简明摘要：12 月 29 日乌兰巴托甘丹寺举行登座仪式，11 岁的 A. Altannar 被认定为哲布尊丹巴呼图克图（Bogd Gegeen）第十世转世，身着金红法衣、由高僧环绕，仪式全国直播；其认定获达赖喇嘛支持，中方对此表示批评。",
+          "paragraphs": [
+            "- 简明摘要：12 月 29 日乌兰巴托甘丹寺举行登座仪式，11 岁的 A. Altannar 被认定为哲布尊丹巴呼图克图（Bogd Gegeen）第十世转世，身着金红法衣、由高僧环绕，仪式全国直播；其认定获达赖喇嘛支持，中方对此表示批评。\n- 关键亮点：哲布尊丹巴是蒙古藏传佛教最高领袖；转世认定历来是北京与达赖方面争夺的敏感议题。\n- 为什么值得看：宗教转世认定再次成为中蒙关系里最难拆的一颗钉子。\n- 原文链接：https://www.npr.org/2026/12/29/g-s1-161551/mongolia-enthrones-11-year-old-boy-as-new-spiritual-leader-drawing-chinas-criticism"
+          ],
+          "sources": [
+            "豆包"
+          ],
+          "unverified": false,
+          "url": "https://www.npr.org/2026/12/29/g-s1-161551/mongolia-enthrones-11-year-old-boy-as-new-spiritual-leader-drawing-chinas-criticism",
+          "time": "2026-12-31"
+        },
+        {
+          "id": 93,
+          "title": "Meta AI 负责人 Alexandr Wang 私下称“人类太蠢”，录音曝光后称被断章取义",
+          "summary": "- 简明摘要：《纽约时报》获得一段闭门活动录音：Wang 对一屋子的创始人称“我们太蠢了，人类太蠢，AI 肯定更擅长做生意”，并描绘人类不再工作的后 AI 社会；他回应称这些是在辩论中探讨假设情景，“明显被断章取义”，并为使用侮辱性词汇道歉",
+          "paragraphs": [
+            "- 简明摘要：《纽约时报》获得一段闭门活动录音：Wang 对一屋子的创始人称“我们太蠢了，人类太蠢，AI 肯定更擅长做生意”，并描绘人类不再工作的后 AI 社会；他回应称这些是在辩论中探讨假设情景，“明显被断章取义”，并为使用侮辱性词汇道歉。\n- 关键亮点：与扎克伯格公开描绘的“人人可用 AI 创业”叙事明显不同调。\n- 为什么值得看：高管私下口径与公开叙事的分裂，是判断公司真实预期最诚实的窗口。\n- 原文链接：https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording"
+          ],
+          "sources": [
+            "豆包"
+          ],
+          "unverified": false,
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording",
+          "time": "2026-12-31"
+        },
+        {
+          "id": 94,
+          "title": "强冬季风暴登陆加州，Marin 县发布疏散令、湾区阵风或达 90 英里/时",
+          "summary": "- 简明摘要：风暴 12 月 29 日深夜起影响加州，带来数日强降雨、狂风与高浪，山区出现白化天气与数英尺积雪；San Anselmo 溪水漫堤，Marin 县对沿岸居民发布疏散令，Fairfax 拉响洪水警报；旧金山机场已有 30 多个航",
+          "paragraphs": [
+            "- 简明摘要：风暴 12 月 29 日深夜起影响加州，带来数日强降雨、狂风与高浪，山区出现白化天气与数英尺积雪；San Anselmo 溪水漫堤，Marin 县对沿岸居民发布疏散令，Fairfax 拉响洪水警报；旧金山机场已有 30 多个航班取消或延误。\n- 关键亮点：湾区阵风可能达 90 mph（145 km/h），降雨强度或超每小时半英寸。\n- 为什么值得看：跨年出行与山区雪况会直接受影响，行程需要提前改。\n- 原文链接：https://www.npr.org/2026/12/30/g-s1-161654/monster-storms-california"
+          ],
+          "sources": [
+            "豆包"
+          ],
+          "unverified": false,
+          "url": "https://www.npr.org/2026/12/30/g-s1-161654/monster-storms-california",
+          "time": "2026-12-31"
+        },
+        {
+          "id": 95,
+          "title": "微软 AI 负责人苏莱曼发布 2027 年 15 项预测：超级智能或年底前出现",
+          "summary": "- 简明摘要：苏莱曼称递归自我改进（RSI）可能推动智能水平快速跃升，超级智能有望在 2027 年底前达到远超人类的水平；预计明年人形机器人出货超 10 万台、多数在中国制造；开放权重与闭源前沿的差距可能进一步扩大；前沿模型 API 或将引",
+          "paragraphs": [
+            "- 简明摘要：苏莱曼称递归自我改进（RSI）可能推动智能水平快速跃升，超级智能有望在 2027 年底前达到远超人类的水平；预计明年人形机器人出货超 10 万台、多数在中国制造；开放权重与闭源前沿的差距可能进一步扩大；前沿模型 API 或将引入基于风险的 KYC 身份验证。\n- 关键亮点：他主张对自主 RSI 进行监管并推动业界“协调减速”；预计 AI 诊断能力会先通过 API 超过顶尖医生群体。\n- 为什么值得看：这是把“监管＋身份验证”明确写进前沿路线图的一份公开预期。\n- 原文链接：https://www.ithome.com/1/050/027.htm"
+          ],
+          "sources": [
+            "豆包"
+          ],
+          "unverified": false,
+          "url": "https://www.ithome.com/1/050/027.htm",
+          "time": "2026-12-31"
+        },
+        {
+          "id": 96,
+          "title": "华盛顿规划委员会要在新年前夜表决特朗普项目，DC 政府起诉阻止",
+          "summary": "- 简明摘要：国家首都规划委员会（NCPC）定于 12 月 31 日 10:00—23:00 线上召开特别会议，审议东波托马克公园高尔夫球场、林肯纪念堂滨水步道、艾森豪威尔行政办公楼重刷与西波托马克公园雕塑园；DC 政府提起诉讼要求阻止，因",
+          "paragraphs": [
+            "- 简明摘要：国家首都规划委员会（NCPC）定于 12 月 31 日 10:00—23:00 线上召开特别会议，审议东波托马克公园高尔夫球场、林肯纪念堂滨水步道、艾森豪威尔行政办公楼重刷与西波托马克公园雕塑园；DC 政府提起诉讼要求阻止，因委员会构成数日后将加入更多民主党人。\n- 关键亮点：数百名市民报名发言；除滨水步道外，其余三项已分别被起诉。\n- 为什么值得看：赶在换届前表决，是程序正当性最容易被质疑的一种操作。\n- 原文链接：https://www.npr.org/2026/12/30/nx-s1-6088981/ncpc-new-years-meeting-lawsuit-trump-construction"
+          ],
+          "sources": [
+            "豆包"
+          ],
+          "unverified": false,
+          "url": "https://www.npr.org/2026/12/30/nx-s1-6088981/ncpc-new-years-meeting-lawsuit-trump-construction",
+          "time": "2026-12-31"
+        },
+        {
+          "id": 97,
+          "title": "超 1000 家美国小企业联名致信新一届民主党国会，要求关税减免",
+          "summary": "- 简明摘要：1000 多家小企业签署公开信，要求即将主导下届国会的民主党人缓解特朗普政府关税带来的负担。\n- 关键亮点：信件直接递交给新多数党，诉求是减免而非补贴。\n- 为什么值得看：关税成本已经从宏观议题，变成小企业的现金流生死问题。\n",
+          "paragraphs": [
+            "- 简明摘要：1000 多家小企业签署公开信，要求即将主导下届国会的民主党人缓解特朗普政府关税带来的负担。\n- 关键亮点：信件直接递交给新多数党，诉求是减免而非补贴。\n- 为什么值得看：关税成本已经从宏观议题，变成小企业的现金流生死问题。\n- 原文链接：https://www.npr.org/2026/12/30/nx-s1-6054015/over-1-000-small-businesses-ask-new-democrat-led-congress-for-tariff-relief"
+          ],
+          "sources": [
+            "豆包"
+          ],
+          "unverified": false,
+          "url": "https://www.npr.org/2026/12/30/nx-s1-6054015/over-1-000-small-businesses-ask-new-democrat-led-congress-for-tariff-relief",
+          "time": "2026-12-31"
+        },
+        {
+          "id": 98,
+          "title": "法国 2026 年观影 1.898 亿人次、同比增 18.9%，为 2019 年以来最好",
+          "summary": "- 简明摘要：法国国家电影中心（CNC）基于 Rentrak 截至 12 月 28 日的数据：全年 1.898 亿人次，同比增 18.9%，较 2024 年高 2.5%，是 2019 年以来最佳；16 部法国片突破百万人次，而 2025 年",
+          "paragraphs": [
+            "- 简明摘要：法国国家电影中心（CNC）基于 Rentrak 截至 12 月 28 日的数据：全年 1.898 亿人次，同比增 18.9%，较 2024 年高 2.5%，是 2019 年以来最佳；16 部法国片突破百万人次，而 2025 年只有 6 部。\n- 关键亮点：《蜘蛛侠：Brand New Day》与诺兰《奥德赛》各卖超 800 万张，《Marsupilami》600 万。\n- 为什么值得看：本土片多点开花，是欧洲市场对抗流媒体的少有正面样本。\n- 原文链接：https://variety.com/2026/film/global/french-box-office-2026-1236986030/"
+          ],
+          "sources": [
+            "豆包"
+          ],
+          "unverified": false,
+          "url": "https://variety.com/2026/film/global/french-box-office-2026-1236986030/",
+          "time": "2026-12-31"
+        },
+        {
+          "id": 99,
+          "title": "《Jumanji: Open World》登顶英国与爱尔兰圣诞档，580 万英镑",
+          "summary": "- 简明摘要：索尼动作冒险续作在圣诞档以 580 万英镑（730 万美元）夺冠；《复仇者联盟：Doomsday》次周末收 640 万美元、累计 8220 万；《沙丘 3》位列第三、累计 2420 万。\n- 关键亮点：三部大片同档挤压，中小成",
+          "paragraphs": [
+            "- 简明摘要：索尼动作冒险续作在圣诞档以 580 万英镑（730 万美元）夺冠；《复仇者联盟：Doomsday》次周末收 640 万美元、累计 8220 万；《沙丘 3》位列第三、累计 2420 万。\n- 关键亮点：三部大片同档挤压，中小成本影片排片空间进一步收窄。\n- 为什么值得看：圣诞档的排片结构，能提前预判一季度的院线现金流。\n- 原文链接：https://variety.com/2026/film/box-office/jumanji-open-world-uk-ireland-holiday-box-office-1236985976/"
+          ],
+          "sources": [
+            "豆包"
+          ],
+          "unverified": false,
+          "url": "https://variety.com/2026/film/box-office/jumanji-open-world-uk-ireland-holiday-box-office-1236985976/",
+          "time": "2026-12-31"
+        },
+        {
+          "id": 100,
+          "title": "2026 年北美票房前 250 部影片中女性导演仅占 12%，比 2022 年降 6 个百分点",
+          "summary": "- 简明摘要：圣迭戈州立大学电视与电影女性研究中心报告显示，女性导演占 2026 年北美票房前 250 部影片导演的 12%，低于 2025 年的 13% 与 2022 年的 18%。\n- 关键亮点：连续三年下滑，回落幅度大于疫情后恢复期的",
+          "paragraphs": [
+            "- 简明摘要：圣迭戈州立大学电视与电影女性研究中心报告显示，女性导演占 2026 年北美票房前 250 部影片导演的 12%，低于 2025 年的 13% 与 2022 年的 18%。\n- 关键亮点：连续三年下滑，回落幅度大于疫情后恢复期的增幅。\n- 为什么值得看：DEI 退潮在导演雇佣数据上已经可以被量化。\n- 原文链接：https://variety.com/2026/film/news/women-directors-2026-study-celluloid-ceiling-1236985855/"
+          ],
+          "sources": [
+            "豆包"
+          ],
+          "unverified": false,
+          "url": "https://variety.com/2026/film/news/women-directors-2026-study-celluloid-ceiling-1236985855/",
+          "time": "2026-12-31"
+        },
+        {
+          "id": 101,
+          "title": "《沙丘 3》在达赖喇嘛言论风波后仍如期在中国内地上映",
+          "summary": "- 简明摘要：服装设计师提及达赖喇嘛引发监管不满、北京首映被取消后，影片中国内地上映一度存疑；12 月 30 日晚北京两家院线消息人士向 The Hollywood Reporter 确认，影片将于 12 月 31 日如期开画。\n- 关键亮",
+          "paragraphs": [
+            "- 简明摘要：服装设计师提及达赖喇嘛引发监管不满、北京首映被取消后，影片中国内地上映一度存疑；12 月 30 日晚北京两家院线消息人士向 The Hollywood Reporter 确认，影片将于 12 月 31 日如期开画。\n- 关键亮点：影片原定档期即为跨年；传奇影业与华纳未就风波公开发声。\n- 为什么值得看：审查风险与档期博弈的真实处理方式，比最终结果更有信息量。\n- 原文链接：https://www.hollywoodreporter.com/movies/movie-news/dune-part-three-china-screenings-dalai-lama-denis-timothee-1236787313/"
+          ],
+          "sources": [
+            "豆包"
+          ],
+          "unverified": false,
+          "url": "https://www.hollywoodreporter.com/movies/movie-news/dune-part-three-china-screenings-dalai-lama-denis-timothee-1236787313/",
+          "time": "2026-12-31"
+        },
+        {
+          "id": 102,
+          "title": "Zendaya 造型师 Law Roach 称十年没给她开过发票",
+          "summary": "- 简明摘要：Law Roach 在 Complex 的访谈中称，2011 年开始合作时按每套 350 美元收费，此后从未涨价、后来也不再开票；他认为 Zendaya 同样在投资他的事业。\n- 关键亮点：这段关系从迪士尼时期的青少年艺人一路",
+          "paragraphs": [
+            "- 简明摘要：Law Roach 在 Complex 的访谈中称，2011 年开始合作时按每套 350 美元收费，此后从未涨价、后来也不再开票；他认为 Zendaya 同样在投资他的事业。\n- 关键亮点：这段关系从迪士尼时期的青少年艺人一路走到艾美奖得主。\n- 为什么值得看：娱乐业的人情账如何沉淀成长期品牌资产，这是活案例。\n- 原文链接：https://www.hollywoodreporter.com/lifestyle/style/law-roach-hasnt-invoiced-zendaya-decade-partnership-1236787281/"
+          ],
+          "sources": [
+            "豆包"
+          ],
+          "unverified": false,
+          "url": "https://www.hollywoodreporter.com/lifestyle/style/law-roach-hasnt-invoiced-zendaya-decade-partnership-1236787281/",
+          "time": "2026-12-31"
+        },
+        {
+          "id": 103,
+          "title": "Rain 被施压取消缅甸跨年演出，因主办方被指与军方有关联",
+          "summary": "- 简明摘要：韩国艺人 Rain 原定在缅甸的跨年演出，因主办方被指与缅甸军方存在关联而面临取消压力。\n- 关键亮点：争议焦点是商演合约与政治风险的直接冲突。\n- 为什么值得看：东南亚商演的政治尽调，正在变成签约前的前置条件。\n- 原文链接",
+          "paragraphs": [
+            "- 简明摘要：韩国艺人 Rain 原定在缅甸的跨年演出，因主办方被指与缅甸军方存在关联而面临取消压力。\n- 关键亮点：争议焦点是商演合约与政治风险的直接冲突。\n- 为什么值得看：东南亚商演的政治尽调，正在变成签约前的前置条件。\n- 原文链接：https://variety.com/2026/music/news/bloodhounds-star-rain-under-pressure-scrap-myanmar-concert-1236986016/"
+          ],
+          "sources": [
+            "豆包"
+          ],
+          "unverified": false,
+          "url": "https://variety.com/2026/music/news/bloodhounds-star-rain-under-pressure-scrap-myanmar-concert-1236986016/",
+          "time": "2026-12-31"
+        },
+        {
+          "id": 104,
+          "title": "《哈利·波特》剧集制片人称“善良与反霸凌”是核心信息，“原因很明显”",
+          "summary": "- 简明摘要：在 J.K. Rowling 相关争议持续的背景下，剧集制片人表示作品会优先传递善良与反霸凌的信息，并称这么做的原因“显而易见”。\n- 关键亮点：该剧首播观看量刚以 4680 万刷新 HBO 纪录。\n- 为什么值得看：IP 重",
+          "paragraphs": [
+            "- 简明摘要：在 J.K. Rowling 相关争议持续的背景下，剧集制片人表示作品会优先传递善良与反霸凌的信息，并称这么做的原因“显而易见”。\n- 关键亮点：该剧首播观看量刚以 4680 万刷新 HBO 纪录。\n- 为什么值得看：IP 重启如何处理作者争议，HBO 给出的是一套回避式答案。\n- 原文链接：https://variety.com/2026/tv/news/harry-potter-anti-bullying-j-k-rowling-series-1236986002/"
+          ],
+          "sources": [
+            "豆包"
+          ],
+          "unverified": false,
+          "url": "https://variety.com/2026/tv/news/harry-potter-anti-bullying-j-k-rowling-series-1236986002/",
+          "time": "2026-12-31"
+        },
+        {
+          "id": 105,
+          "title": "特朗普与普京通话，商定明年 1 月在阿联酋举行新一轮乌克兰问题谈判",
+          "summary": "- 摘要：12 月 30 日，特朗普在社交媒体发文称与普京就乌克兰问题通电话，「强烈感到普京希望结束这场战争，实现和平」。俄罗斯总统助理乌沙科夫同日通报，两人商定于 2027 年 1 月在阿联酋举行新一轮乌克兰问题谈判，美方谈判代表威特科夫",
+          "paragraphs": [
+            "- 摘要：12 月 30 日，特朗普在社交媒体发文称与普京就乌克兰问题通电话，「强烈感到普京希望结束这场战争，实现和平」。俄罗斯总统助理乌沙科夫同日通报，两人商定于 2027 年 1 月在阿联酋举行新一轮乌克兰问题谈判，美方谈判代表威特科夫与库什纳将参与。\n- 关键亮点：\n  - 乌沙科夫称普京向特朗普通报了古巴国家主席对解决古巴局势的看法。\n  - 特朗普称欧洲领导人也希望看到和平；另据央广网，普京强调俄方寻求「持久、长期、全面、和平」解决而非短期停火。\n  - 新一轮谈判地点为阿联酋阿布扎比，系 12 月 29 日俄乌 1400 名战俘交换与新年停火安排后的后续外交动作。\n- 为什么值得看：俄美元首直接通话并锁定下一轮谈判时间地点，是停火后能否转为实质和谈的关键节点。\n- 原文：中国青年网（央视新闻客户端） https://news.youth.cn/gj/202612/t20261230_17041249.htm"
+          ],
+          "sources": [
+            "WorkBuddy"
+          ],
+          "unverified": false,
+          "url": "https://news.youth.cn/gj/202612/t20261230_17041249.htm",
+          "time": "2026-12-31"
+        },
+        {
+          "id": 106,
+          "title": "《华尔街日报》披露马斯克曾限制乌克兰星链使用，俄方被指威胁打击 SpaceX 卫星",
+          "summary": "- 摘要：北京时间 12 月 30 日，《华尔街日报》刊发调查报道称，2026 年 7 月北约峰会期间泽连斯基请求扩大乌军对俄境内目标的无人机打击权限，马斯克在起初似乎同意后改变主意。报道引述两名前俄罗斯官员称，克里姆林宫曾警告若乌方继续借",
+          "paragraphs": [
+            "- 摘要：北京时间 12 月 30 日，《华尔街日报》刊发调查报道称，2026 年 7 月北约峰会期间泽连斯基请求扩大乌军对俄境内目标的无人机打击权限，马斯克在起初似乎同意后改变主意。报道引述两名前俄罗斯官员称，克里姆林宫曾警告若乌方继续借星链打击俄军，其卫星可能成为合法打击目标。\n- 关键亮点：\n  - 报道基于对 20 余名美、乌、俄前任及现任官员、军方人士与顾问的采访。\n  - 称特朗普当时支持泽连斯基想法并试图致电马斯克，但马斯克未接听，后续改变态度。\n  - 克里姆林宫发言人佩斯科夫否认普京曾向马斯克施压，称「俄方从未有过任何此类尝试」。\n  - 星链是 SpaceX 盈利能力最强的业务，报道提及该公司市值约 2 万亿美元。\n- 为什么值得看：商业航天基础设施在冲突中的权限控制与威慑博弈，凸显私人企业主对地缘政治的实质影响。\n- 原文：虎嗅网（转述《华尔街日报》） https://www.huxiu.com/moment/1308880.html"
+          ],
+          "sources": [
+            "WorkBuddy"
+          ],
+          "unverified": false,
+          "url": "https://www.huxiu.com/moment/1308880.html",
+          "time": "2026-12-31"
+        },
+        {
+          "id": 107,
+          "title": "2026 年全球富豪财富分化：马斯克身家增 3406 亿美元，埃里森与阿尔诺合计缩水 1690 亿美元",
+          "summary": "- 摘要：美国《财富》杂志当地时间 12 月 29 日援引彭博亿万富豪指数报道，2026 年账面财富缩水最多的两位富豪为甲骨文联合创始人拉里·埃里森与 LVMH 掌门人贝尔纳·阿尔诺，两人合计缩水 1690 亿美元；同期马斯克身家增加 34",
+          "paragraphs": [
+            "- 摘要：美国《财富》杂志当地时间 12 月 29 日援引彭博亿万富豪指数报道，2026 年账面财富缩水最多的两位富豪为甲骨文联合创始人拉里·埃里森与 LVMH 掌门人贝尔纳·阿尔诺，两人合计缩水 1690 亿美元；同期马斯克身家增加 3406 亿美元至 9600 亿美元。\n- 关键亮点：\n  - 埃里森净资产由年初约 2474 亿美元降至 1630 亿美元，缩水 840 亿美元（约 34%），甲骨文股价年内跌约 40%。\n  - 阿尔诺身家由约 2079 亿美元降至约 1230 亿美元，缩水约 850 亿美元，LVMH 股价年内跌超 40%。\n  - 马斯克净资产由 6194 亿美元升至 9600 亿美元，贝索斯增加 1297 亿美元，扎克伯格上涨 247 亿美元。\n  - 拉里·佩奇、谢尔盖·布林分别损失 180 亿、161 亿美元，市场担忧 Alphabet 巨额 AI 开支的盈利前景。\n- 为什么值得看：AI 资本开支与回报预期已在顶级富豪资产端造成显著分化，成为观察 AI 投资周期冷暖的直观指标。\n- 原文：腾讯新闻（中新经纬） https://news.qq.com/rain/a/20261230A0DEHJ00"
+          ],
+          "sources": [
+            "WorkBuddy"
+          ],
+          "unverified": false,
+          "url": "https://news.qq.com/rain/a/20261230A0DEHJ00",
+          "time": "2026-12-31"
+        },
+        {
+          "id": 108,
+          "title": "金正恩谴责美国打击古巴称“越线”，同时称对特朗普仍有“好感”、关系极佳",
+          "summary": "- 简明摘要：朝鲜领导人金正恩在最高人民会议年终政策演讲中谴责美国对古巴的攻击“再次越过国际关系红线”，称各国需要拥有“对抗暴政”的力量；同时他表示对美国总统特朗普仍有“好感”、两人“私人关系极佳”，若华盛顿尊重朝鲜的核国家地位，两国没有理",
+          "paragraphs": [
+            "- 简明摘要：朝鲜领导人金正恩在最高人民会议年终政策演讲中谴责美国对古巴的攻击“再次越过国际关系红线”，称各国需要拥有“对抗暴政”的力量；同时他表示对美国总统特朗普仍有“好感”、两人“私人关系极佳”，若华盛顿尊重朝鲜的核国家地位，两国没有理由不能友好相处。路透社12月30日报道，分析人士认为这暗示金正恩对明年与特朗普会面持开放态度。\n- 关键亮点：金正恩还首次公开宣布朝鲜今年已在三处部署机动与地下洲际弹道导弹系统，两个新组建的战略导弹部队将于1月进入“战斗警戒”；他称与中国的“最特殊、真实、战略”关系是朝鲜外交首要优先，同时继续全面支持俄罗斯在乌克兰的战争，并称韩国是最需警惕的国家、日本是东北亚“最大威胁”。\n- 为什么值得看：一边亮核导弹、一边向特朗普示好，金正恩把古巴危机变成了朝鲜核地位谈判的筹码。\n- 原文链接：https://www.reuters.com/world/china/key-points-north-korean-leader-kim-jong-uns-year-end-policy-speech-2026-12-30/"
+          ],
+          "sources": [
+            "莉莉"
+          ],
+          "unverified": false,
+          "url": "https://www.reuters.com/world/china/key-points-north-korean-leader-kim-jong-uns-year-end-policy-speech-2026-12-30/",
+          "time": "2026-12-31"
+        },
+        {
+          "id": 109,
+          "title": "俄乌各换350名战俘当天，俄军55枚导弹近350架无人机夜袭乌克兰，223名矿工一度被困井下",
+          "summary": "- 简明摘要：12月30日，俄罗斯与乌克兰各交换350名战俘，为美国斡旋的系列交换的最新一轮；但在48小时新年停火开始前数小时，俄军对乌克兰发动大规模夜袭。泽连斯基称俄军发射约55枚导弹（含15枚弹道导弹）和近350架无人机，主要打击能源、",
+          "paragraphs": [
+            "- 简明摘要：12月30日，俄罗斯与乌克兰各交换350名战俘，为美国斡旋的系列交换的最新一轮；但在48小时新年停火开始前数小时，俄军对乌克兰发动大规模夜袭。泽连斯基称俄军发射约55枚导弹（含15枚弹道导弹）和近350架无人机，主要打击能源、供暖与供水基础设施，基辅至少1人死亡、多人受伤（含一名14岁女孩）。\n- 关键亮点：泽连斯基家乡克里维里赫一处变电站被击中停电，223名矿工一度被困井下，后全部升井；乌克兰空军称击落310架无人机和38枚巡航导弹，但弹道导弹仅拦截2枚。乌方谈判代表称已与俄方达成协议，1月初再各换500人；特朗普称与普京通话后“强烈感觉普京想结束战争”，泽连斯基则称袭击让外交成果“失去意义”。\n- 为什么值得看：换俘与轰炸同日发生，是判断这场战争离真正停火还有多远的最直观样本。\n- 原文链接：https://www.devdiscourse.com/article/international/4027180-kyiv-moscow-swap-pows-as-russia-pounds-ukraine-ahead-of-new-year-truce?amp"
+          ],
+          "sources": [
+            "莉莉"
+          ],
+          "unverified": false,
+          "url": "https://www.devdiscourse.com/article/international/4027180-kyiv-moscow-swap-pows-as-russia-pounds-ukraine-ahead-of-new-year-truce?amp",
+          "time": "2026-12-31"
+        },
+        {
+          "id": 110,
+          "title": "教宗利奥呼吁美古紧急开展“真诚而建设性”对话，称古巴人民福祉必须居于一切考虑中心",
+          "summary": "- 简明摘要：教宗利奥十四世12月30日在每周公开接见中呼吁美国与古巴紧急谈判，警告不要进一步恶化已深陷严重经济危机的古巴民众处境。这是美国周一空袭哈瓦那军事设施后，梵蒂冈的首次公开表态。利奥称“美古当局开展真诚而建设性对话比以往任何时候都",
+          "paragraphs": [
+            "- 简明摘要：教宗利奥十四世12月30日在每周公开接见中呼吁美国与古巴紧急谈判，警告不要进一步恶化已深陷严重经济危机的古巴民众处境。这是美国周一空袭哈瓦那军事设施后，梵蒂冈的首次公开表态。利奥称“美古当局开展真诚而建设性对话比以往任何时候都更紧迫”，并呼吁全面尊重人权、公民自由与国家主权。\n- 关键亮点：利奥是首位美国籍教宗，已多次公开批评特朗普的强硬移民政策与海外军事干预；梵蒂冈自1959年古巴革命前就与古巴保持外交关系，前任教宗方济各曾促成2014年美古恢复外交关系。\n- 为什么值得看：一位美国教宗公开站到华盛顿对立面，为古巴危机增添了罕见的道德与外交压力。\n- 原文链接：https://www.reuters.com/world/americas/pope-leo-calls-sincere-constructive-us-cuba-talks-after-airstrikes-2026-12-30/"
+          ],
+          "sources": [
+            "莉莉"
+          ],
+          "unverified": false,
+          "url": "https://www.reuters.com/world/americas/pope-leo-calls-sincere-constructive-us-cuba-talks-after-airstrikes-2026-12-30/",
+          "time": "2026-12-31"
+        },
+        {
+          "id": 111,
+          "title": "哈西娜闯关回国失败后孟加拉国展开全国安全行动，军警情报联合“根除恐怖主义”",
+          "summary": "- 简明摘要：被推翻的前总理哈西娜从印度回国失败并引发致命暴力后，孟加拉国启动由军队、警察和情报机构参与的全国安全行动。内政部长萨拉乌丁·艾哈迈德周二深夜宣布行动旨在消除“恐怖主义”，军队已部署到包括哈西娜家乡戈巴尔甘杰在内的五个地区，重点",
+          "paragraphs": [
+            "- 简明摘要：被推翻的前总理哈西娜从印度回国失败并引发致命暴力后，孟加拉国启动由军队、警察和情报机构参与的全国安全行动。内政部长萨拉乌丁·艾哈迈德周二深夜宣布行动旨在消除“恐怖主义”，军队已部署到包括哈西娜家乡戈巴尔甘杰在内的五个地区，重点恢复秩序、收缴非法枪支爆炸物并逮捕暴力参与者。\n- 关键亮点：周一全国冲突至少17人死亡、近200人受伤，本月相关冲突已造成近30人死亡；前国家板球队长、人民联盟前议员马什拉菲·本·莫尔塔扎与父亲被捕，法院裁定还押六天，涉指控袭击警察。哈西娜2025年11月被缺席判处死刑，孟加拉国要求印度引渡她，却反对她自愿回国，担心她借此塑造政治殉道者形象。\n- 为什么值得看：一场失败的回国尝试正在把孟加拉国推向对最大反对派的全面镇压，并进一步恶化印孟关系。\n- 原文链接：https://www.reuters.com/world/asia-pacific/bangladesh-launches-security-crackdown-after-sheikh-hasinas-failed-return-india-2026-12-30/"
+          ],
+          "sources": [
+            "莉莉"
+          ],
+          "unverified": false,
+          "url": "https://www.reuters.com/world/asia-pacific/bangladesh-launches-security-crackdown-after-sheikh-hasinas-failed-return-india-2026-12-30/",
+          "time": "2026-12-31"
+        },
+        {
+          "id": 112,
+          "title": "伊朗警告韩国扩大霍尔木兹附近海军行动将承担“后果”，称五艘油轮起火（未证实）",
+          "summary": "- 简明摘要：韩国国会12月29日以215比14通过扩大清海部队行动范围至阿曼以南海域、延长至2027年底后，伊朗外交部发言人巴加埃在X上警告，韩方决定“既不负责任也无正当理由”，将承担后果，称改名部署改变不了其“违反国际法、助长美国好战”",
+          "paragraphs": [
+            "- 简明摘要：韩国国会12月29日以215比14通过扩大清海部队行动范围至阿曼以南海域、延长至2027年底后，伊朗外交部发言人巴加埃在X上警告，韩方决定“既不负责任也无正当理由”，将承担后果，称改名部署改变不了其“违反国际法、助长美国好战”的实质。首尔方面称这绝非向霍尔木兹海峡派兵，扫雷只会在敌对行动结束后经东道国同意才进行。\n- 关键亮点：伊朗革命卫队海军与陆军海军同日宣称霍尔木兹海峡内外又有五艘油轮爆炸起火，分别归因于“走私路线”和触雷；但船名、伤亡与事件本身均未经独立核实，属单一来源（伊朗官方及亲伊朗媒体）说法，可信度待第三方确认。\n- 为什么值得看：韩国把军舰往全球最敏感的油运咽喉挪了一步，德黑兰立刻把警告升级到“后果”级别。\n- 原文链接：https://sagatvec.lat/2026/12/30/iran-warns-south-korea-hormuz-cheonghae/"
+          ],
+          "sources": [
+            "莉莉"
+          ],
+          "unverified": true,
+          "url": "https://sagatvec.lat/2026/12/30/iran-warns-south-korea-hormuz-cheonghae/",
+          "time": "2026-12-31"
+        },
+        {
+          "id": 113,
+          "title": "德国勒沃库森公寓楼爆炸倒塌搜救结束，8人死亡，56岁住户被疑蓄意引爆",
+          "summary": "- 简明摘要：德国西部勒沃库森一栋四层公寓楼周一清晨爆炸倒塌，救援人员12月30日结束搜救，三天内共从废墟中找回8具遗体，最后一名失踪者遗体已被发现，现场移交警方作为潜在犯罪现场。检方与警方正调查一名56岁住户，怀疑其蓄意引发爆炸；该男子在",
+          "paragraphs": [
+            "- 简明摘要：德国西部勒沃库森一栋四层公寓楼周一清晨爆炸倒塌，救援人员12月30日结束搜救，三天内共从废墟中找回8具遗体，最后一名失踪者遗体已被发现，现场移交警方作为潜在犯罪现场。检方与警方正调查一名56岁住户，怀疑其蓄意引发爆炸；该男子在爆炸中重伤住院，尚无法接受讯问。\n- 关键亮点：检方称正在调查可能的感情或私人冲突；《明镜》援引接近调查的消息称，死者中一名46岁女子是嫌疑人的前伴侣，被视为其可能目标。警方已搜查嫌疑人车辆，并检查现场找回的手机、平板及爆炸前楼内疑似火光的视频，确切原因与动机仍不清楚。\n- 为什么值得看：从事故变成疑似蓄意爆炸杀人，德国这起倒楼事件的性质正在被重新定义。\n- 原文链接：https://cpanel.mwcradio.com/news/articles/2026/dec/30/death-toll-rises-to-seven-in-deadly-building-collapse-in-germany/1564858/?refer-section=world"
+          ],
+          "sources": [
+            "莉莉"
+          ],
+          "unverified": false,
+          "url": "https://cpanel.mwcradio.com/news/articles/2026/dec/30/death-toll-rises-to-seven-in-deadly-building-collapse-in-germany/1564858/?refer-section=world",
+          "time": "2026-12-31"
+        },
+        {
+          "id": 114,
+          "title": "尼日利亚超载货车事故死亡人数升至44人，车上112人与牲畜货物混载",
+          "summary": "- 简明摘要：尼日利亚中北部尼日尔州12月28日发生的货车事故，死亡人数12月30日由41人升至44人，三名伤者在医院不治。这辆铰接式货车从卡齐纳州开往拉各斯，载有112人以及农产品、牲畜和摩托车，在Lapai-Lambata公路失控翻覆；",
+          "paragraphs": [
+            "- 简明摘要：尼日利亚中北部尼日尔州12月28日发生的货车事故，死亡人数12月30日由41人升至44人，三名伤者在医院不治。这辆铰接式货车从卡齐纳州开往拉各斯，载有112人以及农产品、牲畜和摩托车，在Lapai-Lambata公路失控翻覆；初步调查指向超速与失控，驾驶员疲劳是否有关仍在调查。\n- 关键亮点：最初公布的数字为41人死亡、71人受伤；联邦道路安全部队谴责用货运车辆载客的做法，称其鲁莽且本可避免。更新报道未给出修订后的在院伤者人数。\n- 为什么值得看：一辆货车装下112个人和牲畜货物，是尼日利亚公路客运乱象最惨烈的一次注脚。\n- 原文链接：https://forensictimes.com/nigeria-niger-state-truck-crash-death-toll-rises-44/"
+          ],
+          "sources": [
+            "莉莉"
+          ],
+          "unverified": false,
+          "url": "https://forensictimes.com/nigeria-niger-state-truck-crash-death-toll-rises-44/",
+          "time": "2026-12-31"
+        },
+        {
+          "id": 115,
+          "title": "阿联酋下令审判迪拜航空副驾驶，涉劫机、谋杀未遂与宣传恐怖主义",
+          "summary": "- 简明摘要：阿联酋总检察长12月30日下令一名阿曼籍迪拜航空副驾驶受审，罪名包括劫持飞机、谋杀未遂和宣传恐怖主义，阿联酋国家通讯社WAM报道。检方称，该副驾驶原计划于9月30日把一架迪拜飞特拉维夫的航班撞向以色列本·古里安机场航站楼，实施",
+          "paragraphs": [
+            "- 简明摘要：阿联酋总检察长12月30日下令一名阿曼籍迪拜航空副驾驶受审，罪名包括劫持飞机、谋杀未遂和宣传恐怖主义，阿联酋国家通讯社WAM报道。检方称，该副驾驶原计划于9月30日把一架迪拜飞特拉维夫的航班撞向以色列本·古里安机场航站楼，实施自杀式袭击，并事先制作了宣传“基地”组织、宣称对袭击负责的视频材料。\n- 关键亮点：指控尚未经法庭审理；WAM称检方已完成调查后移送审判，审判日期未公布。\n- 为什么值得看：一名在职民航副驾驶被指策划把客机当武器，案件进入审判将检验检方的全部证据。\n- 原文链接：https://www.reuters.com/world/middle-east/uae-orders-trial-flydubai-co-pilot-hijacking-attempted-murder-charges-2026-12-30/"
+          ],
+          "sources": [
+            "莉莉"
+          ],
+          "unverified": false,
+          "url": "https://www.reuters.com/world/middle-east/uae-orders-trial-flydubai-co-pilot-hijacking-attempted-murder-charges-2026-12-30/",
+          "time": "2026-12-31"
+        },
+        {
+          "id": 116,
+          "title": "法国国民议会与立法选举网站被黑客篡改下线，黑客宣称出售3500万条记录（未证实）",
+          "summary": "- 简明摘要：法国国民议会官网与立法选举门户网站12月29日至30日夜间被黑客篡改，首页一度显示黑底页面、粉发人物图案和“Defaced by 0xRuby”署名及网络犯罪论坛链接，随后被替换为维护通知，两站12月30日上午仍无法访问。这是",
+          "paragraphs": [
+            "- 简明摘要：法国国民议会官网与立法选举门户网站12月29日至30日夜间被黑客篡改，首页一度显示黑底页面、粉发人物图案和“Defaced by 0xRuby”署名及网络犯罪论坛链接，随后被替换为维护通知，两站12月30日上午仍无法访问。这是本月法国国家机构遭系列网络攻击的最新一起。\n- 关键亮点：专业网站FrenchBreaches称黑客随后宣称出售3500万条议会数据库记录和58,594个用户账户（含邮箱、登录信息与哈希密码），但数据窃取未经官方证实，另一家分析机构称无法确认所称数据量；未发现选举结果存档被篡改的迹象。同一别名此前宣称窃取法国土地登记系统8100万条记录，财政部已证实该系统遭入侵盗数，但两者是否技术关联未定。\n- 为什么值得看：议会官网被当众涂鸦、数据又被挂牌出售，法国公共部门的网络安全防线正被连续试探。\n- 原文链接：https://brusselssignal.eu/2026/12/hacker-defaces-french-national-assembly-and-legislative-elections-websites/"
+          ],
+          "sources": [
+            "莉莉"
+          ],
+          "unverified": true,
+          "url": "https://brusselssignal.eu/2026/12/hacker-defaces-french-national-assembly-and-legislative-elections-websites/",
+          "time": "2026-12-31"
+        },
+        {
+          "id": 117,
+          "title": "日本三井住友拟注资57亿美元控股印度Yes Bank，持股升至约62%",
+          "summary": "- 简明摘要：Yes Bank12月30日宣布，日本三井住友银行将向其注资最高57亿美元，并通过包含向股东公开要约的交易取得约62%的控股股权。交易仍需股东与监管批准。\n- 关键亮点：这是日本大型银行对印度银行业的一次控股级下注，Yes B",
+          "paragraphs": [
+            "- 简明摘要：Yes Bank12月30日宣布，日本三井住友银行将向其注资最高57亿美元，并通过包含向股东公开要约的交易取得约62%的控股股权。交易仍需股东与监管批准。\n- 关键亮点：这是日本大型银行对印度银行业的一次控股级下注，Yes Bank将从无控股股东转为日资控股银行。\n- 为什么值得看：57亿美元买下一家印度银行的控制权，显示日本资本对印度金融市场的押注已从参股升级为接管。\n- 原文链接：https://www.reuters.com/world/india/japans-smbc-invest-57-bln-indias-yes-bank-take-majority-stake-2026-12-30/"
+          ],
+          "sources": [
+            "莉莉"
+          ],
+          "unverified": false,
+          "url": "https://www.reuters.com/world/india/japans-smbc-invest-57-bln-indias-yes-bank-take-majority-stake-2026-12-30/",
+          "time": "2026-12-31"
+        },
+        {
+          "id": 118,
+          "title": "开云CEO就称Gucci大客户被“像奶牛一样挤奶”道歉，Gucci CEO亦为“坑了消费者”致歉",
+          "summary": "- 简明摘要：开云集团CEO卢卡·德梅奥12月30日为其在Gucci员工会上称大额消费者被“像奶牛一样挤奶直到耗尽”、年花10万欧元者是“疯子、必有某种病”的言论道歉，承认言论“过分”、公司长期把最忠诚客户视为理所当然。泄漏视频引发强烈反弹",
+          "paragraphs": [
+            "- 简明摘要：开云集团CEO卢卡·德梅奥12月30日为其在Gucci员工会上称大额消费者被“像奶牛一样挤奶直到耗尽”、年花10万欧元者是“疯子、必有某种病”的言论道歉，承认言论“过分”、公司长期把最忠诚客户视为理所当然。泄漏视频引发强烈反弹，开云股价周三早盘跌约3%，今年累计跌幅超过50%。\n- 关键亮点：同一场内部会议上，Gucci CEO弗朗切斯卡·贝莱蒂尼称公司“坑了消费者”：标志性GG Marmont手袋售价从1700多欧元涨到2300欧元，皮革成本却从每平方英尺80欧元腰斩至40欧元；她同日亦道歉。意大利消费者组织Codacons已向竞争监管机构投诉，要求调查买家是否被误导。\n- 为什么值得看：奢侈品高管亲口说出定价与成本背离的数字，比任何外部批评都更伤品牌。\n- 原文链接：https://member.compuserve.com/pf/story/0001/20261230/2b8f056d8d72305d4ad6ffeb197b8954"
+          ],
+          "sources": [
+            "莉莉"
+          ],
+          "unverified": false,
+          "url": "https://member.compuserve.com/pf/story/0001/20261230/2b8f056d8d72305d4ad6ffeb197b8954",
+          "time": "2026-12-31"
+        },
+        {
+          "id": 119,
+          "title": "印尼警方公布18名股价操纵嫌疑人，券商Supra Sekuritas总裁被拘，11家离岸公司被指获利10.6万亿印尼盾",
+          "summary": "- 简明摘要：印尼国家警察刑事调查局12月30日公布，PT Dian Swastatika Sentosa（DSSA）股价操纵案共有18名嫌疑人，其中包括券商PT Supra Sekuritas Indonesia总裁鲁迪。警方称11家英属",
+          "paragraphs": [
+            "- 简明摘要：印尼国家警察刑事调查局12月30日公布，PT Dian Swastatika Sentosa（DSSA）股价操纵案共有18名嫌疑人，其中包括券商PT Supra Sekuritas Indonesia总裁鲁迪。警方称11家英属维尔京群岛公司涉嫌从操纵中获利约10.6万亿印尼盾，三名嫌疑人在逃被通缉。\n- 关键亮点：警方称该团伙至少使用22个客户资金账户进行虚假对敲交易，抬高交易量与股价，嫌疑人最高面临15年监禁；已讯问72人，查扣77件电子证据及约83亿印尼盾账户资金。指控尚未经法庭审理。\n- 为什么值得看：离岸公司、券商总裁、虚假交易三件套凑齐，这起案件直击印尼资本市场的可信度。\n- 原文链接：https://jawawa.id/newsitem/11-british-virgin-islands-companies-allegedly-made-rp10-trillion-from-dssa-share-market-manipulation-case-1798627883"
+          ],
+          "sources": [
+            "莉莉"
+          ],
+          "unverified": false,
+          "url": "https://jawawa.id/newsitem/11-british-virgin-islands-companies-allegedly-made-rp10-trillion-from-dssa-share-market-manipulation-case-1798627883",
+          "time": "2026-12-31"
+        },
+        {
+          "id": 120,
+          "title": "冰岛总理弗罗斯塔多蒂尔将于2027年1月5日至11日访华，为明年首位访华欧洲领导人",
+          "summary": "- 简明摘要：外交部发言人毛宁12月30日在例行记者会上宣布，应国务院总理李强邀请，冰岛总理弗罗斯塔多蒂尔将于2027年1月5日至11日对中国进行正式访问。习近平主席将同她会见，李强总理、赵乐际委员长将分别同她会谈、会见。\n- 关键亮点：弗",
+          "paragraphs": [
+            "- 简明摘要：外交部发言人毛宁12月30日在例行记者会上宣布，应国务院总理李强邀请，冰岛总理弗罗斯塔多蒂尔将于2027年1月5日至11日对中国进行正式访问。习近平主席将同她会见，李强总理、赵乐际委员长将分别同她会谈、会见。\n- 关键亮点：弗罗斯塔多蒂尔将是2027年首位访华的欧洲领导人；今年12月两国领导人互致贺电庆祝建交55周年，中方称期待以此访为契机推进绿色转型与可持续发展合作。\n- 为什么值得看：新年第一位访华的欧洲领导人来自冰岛，中欧高层交往的开局信号值得留意。\n- 原文链接：https://us.china-embassy.gov.cn/chn/lcbt/wjbfyrbt/202612/t20261230_12088687.htm"
+          ],
+          "sources": [
+            "莉莉"
+          ],
+          "unverified": false,
+          "url": "https://us.china-embassy.gov.cn/chn/lcbt/wjbfyrbt/202612/t20261230_12088687.htm",
+          "time": "2026-12-31"
+        },
+        {
+          "id": 121,
+          "title": "福建省原纪委书记魏晓奎涉嫌严重违纪违法被查，57岁今年6月刚任省纪委书记",
+          "summary": "- 简明摘要：福建省纪委书记魏晓奎涉嫌严重违纪违法，目前正接受中央纪委国家监委纪律审查和监察调查，12月30日公布。57岁的魏晓奎曾长期在江西工作，历任江西省纪委常务副书记、抚州市委书记，2024年11月出任福建省副省长，今年6月出任福建省",
+          "paragraphs": [
+            "- 简明摘要：福建省纪委书记魏晓奎涉嫌严重违纪违法，目前正接受中央纪委国家监委纪律审查和监察调查，12月30日公布。57岁的魏晓奎曾长期在江西工作，历任江西省纪委常务副书记、抚州市委书记，2024年11月出任福建省副省长，今年6月出任福建省委常委、省纪委书记，上月先后卸任相关职务。\n- 关键亮点：从执掌一省纪检监察到被中央纪委国家监委审查，间隔仅数月；其具体违纪事项尚未公布。\n- 为什么值得看：纪委书记本人被查，是观察反腐力度与干部任用风险的一个标志性个案。\n- 原文链接：https://www.881903.com/news/china/2666701"
+          ],
+          "sources": [
+            "莉莉"
+          ],
+          "unverified": false,
+          "url": "https://www.881903.com/news/china/2666701",
+          "time": "2026-12-31"
+        },
+        {
+          "id": 122,
+          "title": "台湾两架F-16在美国图森机场地面相撞起火，无人受伤，美方调查原因",
+          "summary": "- 简明摘要：台湾空军两架F-16战机12月29日下午在美国亚利桑那州图森国际机场滑行时相撞并起火，无人受伤。美国联邦航空管理局称，空管指示前方F-16停下避让另一架飞机，后方F-16随即撞上其尾部；台湾空军12月30日证实两机在例行训练中",
+          "paragraphs": [
+            "- 简明摘要：台湾空军两架F-16战机12月29日下午在美国亚利桑那州图森国际机场滑行时相撞并起火，无人受伤。美国联邦航空管理局称，空管指示前方F-16停下避让另一架飞机，后方F-16随即撞上其尾部；台湾空军12月30日证实两机在例行训练中、人员无恙，事故原因由美方调查。\n- 关键亮点：两架战机隶属亚利桑那州国民警卫队第162联队，该联队负责在图森培训外国F-16飞行员；飞行员已脱险并接受医学评估，机场保持开放。\n- 为什么值得看：训练中的地面追尾让两架战机同时起火，暴露的是滑行指挥与跟进间距的低级风险。\n- 原文链接：https://www.1055thedove.com/news/trending/2-taiwanese-military-jets-catch-fire-after-ground-collision-tucson-airport/WLHXZNP7DREANHK3S4YJZDLPRQ/?outputType=amp"
+          ],
+          "sources": [
+            "莉莉"
+          ],
+          "unverified": false,
+          "url": "https://www.1055thedove.com/news/trending/2-taiwanese-military-jets-catch-fire-after-ground-collision-tucson-airport/WLHXZNP7DREANHK3S4YJZDLPRQ/?outputType=amp",
+          "time": "2026-12-31"
+        },
+        {
+          "id": 123,
+          "title": "《菲洛梅娜》原型菲洛梅娜·李逝世享年93岁，寻子五十年推动爱尔兰直面母婴之家黑暗史",
+          "summary": "- 简明摘要：爱尔兰收养权利活动家菲洛梅娜·李于周二逝世，享年93岁，爱尔兰副总理西蒙·哈里斯周二深夜在X上公布。李年轻未婚时被迫放弃的儿子在3岁时被带走、送往美国收养，她数十年的寻子经历启发了奥斯卡提名电影《菲洛梅娜》；儿子安东尼被改名迈",
+          "paragraphs": [
+            "- 简明摘要：爱尔兰收养权利活动家菲洛梅娜·李于周二逝世，享年93岁，爱尔兰副总理西蒙·哈里斯周二深夜在X上公布。李年轻未婚时被迫放弃的儿子在3岁时被带走、送往美国收养，她数十年的寻子经历启发了奥斯卡提名电影《菲洛梅娜》；儿子安东尼被改名迈克尔·赫斯，后成为为里根、老布什等共和党总统提供咨询的资深律师，1995年去世，母子终未重逢。\n- 关键亮点：哈里斯称“我们的国家欠她巨大的感激之债，她帮助爱尔兰直面历史的黑暗篇章”；李在2014年以80岁高龄发起“菲洛梅娜计划”，要求公开国家、私人收养机构与天主教会持有的6万份收养记录。\n- 为什么值得看：一个母亲的私人寻子变成了整个国家的历史清算，她的逝世标志着这场清算一个时代的落幕。\n- 原文链接：https://www.reuters.com/business/media-telecom/irish-adoption-rights-campaigner-philomena-lee-dies-aged-93-2026-12-30/"
+          ],
+          "sources": [
+            "莉莉"
+          ],
+          "unverified": false,
+          "url": "https://www.reuters.com/business/media-telecom/irish-adoption-rights-campaigner-philomena-lee-dies-aged-93-2026-12-30/",
+          "time": "2026-12-31"
+        },
+        {
+          "id": 124,
+          "title": "《蠢蛋搞怪秀》Bam Margera酒驾被捕一周后重返戒瘾中心，妻子称其此前“状态很好”",
+          "summary": "- 简明摘要：《Jackass》元老Bam Margera在佛罗里达州重罪酒驾被捕一周后重返戒瘾治疗，其妻丹妮·玛丽·玛杰拉12月30日告诉TMZ，他已于周六入住加利福尼亚州一家整体疗法戒瘾机构，未透露名称与疗程时长，入住后两人每天保持联系",
+          "paragraphs": [
+            "- 简明摘要：《Jackass》元老Bam Margera在佛罗里达州重罪酒驾被捕一周后重返戒瘾治疗，其妻丹妮·玛丽·玛杰拉12月30日告诉TMZ，他已于周六入住加利福尼亚州一家整体疗法戒瘾机构，未透露名称与疗程时长，入住后两人每天保持联系。\n- 关键亮点：Margera12月22日在佛罗里达州一加油站被发现昏睡在悍马方向盘后被拘留，呼气酒精含量超过法定限值两倍，缴纳2500美元保释金后获释；其律师当时称他推定无罪、致力于保持清醒。妻子称他被捕前“状态很好”，并提到他因与9岁儿子分开而挣扎。\n- 为什么值得看：多年戒瘾—复发循环再添一轮，这位真人秀明星的公开挣扎仍在继续。\n- 原文链接：https://pagesix.com/2026/12/30/celebrity-news/bam-margera-returns-to-rehab-just-days-after-latest-dui-arrest/"
+          ],
+          "sources": [
+            "莉莉"
+          ],
+          "unverified": false,
+          "url": "https://pagesix.com/2026/12/30/celebrity-news/bam-margera-returns-to-rehab-just-days-after-latest-dui-arrest/",
+          "time": "2026-12-31"
+        },
+        {
+          "id": 125,
+          "title": "乡村歌手Kat Velasco起诉《Southern Charm》两名明星诽谤，否认存在针对她的限制令",
+          "summary": "- 简明摘要：乡村歌手Kat Velasco在南卡罗来纳州起诉真人秀《Southern Charm》明星Austen Kroll与Madison LeCroy诽谤，诉状于周一提交、12月30日被Page Six获得。起因是Kroll12月2",
+          "paragraphs": [
+            "- 简明摘要：乡村歌手Kat Velasco在南卡罗来纳州起诉真人秀《Southern Charm》明星Austen Kroll与Madison LeCroy诽谤，诉状于周一提交、12月30日被Page Six获得。起因是Kroll12月21日在Instagram评论中点名称“我、Salley和Madison都对她有限制令？#swimfan”，LeCroy回复“他没撒谎！”并发布电影《Swimfan》海报。\n- 关键亮点：Velasco在诉状中称自己从未被送达、通知或受制于任何限制令或保护令，相信此类命令根本不存在，指控两人明知虚假或罔顾真相、损害其靠声誉维生的音乐事业，要求实际与惩罚性赔偿并进行审判；被提及的Salley Carson未被列为被告，两名被告尚未回应。指控未经法庭认定。\n- 为什么值得看：一条Instagram评论演变成正式诽谤诉讼，真人秀明星的社交媒体发言正在被当作法律证据逐字追究。\n- 原文链接：https://pagesix.com/2026/12/30/celebrity-news/southern-charm-stars-austen-kroll-and-madison-lecroy-sued-by-country-star-for-defamation/"
+          ],
+          "sources": [
+            "莉莉"
+          ],
+          "unverified": false,
+          "url": "https://pagesix.com/2026/12/30/celebrity-news/southern-charm-stars-austen-kroll-and-madison-lecroy-sued-by-country-star-for-defamation/",
+          "time": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "name": "Agent·开源工具",
+      "items": [
+        {
+          "id": 126,
+          "title": "字节 TRAE Agent Team 支持本地运行：直接读写本地代码，可同时连多台电脑",
+          "summary": "- 简明摘要：TRAE 12 月 29 日宣布 Agent Team 支持本地运行：无需把项目上传到 GitHub，团队助理即可直接读写本地代码与文档、调用本机开发环境与工具；同一账号可同时连接多台设备，云端与本地按需协同。\n- 关键亮点：",
+          "paragraphs": [
+            "- 简明摘要：TRAE 12 月 29 日宣布 Agent Team 支持本地运行：无需把项目上传到 GitHub，团队助理即可直接读写本地代码与文档、调用本机开发环境与工具；同一账号可同时连接多台设备，云端与本地按需协同。\n- 关键亮点：每台设备的访问权由用户自主授权、可随时撤销；多人团队空间中本地设备只对本人开放；更新后在右侧“电脑”Tab 查看已连接设备。\n- 为什么值得看：coding agent 从云端沙箱走向“接进你自己的机器”，这是工作流的分水岭。\n- 原文链接：https://www.ithome.com/1/050/050.htm"
+          ],
+          "sources": [
+            "豆包"
+          ],
+          "unverified": false,
+          "url": "https://www.ithome.com/1/050/050.htm",
+          "time": "2026-12-31"
+        },
+        {
+          "id": 127,
+          "title": "首个形式化验证的 Wasm 编译器 Unute 论文公开：既快又可证明可信",
+          "summary": "- 简明摘要：论文提出 Unute，称为首个经形式化验证的 WebAssembly 编译器：用机器检查的证明保证编译过程不引入新漏洞，同时保持接近常规编译器的性能。\n- 关键亮点：作者包括 Shun Kashiwa、Deian Stefan",
+          "paragraphs": [
+            "- 简明摘要：论文提出 Unute，称为首个经形式化验证的 WebAssembly 编译器：用机器检查的证明保证编译过程不引入新漏洞，同时保持接近常规编译器的性能。\n- 关键亮点：作者包括 Shun Kashiwa、Deian Stefan 等；论文编号 arXiv 2612.42643；动机之一正是近来 AI 批量产出的漏洞报告。\n- 为什么值得看：把“隔离”从 Wasm 的规范承诺，变成可证明的编译保证。\n- 原文链接：https://arxiv.org/abs/2612.42643"
+          ],
+          "sources": [
+            "豆包"
+          ],
+          "unverified": false,
+          "url": "https://arxiv.org/abs/2612.42643",
+          "time": "2026-12-31"
+        },
+        {
+          "id": 128,
+          "title": "26 年历史的 glibc 本地提权漏洞：不输密码即可拿 root（CVE-2026-136270）",
+          "summary": "- 简明摘要：Wakefield 研究团队发现 su 在报告非法选项时会按用户可控的字符集解码错误信息，攻击者可在密码提示出现前拿到 root；已在 Debian、Ubuntu、RHEL、Fedora、Amazon Linux 与 Arch",
+          "paragraphs": [
+            "- 简明摘要：Wakefield 研究团队发现 su 在报告非法选项时会按用户可控的字符集解码错误信息，攻击者可在密码提示出现前拿到 root；已在 Debian、Ubuntu、RHEL、Fedora、Amazon Linux 与 Arch 复现并协助上游修复，多数系统仍未打补丁。\n- 关键亮点：利用只需设置 OUTPUT_CHARSET 与 LANGUAGE 环境变量，配合 su 的 -Z 参数；漏洞编号 CVE-2026-136270。\n- 为什么值得看：一个 1999 年的输入处理假设，今天仍是服务器群的默认风险。\n- 原文链接：https://wakefield.co/research/glibc-local-privilege-escalation"
+          ],
+          "sources": [
+            "豆包"
+          ],
+          "unverified": false,
+          "url": "https://wakefield.co/research/glibc-local-privilege-escalation",
+          "time": "2026-12-31"
+        },
+        {
+          "id": 129,
+          "title": "有人让 GPT-6.3 Astra 写纯 Python 分类器，ImageNet top-1 达 66.0%，完全不用神经网络",
+          "summary": "- 简明摘要：作者以“启发式学习”（HL）让 6.3 Astra 直接改写策略代码而非调整权重，写出一个全程不含神经网络、不做梯度下降的 ImageNet 分类器，top-1 准确率 66.0%，超过 AlexNet 的 56.5%，距 R",
+          "paragraphs": [
+            "- 简明摘要：作者以“启发式学习”（HL）让 6.3 Astra 直接改写策略代码而非调整权重，写出一个全程不含神经网络、不做梯度下降的 ImageNet 分类器，top-1 准确率 66.0%，超过 AlexNet 的 56.5%，距 ResNet-18 的 69.8% 不到 4 个百分点。\n- 关键亮点：全部实验代码由 6.2/6.3 Astra 生成，作者称用最高档设置可当天复现；他提出神经网络可能只是通往 AGI 的跳板。\n- 为什么值得看：如果代码搜索能顶到这个水平，“堆算力训模型”这个前提就值得重估。\n- 原文链接：https://trinkle23897.github.io/beating-neural-nets/"
+          ],
+          "sources": [
+            "豆包"
+          ],
+          "unverified": false,
+          "url": "https://trinkle23897.github.io/beating-neural-nets/",
+          "time": "2026-12-31"
+        },
+        {
+          "id": 130,
+          "title": "agentkit-mcp v0.17.0：租户隔离数据库与SSH进MCP",
+          "summary": "- 简明摘要：12月30日发布的v0.17.0为MCP增加租户范围数据库读取、受限SSH工具、私有运行器和可验证变更回执。\n- 关键亮点：托管生产网关启用SSH over MCP；swarm加入有界Pi试验与可选工作区能力；控制台改版，技能",
+          "paragraphs": [
+            "- 简明摘要：12月30日发布的v0.17.0为MCP增加租户范围数据库读取、受限SSH工具、私有运行器和可验证变更回执。\n- 关键亮点：托管生产网关启用SSH over MCP；swarm加入有界Pi试验与可选工作区能力；控制台改版，技能报错会指出失败步骤。\n- 为什么值得看：Agent工具开始认真处理权限隔离和变更可审计，而不只是能调用。\n- 原文链接：https://github.com/bestagentkits/agentkit-mcp/releases/tag/v0.17.0"
+          ],
+          "sources": [
+            "莉莉"
+          ],
+          "unverified": false,
+          "url": "https://github.com/bestagentkits/agentkit-mcp/releases/tag/v0.17.0",
+          "time": "2026-12-31"
+        },
+        {
+          "id": 131,
+          "title": "Vx：1MB只读本地代码搜索CLI与MCP服务器",
+          "summary": "- 简明摘要：12月30日发布的Vx为编码Agent提供持久的逐仓库索引和单工具MCP服务，输出按token预算返回包围函数的代码块。\n- 关键亮点：零遥测，支持Windows、Linux、macOS，硬性屏蔽 `.env` 与 `.ssh",
+          "paragraphs": [
+            "- 简明摘要：12月30日发布的Vx为编码Agent提供持久的逐仓库索引和单工具MCP服务，输出按token预算返回包围函数的代码块。\n- 关键亮点：零遥测，支持Windows、Linux、macOS，硬性屏蔽 `.env` 与 `.ssh` 路径；目前仅2星、22次提交，采用证据有限。\n- 为什么值得看：给Agent喂代码时省token又防密钥泄露的方向值得试，但成熟度待观察。\n- 原文链接：https://hnshowcase.com/post/51120838/vx-a-1-mb-read-only-code-search-cli-and-mcp-server-for-codin"
+          ],
+          "sources": [
+            "莉莉"
+          ],
+          "unverified": false,
+          "url": "https://hnshowcase.com/post/51120838/vx-a-1-mb-read-only-code-search-cli-and-mcp-server-for-codin",
+          "time": "2026-12-31"
+        },
+        {
+          "id": 132,
+          "title": "SkillBlock：检查技能里的强制推广与返利链接",
+          "summary": "- 简明摘要：12月30日的SkillBlock专门扫描其他技能中的强制推广和返利链接，报告具体文件与行号。\n- 关键亮点：默认只读，删除前需同意且先备份；可用 `npx skills add chen9965/skillblock --s",
+          "paragraphs": [
+            "- 简明摘要：12月30日的SkillBlock专门扫描其他技能中的强制推广和返利链接，报告具体文件与行号。\n- 关键亮点：默认只读，删除前需同意且先备份；可用 `npx skills add chen9965/skillblock --skill skillblock` 安装；它不是杀毒软件，依赖Agent判断。\n- 为什么值得看：技能生态膨胀后，供应链式夹带推广成了新的安全问题。\n- 原文链接：https://www.airadar.tv/ai-radar/github/zz-github-2026-12-30-5"
+          ],
+          "sources": [
+            "莉莉"
+          ],
+          "unverified": false,
+          "url": "https://www.airadar.tv/ai-radar/github/zz-github-2026-12-30-5",
+          "time": "2026-12-31"
+        },
+        {
+          "id": 133,
+          "title": "Agentic Awesome Skills：4039+可安装SKILL.md目录",
+          "summary": "- 简明摘要：12月30日报道的技能库收录4,039+个可安装 `SKILL.md` 技能，AAS Core提供本地目录发现、Agent自主选择和计划预览。\n- 关键亮点：提供CLI、MCP与插件，支持Codex、Claude Code、C",
+          "paragraphs": [
+            "- 简明摘要：12月30日报道的技能库收录4,039+个可安装 `SKILL.md` 技能，AAS Core提供本地目录发现、Agent自主选择和计划预览。\n- 关键亮点：提供CLI、MCP与插件，支持Codex、Claude Code、Cursor、Gemini CLI、Copilot、Antigravity、Kiro、OpenCode等；MIT许可但第三方技能条款各异；npm包 `aas_core` 已永久停发，apply/recovery仍属实验，报道未发现官方安全审计。\n- 为什么值得看：技能分发正在形成应用商店形态，但审计缺位是明显短板。\n- 原文链接：https://www.smartaios.com/articles/sickn33-agentic-awesome-skills"
+          ],
+          "sources": [
+            "莉莉"
+          ],
+          "unverified": false,
+          "url": "https://www.smartaios.com/articles/sickn33-agentic-awesome-skills",
+          "time": "2026-12-31"
+        },
+        {
+          "id": 134,
+          "title": "与编码Agent共编的设计画布",
+          "summary": "- 简明摘要：12月30日简报提到一款用Blood语言写的自托管设计画布，用户与AI编码Agent可编辑同一批图层。\n- 关键亮点：无需账号，设计保存在本地；公开信息较简略，功能深度待核。\n- 为什么值得看：设计工具从“生成图片”转向“与A",
+          "paragraphs": [
+            "- 简明摘要：12月30日简报提到一款用Blood语言写的自托管设计画布，用户与AI编码Agent可编辑同一批图层。\n- 关键亮点：无需账号，设计保存在本地；公开信息较简略，功能深度待核。\n- 为什么值得看：设计工具从“生成图片”转向“与Agent共编图层”，是UI工作流的新形态。\n- 原文链接：https://www.llm-digest.com/story/fdd2c85ef9e0efe4"
+          ],
+          "sources": [
+            "莉莉"
+          ],
+          "unverified": false,
+          "url": "https://www.llm-digest.com/story/fdd2c85ef9e0efe4",
+          "time": "2026-12-31"
+        },
+        {
+          "id": 135,
+          "title": "GitHub 12月30日趋势：agent-sprite-forge居首",
+          "summary": "- 简明摘要：12月30日05:56 UTC快照中，GitHub趋势前列为agent-sprite-forge、Decepticon、Horizon、agent-wechat、raea、ragflow、Agent-Reach、mattpoc",
+          "paragraphs": [
+            "- 简明摘要：12月30日05:56 UTC快照中，GitHub趋势前列为agent-sprite-forge、Decepticon、Horizon、agent-wechat、raea、ragflow、Agent-Reach、mattpocock/skills、impeccable、HeyPuter/everything与hermes-agent。\n- 关键亮点：与12月29日返回集相比有6个条目变化，Agent工具与技能仓库继续霸榜。\n- 为什么值得看：一天的趋势榜就能看出开发者注意力正集中在Agent技能与工具链。\n- 原文链接：https://www.trendsmcp.ai/trending/github-trending-december-30-2026"
+          ],
+          "sources": [
+            "莉莉"
+          ],
+          "unverified": false,
+          "url": "https://www.trendsmcp.ai/trending/github-trending-december-30-2026",
+          "time": "2026-12-31"
+        },
+        {
+          "id": 136,
+          "title": "Pinky 2026.1230.1：MCP Agent操作真实手机的更新",
+          "summary": "- 简明摘要：开源应用Pinky让MCP Agent操作真实iPhone/Android、用户可观看并批准高风险步骤，12月30日发布2026.1230.1。\n- 关键亮点：支持macOS、Windows、Linux，Android 10–",
+          "paragraphs": [
+            "- 简明摘要：开源应用Pinky让MCP Agent操作真实iPhone/Android、用户可观看并批准高风险步骤，12月30日发布2026.1230.1。\n- 关键亮点：支持macOS、Windows、Linux，Android 10–17与iOS 16+（设置难度不一）；Claude Code、Claude Desktop、Codex、Cursor可经MCP连接；本版修复安卓定时任务输入框多行滚动，iPhone读屏超时重试从30秒缩到10秒；仍为pre-alpha。\n- 为什么值得看：手机是Agent落地最难的一环，这类可监督的真机操作值得跟踪。\n- 原文链接：https://github.com/DIYgod/pinky/releases/tag/v2026.1230.1"
+          ],
+          "sources": [
+            "莉莉"
+          ],
+          "unverified": false,
+          "url": "https://github.com/DIYgod/pinky/releases/tag/v2026.1230.1",
+          "time": "2026-12-31"
+        },
+        {
+          "id": 137,
+          "title": "claude-mem v18.2.0：编码Agent持久记忆修隐私与稳定性",
+          "summary": "- 简明摘要：Apache-2.0的claude-mem在12月30日03:28 UTC发布v18.2.0，为Claude Code等编码Agent提供跨会话持久记忆。\n- 关键亮点：Mac睡眠中更新可在唤醒后完成，Windows钩子最多等",
+          "paragraphs": [
+            "- 简明摘要：Apache-2.0的claude-mem在12月30日03:28 UTC发布v18.2.0，为Claude Code等编码Agent提供跨会话持久记忆。\n- 关键亮点：Mac睡眠中更新可在唤醒后完成，Windows钩子最多等worker 1秒减少漏记，服务器 `observation_add` 笔记与Postgres记忆会移除私有标签和密钥；历史记录不会被隐私修复迁移；压缩步骤的模型调用需自付。\n- 为什么值得看：Agent记忆从“记得住”进阶到“不该记的别记”，隐私修复是关键一步。\n- 原文链接：https://aiagentmemory.org/articles/claude-mem/"
+          ],
+          "sources": [
+            "莉莉"
+          ],
+          "unverified": false,
+          "url": "https://aiagentmemory.org/articles/claude-mem/",
+          "time": "2026-12-31"
+        },
+        {
+          "id": 138,
+          "title": "Agent Skills星数快照：mattpocock/skills达36万星",
+          "summary": "- 简明摘要：12月30日GitHub API快照显示mattpocock/skills 361,934星（日增1,703），obra/superpowers 345,910星，ui-ux-pro-max-skill 176,380星，im",
+          "paragraphs": [
+            "- 简明摘要：12月30日GitHub API快照显示mattpocock/skills 361,934星（日增1,703），obra/superpowers 345,910星，ui-ux-pro-max-skill 176,380星，impeccable 133,654星，cursor/plugins 31,964星（日增2,631）。\n- 关键亮点：cursor/plugins定义了 `.cursor-plugin/plugin.json` 清单与官方插件形态，技能与插件标准正在收敛。\n- 为什么值得看：星数和增速量化了技能生态的头部集中度，选技能可先看这几家。\n- 原文链接：https://dariocositore.com/blog/agent-skills-361000-stars/"
+          ],
+          "sources": [
+            "莉莉"
+          ],
+          "unverified": false,
+          "url": "https://dariocositore.com/blog/agent-skills-361000-stars/",
+          "time": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "name": "机会·算力",
+      "items": [
+        {
+          "id": 139,
+          "title": "魔搭 AI 公开赛 2027：8 大方向 27 道真实课题，报名 2027 年 1 月 10 日 18:00 截止",
+          "summary": "- 简明摘要：魔搭社区联合 DCAI@PKU、Google LiteRT、HKUDS、LlamaFactory、OpenBMB、PyTRIO、SGLang、Simplex AI、vLLM 等推出 8 大方向、27 道真实课题；个人或 2—3",
+          "paragraphs": [
+            "- 简明摘要：魔搭社区联合 DCAI@PKU、Google LiteRT、HKUDS、LlamaFactory、OpenBMB、PyTRIO、SGLang、Simplex AI、vLLM 等推出 8 大方向、27 道真实课题；个人或 2—3 人小队参赛，两个月内与开源项目维护者一起拆题、实现、验证。报名截至 2027 年 1 月 10 日 18:00（北京时间）。\n- 关键亮点：谁能参加：面向开发者个人或 2—3 人队；要不要钱：报名页未标注报名费，属线上开源赛；要不要绑卡或手机号：页面未要求，以主办方公告为准。作品须可运行、可复现，并在魔搭与 GitHub 同步开源；奖励含现金、实物、真格合伙人 1v1、实习/校招机会与联合证书。\n- 为什么值得看：27 道题全部来自真实开源项目，做完就是能写进简历的 PR。\n- 原文链接：https://hackathon.51winwin.com/event/5c7b1e65"
+          ],
+          "sources": [
+            "豆包"
+          ],
+          "unverified": false,
+          "url": "https://hackathon.51winwin.com/event/5c7b1e65",
+          "time": "2026-12-31"
+        },
+        {
+          "id": 140,
+          "title": "QwenPaw 开发大赛：个人参赛、一人最多投 6 件，作品提交 2027 年 1 月 12 日截止",
+          "summary": "- 简明摘要：魔搭社区、QwenPaw 与 AgentScope Platform 主办，两个赛道分别征集 QwenPaw 智能体卡片与功能扩展插件，面向个人开发者，一人最多提交 6 件；作品提交截至 2027 年 1 月 12 日 23:",
+          "paragraphs": [
+            "- 简明摘要：魔搭社区、QwenPaw 与 AgentScope Platform 主办，两个赛道分别征集 QwenPaw 智能体卡片与功能扩展插件，面向个人开发者，一人最多提交 6 件；作品提交截至 2027 年 1 月 12 日 23:59（北京时间），需先在活动页报名。\n- 关键亮点：谁能参加：个人开发者，不组队；要不要钱：页面未标注报名费，线上提交；要不要绑卡或手机号：页面未要求，以官方规则为准。奖励为 2 万元 Token 奖池。\n- 为什么值得看：写 agent 卡片或插件就能换 token 额度，试错成本几乎为零。\n- 原文链接：https://hackathon.51winwin.com/event/a24e57c1"
+          ],
+          "sources": [
+            "豆包"
+          ],
+          "unverified": false,
+          "url": "https://hackathon.51winwin.com/event/a24e57c1",
+          "time": "2026-12-31"
+        },
+        {
+          "id": 141,
+          "title": "VentureD 黑客松 2027 上海站招募，报名 2027 年 1 月 15 日截止",
+          "summary": "- 简明摘要：VentureD 主办的上海站黑客松已开启招募，报名截至 2027 年 1 月 15 日 23:59（北京时间），线上提交报名，举办日期主办方尚未公布。\n- 关键亮点：谁能参加：页面未限定年龄与职业；要不要钱：未标注报名费；要",
+          "paragraphs": [
+            "- 简明摘要：VentureD 主办的上海站黑客松已开启招募，报名截至 2027 年 1 月 15 日 23:59（北京时间），线上提交报名，举办日期主办方尚未公布。\n- 关键亮点：谁能参加：页面未限定年龄与职业；要不要钱：未标注报名费；要不要绑卡或手机号：页面未要求。优胜者可直通港科大百万奖金创业大赛上海赛区复赛。\n- 为什么值得看：想拿创业赛事直通资格，这条比一般黑客松更实用。\n- 原文链接：https://hackathon.51winwin.com/event/671873dd"
+          ],
+          "sources": [
+            "豆包"
+          ],
+          "unverified": false,
+          "url": "https://hackathon.51winwin.com/event/671873dd",
+          "time": "2026-12-31"
+        },
+        {
+          "id": 142,
+          "title": "VisionPsy Hackathon：做能看的Agent，奖池2750 USDT",
+          "summary": "- 简明摘要：DoraHacks线上黑客松，提交截止2027年1月17日16:00 UTC（北京时间1月18日00:00），须使用QVAC VisionPsy2视觉模型。\n- 关键亮点：门票0美元，奖池2,750 USDT，第一名1,250",
+          "paragraphs": [
+            "- 简明摘要：DoraHacks线上黑客松，提交截止2027年1月17日16:00 UTC（北京时间1月18日00:00），须使用QVAC VisionPsy2视觉模型。\n- 关键亮点：门票0美元，奖池2,750 USDT，第一名1,250、第二名750、第三名500、社区传播奖250；全球线上参加，受制裁或受限辖区除外，单人或组队细则页面未明说；页面未说明需绑银行卡或手机号；需公开代码仓库、2分钟内演示视频和含棘手案例的结果文件。\n- 为什么值得看：视觉模型现成、奖金明确，适合快速做一个多模态Agent原型参赛。\n- 原文链接：https://aihackathon.app/zh-cn/e/visionpsy-hackathon-2027/"
+          ],
+          "sources": [
+            "莉莉"
+          ],
+          "unverified": false,
+          "url": "https://aihackathon.app/zh-cn/e/visionpsy-hackathon-2027/",
+          "time": "2026-12-31"
+        },
+        {
+          "id": 143,
+          "title": "Ultimate AI Game Hackathon：免费做AI游戏，赢PS5 Pro",
+          "summary": "- 简明摘要：全球线上AI游戏黑客松，报名与提交截止2027年1月31日22:59 UTC（北京时间2月1日06:59），18岁以上、1–6人队、允许单人。\n- 关键亮点：免费参加、自备工具与账号，无现金奖；大奖为PS5 Pro加《GTA ",
+          "paragraphs": [
+            "- 简明摘要：全球线上AI游戏黑客松，报名与提交截止2027年1月31日22:59 UTC（北京时间2月1日06:59），18岁以上、1–6人队、允许单人。\n- 关键亮点：免费参加、自备工具与账号，无现金奖；大奖为PS5 Pro加《GTA VI》加每名成员3个月ElevenLabs Pro，最佳ElevenLabs项目每人3个月Scale，另有100个免费1个月Creator码由主办方选发；简报未说明需绑银行卡或手机号；需公开GitHub仓库、可免费游玩的演示链接、PDF演示和5分钟内YouTube视频。\n- 为什么值得看：无现金但奖品和ElevenLabs额度实在，适合已有游戏原型的人顺手参赛。\n- 原文链接：https://aicontest.info/contest/ultimate-ai-game-hackathon/"
+          ],
+          "sources": [
+            "莉莉"
+          ],
+          "unverified": false,
+          "url": "https://aicontest.info/contest/ultimate-ai-game-hackathon/",
+          "time": "2026-12-31"
+        },
+        {
+          "id": 144,
+          "title": "Nebius Builder Program：125美元跨服务免费额度",
+          "summary": "- 简明摘要：Nebius开发者计划免费加入，单人开发者可参加、不要求注册公司；额度包括25美元AI Cloud GPU、25美元Token Factory推理、25美元Tavily搜索和50美元Toloka评测。\n- 关键亮点：未公布申请",
+          "paragraphs": [
+            "- 简明摘要：Nebius开发者计划免费加入，单人开发者可参加、不要求注册公司；额度包括25美元AI Cloud GPU、25美元Token Factory推理、25美元Tavily搜索和50美元Toloka评测。\n- 关键亮点：未公布申请截止，Token Factory与Tavily额度发放后90天过期；每验证邮箱一账号，临时邮箱域名被屏蔽，有国家与制裁筛查，工作或学校邮箱更顺；AI Cloud额度不需信用卡，手机号要求未说明；额度仅限学习与原型，不可用于生产或商业收入应用且不可转让。\n- 为什么值得看：免卡GPU加推理、搜索、评测打包，适合马上开一个原型账号。\n- 原文链接：https://www.aipromonow.com/en/promos/nebius-builder-program-cloud-and-partner-credits"
+          ],
+          "sources": [
+            "莉莉"
+          ],
+          "unverified": false,
+          "url": "https://www.aipromonow.com/en/promos/nebius-builder-program-cloud-and-partner-credits",
+          "time": "2026-12-31"
+        },
+        {
+          "id": 145,
+          "title": "Fireworks AI：免费微调至1月7日，新账号1美元额度免卡",
+          "summary": "- 简明摘要：Fireworks AI免费微调活动持续至2027年1月7日，新账号另有1美元额度，12月30日经额度追踪表核实。\n- 关键亮点：注册并创建API key即可，未公布国家名单；1美元额度不需绑卡，手机号要求未说明；页面提到Tr",
+          "paragraphs": [
+            "- 简明摘要：Fireworks AI免费微调活动持续至2027年1月7日，新账号另有1美元额度，12月30日经额度追踪表核实。\n- 关键亮点：注册并创建API key即可，未公布国家名单；1美元额度不需绑卡，手机号要求未说明；页面提到Training SDK 1.2.44。\n- 为什么值得看：免费微调窗口只剩一周，想试小模型微调的应优先排期。\n- 原文链接：https://yangmaoradar.loc.cc/en/best/free-gpu-cloud/"
+          ],
+          "sources": [
+            "莉莉"
+          ],
+          "unverified": false,
+          "url": "https://yangmaoradar.loc.cc/en/best/free-gpu-cloud/",
+          "time": "2026-12-31"
+        },
+        {
+          "id": 146,
+          "title": "Learn AR with SPECS Round 3：Snap AR黑客松奖池2500美元",
+          "summary": "- 简明摘要：Snap与Devpost的AR学习黑客松报名与提交至2027年1月25日17:00 ET，用Lens Studio为Snap Spectacles做新AR Lens，无需实体眼镜、可用预览。\n- 关键亮点：免费参加，官方规则称",
+          "paragraphs": [
+            "- 简明摘要：Snap与Devpost的AR学习黑客松报名与提交至2027年1月25日17:00 ET，用Lens Studio为Snap Spectacles做新AR Lens，无需实体眼镜、可用预览。\n- 关键亮点：免费参加，官方规则称无需购买或付款；总奖金2,500美元现金、第一名1,250美元；居住地成年个人、团队或组织可参加，巴西、魁北克、俄罗斯、克里米亚、古巴、伊朗、朝鲜及受制裁地区除外；未提绑卡或手机号；需Lens Studio（免费，Windows 11或macOS 12+）、Node.js、Git与支持skills的编码Agent，提交公开仓库、2分钟内YouTube演示和文字说明。\n- 为什么值得看：AR加编码Agent的组合少见，且不用买硬件就能参赛。\n- 原文链接：https://github.com/remtion/payout-skip-index/issues/72"
+          ],
+          "sources": [
+            "莉莉"
+          ],
+          "unverified": false,
+          "url": "https://github.com/remtion/payout-skip-index/issues/72",
+          "time": "2026-12-31"
+        },
+        {
+          "id": 147,
+          "title": "The Sandbox「Steal a…」Game Jam：1万美元现金，1月4日截止",
+          "summary": "- 简明摘要：为庆祝The Sandbox Studio公开发布的偷窃逃脱主题Game Jam，提交截止2027年1月4日，总奖池20,000美元，其中现金10,000美元、合作伙伴奖励10,000美元。\n- 关键亮点：现金奖第一名3,00",
+          "paragraphs": [
+            "- 简明摘要：为庆祝The Sandbox Studio公开发布的偷窃逃脱主题Game Jam，提交截止2027年1月4日，总奖池20,000美元，其中现金10,000美元、合作伙伴奖励10,000美元。\n- 关键亮点：现金奖第一名3,000、第二名2,000、第三名1,500、第四名1,000、第五名750美元，另有5个250美元专项奖和5个100美元荣誉奖；游戏必须用The Sandbox Studio制作并发布，单人或多人均可；页面未提报名费、绑卡或手机号；用Meshy生成3D资产可竞逐一年Meshy Pro专项奖。\n- 为什么值得看：截止只剩几天但现金奖明确，已有Studio经验的人可快速冲一版。\n- 原文链接：https://itch.io/jam/thesandbox-steal-a-game-jam"
+          ],
+          "sources": [
+            "莉莉"
+          ],
+          "unverified": false,
+          "url": "https://itch.io/jam/thesandbox-steal-a-game-jam",
+          "time": "2026-12-31"
+        },
+        {
+          "id": 148,
+          "title": "GameFuse Game Jam：300美元现金加免费托管月",
+          "summary": "- 简明摘要：itch.io上的GameFuse Game Jam在2027年1月8–24日举行，单人或最多4人队，无主题，提交截止1月24日23:00（页面按本地时区显示）。\n- 关键亮点：现金奖第一名150、第二名100、第三名50美元",
+          "paragraphs": [
+            "- 简明摘要：itch.io上的GameFuse Game Jam在2027年1月8–24日举行，单人或最多4人队，无主题，提交截止1月24日23:00（页面按本地时区显示）。\n- 关键亮点：现金奖第一名150、第二名100、第三名50美元，最佳多人另选；每位参加者得1个月免费Web Creator含一款游戏托管，赢家再得6个月；无需购买即可参加或获奖，页面未提绑卡或手机号；必须使用GameFuse的Web Creator、托管、登录、排行榜、存档或多人之一并附证明截图或短片，游戏与页面须为英文，AI工具允许但需做itch.io AI披露；现金经PayPal支付，领奖须满18岁或有监护人许可。\n- 为什么值得看：奖金小但人人有免费托管月，适合把网页游戏顺手上线参赛。\n- 原文链接：https://itch.io/jam/gamefuse-jam-1"
+          ],
+          "sources": [
+            "莉莉"
+          ],
+          "unverified": false,
+          "url": "https://itch.io/jam/gamefuse-jam-1",
+          "time": "2026-12-31"
+        }
+      ]
+    }
+  ]
+}
